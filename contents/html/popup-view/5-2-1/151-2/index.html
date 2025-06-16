@@ -1,0 +1,138 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <!--link rel="stylesheet" type="text/css" href="index.css" />
+    <script type="text/javascript" src="index.js" ></script-->
+</head>
+
+<body><main id="popup-view">
+	
+    <!--data-tab="아이콘 타입"-->
+    <div data-skill="tab">
+    	
+		<!--data-tab="1~|video|image"-->
+        <div data-tab="image">
+		    
+		    <header>
+		    	<!--주제-->
+		    	<h1 data-subject="탐구하기"><span>탐구하기</span> <span>산업화에 따른 생태환경 문제와 해결 방안</span></h1>
+		    </header>
+		    
+        	<div data-ui="Ta:c P:r">
+        		<img src="res/151_quest.jpg" data-ui="w:100%" />
+                
+                
+                
+
+				<div data-ui="P:a t:375 l:52 Fs:30 LH:36 w:282 Ta:j Fw:n">
+					<p data-ui="Ti:30">산업화로 오염된 강물에서 나는 악취가 심각한 사회 문제로 떠올랐다. 또한 강물에서 비롯된 콜레라와 같은 전염병이 확산하며 사망자가 늘고 있다.</p>
+				</div>
+
+				<div data-ui="P:a t:355 l:867 Fs:30 LH:36 w:282 Ta:j Fw:n" class="r-move">
+					<p data-ui="Ti:30">산업화로 석탄 사용이 늘어나면서 나무에 검은 미세먼지가 자리 잡아 흰색 나방이 감소하고 검은색 나방이 증가하고 있다.</p>
+				</div>
+        	</div>
+        </div>
+        
+        <!--data-tab="1~|video|image"-->
+        <div data-tab="1">
+        	<!--질문-->
+	    	<h2 data-question="녹색" data-ui="LS:-1"><span>1</span> <span>산업화의 문제점을 적은 신문 기사를 읽고, ㉠, ㉡에 들어갈 기사의 제목을 각각 써 보자.</span></h2>
+
+			<quizItem data-id="q-1" data-ui="h:560">
+
+				<assessmentItem data-response-type="show" data-box="종이" data-ui="h:100%">
+
+					<!--<ul data-ui="h:0">
+						<li><span>㉠: </span></li>
+						<li><span>㉡: </span></li>
+					</ul>-->
+
+					<assessFeedback>
+						<span data-icon="예시 답안">예시 답안</span>
+
+						<ul data-ui="ml:0">
+							<li data-choice=""><span>㉠: 죽음의 강, 죽음의 도시</span></li>
+							<li data-choice=""><span>㉡: 산업화 사회의 생존 방식</span></li>
+						</ul>
+
+						<quizBtn data-id="q-1"
+								 data-skill="reset"
+								 class="rightTop">다시하기</quizBtn>
+
+					</assessFeedback>
+
+					<quizBtn data-id="q-1"
+							 data-skill="answer"
+							 class="center">정답</quizBtn>
+
+				</assessmentItem>
+
+			</quizItem>
+        </div>
+        
+        <!--data-tab="1~|video|image"-->
+        <div data-tab="2">
+			<div data-ui="P:a t:-70 l:0 Fs:32 Fc:#ffffff pt:7 pb:7 pl:18 pr:15 LH:35 Br:30 BGc:#4D8BC7">환경+</div>
+
+	        <!--질문-->
+	    	<h2 data-question="녹색" data-ui="LS:-1"><span>2</span> <span>당시의 생태환경 문제를 해결하기 위한 방안을 생각해 보고, 친구들과 이야기해 보자.</span></h2>
+	    	
+    		<quizItem data-id="q-2" data-ui="BG:res/table.png h:560">
+				
+	            <assessmentItem 
+		            data-response-type="show" 
+		            data-box="종이" data-ui="h:100%">
+	            	
+	                <assessFeedback>
+	                	<span data-icon="예시 답안">예시 답안</span>
+	                    <div>
+							<p data-note="점"><span>∙</span>강에 쓰레기를 버리지 못하도록 한다.</p>
+							<p data-note="점"><span>∙</span>공장의 석탄 사용을 줄인다.</p>
+	                    </div>
+	                    
+	                    <quizBtn data-id="q-2" 
+			            	data-skill="reset"
+			            	class="rightTop">다시하기</quizBtn>
+	                </assessFeedback>
+	                
+	                <quizBtn data-id="q-2" 
+		            	data-skill="answer"
+		            	class="center">정답</quizBtn>
+	                
+	            </assessmentItem>
+	            
+	        </quizItem>
+        </div>
+    </div>
+
+	<style>
+		.r-move {
+			transform: rotate(5.4deg);
+		}
+	</style>
+    
+</main></body>
+</html>
+

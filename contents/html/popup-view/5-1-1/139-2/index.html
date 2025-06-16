@@ -1,0 +1,152 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <link rel="stylesheet" type="text/css" href="index.css" />
+    <!--script type="text/javascript" src="index.js" ></script-->
+</head>
+
+<body><main id="popup-view">
+	
+    <!--data-tab="아이콘 타입"-->
+    <div data-skill="tab">
+    	
+		<!--data-tab="1~|video|image"-->
+        <div data-tab="image">
+		    
+		    <header>
+		    	<!--주제-->
+		    	<h1 data-subject="탐구하기"><span>탐구하기</span> <span>「미국 독립 선언문」(1776)</span></h1>
+		    </header>
+		    
+        	<!--<div data-ui="Ta:c">
+        		<img src="res/139_quest.jpg" data-ui="w:100%" />
+        	</div>-->
+
+			<div data-ui="Ta:c">
+				<img src="res/139_quest.jpg" data-ui="w:100%" />
+                
+                <div data-box="설명" data-ui="P:a Ti:30 x:-120 y:150 w:1400 Ta:j">
+        			<p data-ui="pl:140"><span data-ui="P:a x:0 y:0 Fw:b"></span>우리는 다음과 같은 것을 자명한 진리라고 생각한다. 모든 사람은 평등하게 태어났으며, ㉠ <span class="bottom-line">창조주는 몇 개의 양도할 수 없는 권리를 인간에게 부여하였는데,</span> 그 권리 중에는 ㉡ <span class="bottom-line">생명과 자유와 행복의 추구가 있다.</span> 그리고 이 권리를 확보하기 위해 인민은 정부를 조직하였으며, ㉢ <span class="bottom-line">이 정부의 정당한 권력은 인민의 동의에서 유래한다.</span> 또 어떠한 형태의 정부이든 이러한 목적을 파괴할 때에는 언제든지 인민은 정부를 바꾸거나 무너뜨릴 권리가 있다.</p>
+        		</div>
+			</div>
+        </div>
+        
+        <!--data-tab="1~|video|image"-->
+        <div data-tab="1">
+        	<!--질문-->
+	    	<h2 data-question="녹색" data-ui="LS:-1"><span>1</span> <span>밑줄 친 ㉠~㉢에서 설명하는 인간의 기본권과 민주주의 원리를 [보기]에서 찾아 각각 써 보자.</span></h2>
+
+			<div class="example">
+				<div class="example-box">
+					<p class="example-title">보기</p>
+
+					<div class="example-list">
+						<p>천부 인권</p>
+						<p>저항권</p>
+						<p>평등권</p>
+						<p>주권 재민</p>
+						<p>생명∙자유∙행복 추구권</p>
+					</div>
+				</div>
+			</div>
+
+			<!--<div data-ui="Ta:c mb:50">
+				<img src="res/139_quest_2.jpg" data-ui="w:95%" />
+			</div>-->
+
+			<quizItem data-id="q-1" data-ui="h:406">
+
+				<assessmentItem data-response-type="show" data-box="종이" data-ui="h:100%">
+
+					<!--<ul data-ui="h:0">
+						<li><span>㉠: </span></li>
+						<li><span>㉡: </span></li>
+						<li><span>㉢: </span></li>
+					</ul>-->
+
+					<assessFeedback>
+
+						<ul data-ui="ml:0">
+							<li data-choice=""><span>㉠: 천부 인권</span></li>
+							<li data-choice=""><span>㉡: 생명·자유·행복 추구권</span></li>
+							<li data-choice=""><span>㉢: 주권 재민</span></li>
+						</ul>
+
+						<quizBtn data-id="q-1"
+								 data-skill="reset"
+								 class="rightTop">다시하기</quizBtn>
+
+					</assessFeedback>
+
+					<quizBtn data-id="q-1"
+							 data-skill="answer"
+							 class="center">정답</quizBtn>
+
+				</assessmentItem>
+
+			</quizItem>
+        </div>
+        
+        <!--data-tab="1~|video|image"-->
+        <div data-tab="2">
+	        <!--질문-->
+	    	<h2 data-question="녹색" data-ui="LS:-1"><span>2</span> <span>「미국 독립 선언문」이 이후 다른 나라의 시민 혁명이나 독립 운동에 어떤 영향을 주었을지 써 보자.</span></h2>
+	    	
+    		<quizItem data-id="q-2" data-ui="BG:res/table.png h:560">
+				
+	            <assessmentItem 
+		            data-response-type="show" 
+		            data-box="종이" data-ui="h:100%">
+	            	
+	                <assessFeedback>
+	                	<span data-icon="예시 답안">예시 답안</span>
+	                    <div>
+	                    	<p data-ui="Ti:30">「미국 독립 선언문」의 자유와 평등사상이 유럽과 라틴 아메리카에 전해져 시민 혁명과 독립 운동이 일어나는 데 영향을 주었다.</p>
+	                    </div>
+	                    
+	                    <quizBtn data-id="q-2" 
+			            	data-skill="reset"
+			            	class="rightTop">다시하기</quizBtn>
+	                </assessFeedback>
+	                
+	                <quizBtn data-id="q-2" 
+		            	data-skill="answer"
+		            	class="center">정답</quizBtn>
+	                
+	            </assessmentItem>
+	            
+	        </quizItem>
+        </div>
+    </div>
+
+	<style>
+		.bottom-line {
+			text-decoration: underline;
+			text-underline-offset: 10px;
+			text-decoration-thickness: 2px;
+		}
+	</style>
+</main></body>
+</html>
+

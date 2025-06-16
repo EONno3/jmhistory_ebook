@@ -1,0 +1,112 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <!--link rel="stylesheet" type="text/css" href="index.css" />
+    <script type="text/javascript" src="index.js" ></script-->
+</head>
+
+<body><main id="popup-view">
+	
+    <!--data-tab="아이콘 타입"-->
+    <div data-skill="tab" data-type="빨강">
+    	
+		<!--data-tab="1~|video|image"-->
+        <div data-tab="video">
+        	
+        	<header>
+        		<h1 data-subject="토론하기"><span>토론하기</span> <span>십자군 전쟁을 종교 전쟁으로 볼 수 있을까?</span></h1>
+        	</header>
+        	
+        	<!--질문-->
+        	<div data-skill="video" 
+		       data-src="res/i1-2-4-중도입.mp4">
+	       		<img alt="동영상" src="res/동영상.png" data-ui="h:680 mt:50">
+	        </div>
+
+			<p data-ui="P:a t:50 l:50 w:1670 Fs:45 LH:70 Ti:30">십자군 전쟁은 종교적인 목적으로 시작되었지만, 전쟁 중에는 종교와 거리가 먼 모습을<br/>보이기도 하였다.</p>
+            
+        </div>
+        <!--data-tab="1~|video|image"-->
+        <div data-tab="1">
+	        <!--질문-->
+	    	<h2 data-question="빨강"><span>1</span> <span>각각의 학생이 십자군 전쟁을 어떻게 바라보고 있는지 이야기해 보자.</span></h2>
+
+			<quizItem data-id="q-1" data-ui="BG:res/table.png h:630">
+				<assessmentItem
+						data-response-type="show"
+						data-box="종이" data-ui="h:100%">
+
+					<assessFeedback>
+						<span data-icon="예시 답안">예시 답안</span>
+						<div>
+							<p data-ui="Ti:30">(왼쪽부터) 이슬람 세력으로부터 크리스트교 세계를 지키기 위해 시작한 전쟁이다. / 성지인 예루살렘을 지키기 위한 종교적 차원의 전쟁이다. / 십자군 전쟁에 참여한 이들 중에는 돈이 목적이었던 사람들이 많았다. / 전쟁에 참여한 사람 중에는 상인도 많았으며, 그들의 목적은 돈을 버는 것이었다.</p>
+						</div>
+
+						<quizBtn data-id="q-1"
+								 data-skill="reset"
+								 class="rightTop">다시하기</quizBtn>
+					</assessFeedback>
+
+					<quizBtn data-id="q-1"
+							 data-skill="answer"
+							 class="center">정답</quizBtn>
+
+				</assessmentItem>
+			</quizItem>
+        </div>
+        <!--data-tab="1~|video|image"-->
+        <div data-tab="2">
+        	<!--질문-->
+	    	<h2 data-question="빨강"><span>2</span> <span>십자군 전쟁에 대한 나의 생각을 정리해 보고 친구들과 토론해 보자.</span></h2>
+	    	
+    		<quizItem data-id="q-2" data-ui="BG:res/table.png h:560">
+				
+	            <assessmentItem 
+		            data-response-type="show" 
+		            data-box="종이" data-ui="h:100%">
+	            	
+	                <assessFeedback>
+	                	<span data-icon="예시 답안">예시 답안</span>
+	                    <div>
+	                    	<p data-ui="Ti:30">점차 전리품이나 돈을 벌기 위해 십자군에 참여한 사람이 많아졌기 때문에 종교 전쟁으로 볼 수 없다고 생각한다.</p>
+	                    </div>
+	                    
+	                    <quizBtn data-id="q-2" 
+			            	data-skill="reset"
+			            	class="rightTop">다시하기</quizBtn>
+	                </assessFeedback>
+	                
+	                <quizBtn data-id="q-2" 
+		            	data-skill="answer"
+		            	class="center">정답</quizBtn>
+	                
+	            </assessmentItem>
+	            
+	        </quizItem>
+        </div>
+    </div>
+    
+</main></body>
+</html>
+

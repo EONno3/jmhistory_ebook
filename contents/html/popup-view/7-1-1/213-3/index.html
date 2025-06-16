@@ -1,0 +1,125 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <!--link rel="stylesheet" type="text/css" href="index.css" />
+    <script type="text/javascript" src="index.js" ></script-->
+</head>
+
+<body><main id="popup-view">
+	
+    <!--data-tab="아이콘 타입"-->
+    <div data-skill="tab">
+    	
+		<!--data-tab="1~|video|image"-->
+        <div data-tab="image">
+		    
+		    <header>
+		    	<!--주제-->
+		    	<h1 data-subject="탐구하기"><span>탐구하기</span> <span>미국과 소련의 대립</span></h1>
+		    </header>
+		    <div>
+        		<img src="res/213_quest.jpg" data-ui="w:100%" />
+                <div data-box="설명" data-ui="P:a x:-30 y:10 w:860">
+        			<p data-ui="pl:140"><b data-ui="P:a x:0 y:0">| 자료 1 | 미국의 입장</b></p>
+                    <br/><br/>
+                    <p data-ui="pl:50 Ta:j Ti:30">오늘날 거의 모든 국가는 둘 중 하나의 삶의 방식을 선택해야 합니다. 첫 번째는 다수의 뜻에 기초하고 자유로운 제도와 종교, 그리고 정치적 탄압에서의 자유입니다. 두 번째는 다수에게 강제된 소수의 의지를 바탕으로 합니다. 이 방식은 테러와 억압으로 가득 차 있습니다. …… 저는 모든 민족이 자유로운 상황에서 운명을 스스로 결정할 수 있도록 도와야 한다고 믿습니다.</p>
+                       <p data-ui="Ta:r y:-77"><small>- 트루먼 독트린(1947. 3.)</small></p>
+        			
+        		</div>
+                <div data-box="설명" data-ui="P:a x:870 y:10 w:860">
+        			<p data-ui="pl:140"><b data-ui="P:a x:0 y:0">| 자료 2 | 소련의 입장</b></p>
+                    <br/><br/>
+                    <p data-ui="pl:50 Ta:j Ti:30"></b>제국주의 진영의 가장 핵심은 미국이며 그들의 가장 중요한 목표는 제국주의를 강화하고, 전쟁을 부추기며, 사회주의 및 민주주의와 싸우는 것입니다. 한편 전 세계의 반파시즘 세력이 두 번째 진영을 이루고 있습니다. 소련이 중심이 되어 전쟁과 제국주의 팽창을 막고, 민주주의를 강화하려 합니다.</p>
+        			<p data-ui="Ta:r x:0"><small>- 즈다노프의 코민포름 연설(1947. 9.)</small></p>
+        		</div>
+        	</div>
+        </div>
+        
+        <!--data-tab="1~|video|image"-->
+        <div data-tab="1">
+        	<!--질문-->
+	    	<h2 data-question="녹색" data-ui="LS:-1"><span>1</span> <span>| 자료 1 |, | 자료 2 | 에서 미국과 소련이 서로를 어떻게 바라보았는지를 알 수 있는 부분에 밑줄을 그어 보자.</span></h2>
+	    	
+    		<quizItem data-id="q-1" data-ui="BG:res/table.png h:560">
+				
+	            <assessmentItem 
+		            data-response-type="show" 
+		            data-box="종이" data-ui="h:100%">
+	            	
+	                <assessFeedback>
+	                	<span data-icon="예시 답안">예시 답안</span>
+	                    <div class="scroll" data-ui="h:380">
+							<p data-note="점"><span>∙</span> 자료 1: 이 방식은 테러와 억압으로 가득 차 있습니다. …… 저는 모든 민족이 자유로운 상황에서 운명을 스스로 결정할 수 있도록 도와야 한다고 믿습니다.</p>
+							<p data-note="점"><span>∙</span> 자료 2: 제국주의 진영의 가장 핵심은 미국이며 그들의 가장 중요한 목표는 제국주의를 강화하고, 전쟁을 부추기며, 사회주의 및 민주주의와 싸우는 것입니다.</p>
+	                    </div>
+	                    
+	                    <quizBtn data-id="q-1" 
+			            	data-skill="reset"
+			            	class="rightTop">다시하기</quizBtn>
+	                </assessFeedback>
+	                
+	                <quizBtn data-id="q-1" 
+		            	data-skill="answer"
+		            	class="center">정답</quizBtn>
+	                
+	            </assessmentItem>
+	            
+	        </quizItem>
+        </div>
+        
+        <!--data-tab="1~|video|image"-->
+        <div data-tab="2">
+	        <!--질문-->
+	    	<h2 data-question="녹색" data-ui="LS:-1"><span>2</span> <span>미국과 소련의 대립이 국제 사회에 어떤 영향을 미쳤을지 이야기해 보자.</span></h2>
+	    	
+    		<quizItem data-id="q-2" data-ui="BG:res/table.png h:560">
+				
+	            <assessmentItem 
+		            data-response-type="show" 
+		            data-box="종이" data-ui="h:100%">
+	            	
+	                <assessFeedback>
+	                	<span data-icon="예시 답안">예시 답안</span>
+	                    <div data-ui="h:700">
+	                    	<p data-ui="Ti:30">국제 사회의 다른 나라들은 미국과 소련 중 어떤 나라의 편을 들어야 할지 고민하였을 것이다.</p>
+	                    </div>
+	                    
+	                    <quizBtn data-id="q-2" 
+			            	data-skill="reset"
+			            	class="rightTop">다시하기</quizBtn>
+	                </assessFeedback>
+	                
+	                <quizBtn data-id="q-2" 
+		            	data-skill="answer"
+		            	class="center">정답</quizBtn>
+	                
+	            </assessmentItem>
+	            
+	        </quizItem>
+        </div>
+    </div>
+    
+</main></body>
+</html>
+

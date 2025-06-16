@@ -1,0 +1,130 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <!--link rel="stylesheet" type="text/css" href="index.css" />
+    <script type="text/javascript" src="index.js" ></script-->
+</head>
+
+<body><main id="popup-view">
+	
+    <!--data-tab="아이콘 타입"-->
+    <div data-skill="tab">
+    	
+		<!--data-tab="1~|video|image"-->
+        <div data-tab="image">
+		    
+		    <header>
+		    	<!--주제-->
+		    	<h1 data-subject="탐구하기"><span>탐구하기</span> <span>전체주의의 주장</span></h1>
+		    </header>
+		    <div class="scroll" data-ui="w:1780 h:780 Ta:c">
+        		<img src="res/187_quest.jpg" data-ui="w:100%" />
+                <div data-box="설명" data-ui="P:a x:10 y:0 w:810 Ta:j">
+        			<p data-ui="pl:140"><b data-ui="P:a x:0 y:0">| 자료 1 | 파시즘</b></p>
+                    <br/><br/>
+                    <p data-ui="pl:400 Ti:30"><b data-ui="P:a x:0 y:0"></b>국민이 국가를 발생시키는 것이 아니라 국가가 국민을 창조한다. …… 파시즘은 영구 평화의 가능성을 믿지 않는다. …… 오직 전쟁만이 인간의 힘을 최고조에 이르게 하고 이에 직면할 용기를 가진 국민에게 고귀함을 부여한다.</p>
+                       <p data-ui="Ta:r x:0"><small>- 무솔리니, 『파시즘 독트린』</small></p>
+        			
+        		</div>
+                <div data-box="설명" data-ui="P:a x:850 y:0 w:450 Ta:j">
+        			<p data-ui="pl:140"><b data-ui="P:a x:0 y:0">| 자료 2 | 나치즘</b></p>
+                    <br/><br/>
+                    <p data-ui="pl:50 Ti:30"><b data-ui="P:a x:0 y:0"></b>민족주의 국가는 인종을 모든 생활의 중심에 두어야 한다. 국가는 인종의 순수한 유지를 위해 배려해야 한다. …… 우리의 외교 정책 목표, 즉 독일 민족에 상응하는 영토를 이 지상에서 확보하는 것을 고수해야 할 것이다.</p>
+        			<p data-ui="Ta:r x:0"><small>- 히틀러, 『나의 투쟁』</small></p>
+        		</div>
+                <div data-ui="P:a x:50 y:680 w:400 Fs:29 LH:42 Ta:l">
+        			<p data-ui="Fw:b"><span data-icon="arrow-t">←</span> “믿으라, 복종하라, 싸우라.”<br/>라고 적힌 무솔리니 포스터</p>
+        		</div>
+                <div data-ui="P:a x:1300 y:680 w:400 Fs:29 LH:42 Ta:l">
+        			<p data-ui="Fw:b"><span data-icon="arrow-t">←</span> “예! 우리는 당신을 따릅니다.”<br/>라고 적힌 히틀러 포스터</p>
+        		</div>
+        	</div>
+        </div>
+        
+        <!--data-tab="1~|video|image"-->
+        <div data-tab="1">
+        	<!--질문-->
+	    	<h2 data-question="녹색" data-ui="LS:1"><span>1</span> <span>| 자료 1 | , | 자료 2 |에서 공통적으로 나타난 단어를 찾아 밑줄을 그어 보자.</span></h2>
+	    	
+    		<quizItem data-id="q-1" data-ui="BG:res/table.png h:560">
+				
+	            <assessmentItem 
+		            data-response-type="show" 
+		            data-box="종이" data-ui="h:100%">
+	            	
+	                <assessFeedback>
+	                	<!--<span data-icon="예시 답안">예시 답안</span>-->
+	                    <div>
+	                    	<p>국가</p>
+	                    </div>
+	                    
+	                    <quizBtn data-id="q-1" 
+			            	data-skill="reset"
+			            	class="rightTop">다시하기</quizBtn>
+	                </assessFeedback>
+	                
+	                <quizBtn data-id="q-1" 
+		            	data-skill="answer"
+		            	class="center">정답</quizBtn>
+	                
+	            </assessmentItem>
+	            
+	        </quizItem>
+        </div>
+        
+        <!--data-tab="1~|video|image"-->
+        <div data-tab="2">
+	        <!--질문-->
+	    	<h2 data-question="녹색" data-ui="LS:-1"><span>2</span> <span>| 자료 1 | , | 자료 2 |에서 알 수 있는 전체주의의 특징을 써 보자.</span></h2>
+	    	
+    		<quizItem data-id="q-2" data-ui="BG:res/table.png h:560">
+				
+	            <assessmentItem 
+		            data-response-type="show" 
+		            data-box="종이" data-ui="h:100%">
+	            	
+	                <assessFeedback>
+	                	<span data-icon="예시 답안">예시 답안</span>
+	                    <div data-ui="Ti:30">
+	                    	<p>개인보다 국가를 우선시하며, 개인의 모든 활동은 국가를 위해서만 존재한다는 특징이 있다.</p>
+	                    </div>
+	                    
+	                    <quizBtn data-id="q-2" 
+			            	data-skill="reset"
+			            	class="rightTop">다시하기</quizBtn>
+	                </assessFeedback>
+	                
+	                <quizBtn data-id="q-2" 
+		            	data-skill="answer"
+		            	class="center">정답</quizBtn>
+	                
+	            </assessmentItem>
+	            
+	        </quizItem>
+        </div>
+    </div>
+    
+</main></body>
+</html>
+

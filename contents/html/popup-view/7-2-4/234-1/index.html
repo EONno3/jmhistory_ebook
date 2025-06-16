@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <!--link rel="stylesheet" type="text/css" href="index.css" />
+    <script type="text/javascript" src="index.js" ></script-->
+</head>
+
+<body><main id="popup-view">
+	
+    <!--data-tab="아이콘 타입"-->
+    <div data-skill="tab">
+    	
+		<!--data-tab="1~|video|image"-->
+        <div data-tab="video">
+            
+		    <header>
+		    	<!--주제-->
+		    	<h1 data-subject="토론하기"><span>토론하기</span> <span data-ui="Fs:43">온실가스 감축 문제를 바라보는 선진국과 개발 도상국의 입장은  어떻게 다를까</span></h1>
+		    </header>
+            
+			<!--<h2 data-question="" data-ui="ml:-80 Ti:30 LS:-2"><span></span><span>온실가스는 환경 문제의 주된 원인이다. 이에 국제 사회에서는 온실가스 배출을 줄이기 위해 경제 개발을 규제하자는 목소리가 나오고 있어 이를 둘러싸고 선진국과 개발 도상국이 대립하고 있다.</span></h2>-->
+            
+        	<!--질문-->
+        	<div data-skill="video" 
+		       data-src="res/i1-7-2-중도입.mp4">
+	       		<img alt="동영상" src="res/동영상.jpg" data-ui="h:720">
+	        </div>
+
+			<div data-ui="P:a t:50 l:0 Fs:50 LH:70">
+				<p data-ui="Ti:30">온실가스는 환경 문제의 주된 원인이다. 이에 국제 사회에서는 온실가스 배출을 줄이기 위해 경제 개발을 규제하자는 목소리가 나오고 있어 이를 둘러싸고 선진국과 개발 도상국이 대립하고 있다.</p>
+			</div>
+        </div>
+        
+        <!--data-tab="1~|video|image"-->
+        <div data-tab="1">
+        	<!--질문-->
+	    	<h2 data-question="빨강" data-ui="LS:1"><span>1</span> <span>경제 개발 규제에 대한 선진국과 개발 도상국의 입장을 조사해서 정리해 보자.</span> <quizBtn data-connect="1" data-skill="reset">정답</quizBtn></h2>
+
+			<div data-table="파랑" data-ui="w:1500 mx:auto Ta:c">
+				<table>
+					<tr>
+						<th data-ui="w:50%">선진국</th>
+						<th data-ui="w:50% border-right:0px">개발 도상국</th>
+					</tr>
+					<tr>
+						<td data-ui="border-left:0px Ta:j">
+							<quizItem data-id="q-1">
+
+								<assessmentItem data-response-type="show">
+
+									<assessFeedback>
+	                					<span data-icon="예시 답안">예시 답안</span>
+										<div data-ui="Ti:30 LH:83 mt:-10">
+											<p>온실가스 배출을 줄이기 위해 경제 개발 규제는 꼭 필요하다. 개발 도상국은 경제 개발 규제에 동참하여야 한다.</p>
+										</div>
+										<!--<quizBtn data-id="q-1"
+											data-skill="reset"
+											class="rightTop">다시하기</quizBtn>-->
+									</assessFeedback>
+
+									<quizBtn data-id="q-1"
+											 data-connect="1"
+											 data-skill="answer"
+											 class="center" data-ui="mt:42">정답</quizBtn>
+
+								</assessmentItem>
+
+							</quizItem>
+						</td>
+						<td data-ui="Ta:j">
+							<quizItem data-id="q-2">
+
+								<assessmentItem data-response-type="show">
+
+									<assessFeedback>
+	                					<span data-icon="예시 답안">예시 답안</span>
+										<div data-ui="Ti:30 LH:83 mt:-10">
+											<p>개발 도상국은 이제야 경제 개발을 시작하고 있기 때문에 온실가스 배출을 줄이기 위함이라고 하더라도 경제 개발을 규제할 수 없다.</p>
+										</div>
+										<!--<quizBtn data-id="q-2"
+											data-skill="reset"
+											class="rightTop">다시하기</quizBtn>-->
+									</assessFeedback>
+
+									<quizBtn data-id="q-2"
+											 data-connect="1"
+											 data-skill="answer"
+											 class="center">정답</quizBtn>
+
+								</assessmentItem>
+
+							</quizItem>
+						</td>
+					</tr>
+				</table>
+				<style>
+					table th, table td{
+						padding: 10px;
+					}
+				</style>
+			</div>
+        </div>
+        
+        <!--data-tab="1~|video|image"-->
+        <div data-tab="2">
+	        <!--질문-->
+	    	<h2 data-question="빨강" data-ui="LS:-1"><span>2</span> <span>선진국과 개발 도상국의 입장에 대한 자신의 생각을 정리하고, 친구들과 토론해 보자.</span></h2>
+	    	
+    		<quizItem data-id="q-3" data-ui="BG:res/table.png h:560">
+				
+	            <assessmentItem 
+		            data-response-type="show" 
+		            data-box="종이" data-ui="h:100%">
+	            	
+	                <assessFeedback>
+	                	<span data-icon="예시 답안">예시 답안</span>
+	                    <div data-ui="Ti:30">
+	                    	<p>나는 선진국이 나서서 온실가스 배출을 줄여야 한다고 생각한다. 이미 선진국은 오랜 기간 온실가스를 배출해 왔고, 지금도 성장한 대기업이 온실가스를 배출하고 있기 때문이다.</p>
+	                    </div>
+	                    
+	                    <quizBtn data-id="q-3"
+			            	data-skill="reset"
+			            	class="rightTop">다시하기</quizBtn>
+	                </assessFeedback>
+	                
+	                <quizBtn data-id="q-3"
+		            	data-skill="answer"
+		            	class="center">정답</quizBtn>
+	                
+	            </assessmentItem>
+	            
+	        </quizItem>
+        </div>
+    </div>
+    
+</main></body>
+</html>
+

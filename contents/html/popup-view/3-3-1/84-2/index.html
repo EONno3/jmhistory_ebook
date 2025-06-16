@@ -1,0 +1,133 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!--메타 데이타-->
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <!--COMMON CSS-->
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.reset.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.ui.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.media.css" />
+    <link rel="stylesheet" type="text/css" href="../../../../com/css/module.quiz.css" />
+    <!--COMMON JS-->
+    <script type="text/javascript" src="../../../../com/js/module.exe.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.util.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.fn.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.media.js" ></script>
+    <script type="text/javascript" src="../../../../com/js/module.quiz.js" ></script>
+    <!-- VIEW SRC-->
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.skill.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/popup.view.css" />
+    <link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
+    <script type="text/javascript" src="../../[src]/js/popup.skill.js" ></script>
+    <script type="text/javascript" src="../../[src]/js/popup.view.js" ></script>
+    <!-- VIEW -->
+    <!--link rel="stylesheet" type="text/css" href="index.css" />
+    <script type="text/javascript" src="index.js" ></script-->
+</head>
+
+<body><main id="popup-view">
+	
+    <!--data-tab="아이콘 타입"-->
+    <div data-skill="tab">
+    	
+		<!--data-tab="1~|video|image"-->
+        <div data-tab="image">
+		    
+		    <header>
+		    	<!--주제-->
+		    	<h1 data-subject="탐구하기"><span>탐구하기</span> <span>교황권의 강화</span></h1>
+		    </header>
+		    
+        	<!--<div data-ui="Ta:c mt:80">
+        		<img src="res/84_quest.jpg" data-ui="w:100%" />
+        	</div>-->
+
+			<div data-ui="Ta:c mt:80">
+				<img src="res/84_quest.jpg" data-ui="w:100%" />
+				<div data-box="설명" data-ui="P:a x:-30 y:50 w:900">
+					<p data-ui="pl:140"><b data-ui="P:a x:0 y:0">| 자료 1 | 카노사의 굴<span data-ui="LS:-3">욕(</span>1077)</b></p>
+                    
+                    
+                    <div data-box="설명" data-ui="P:a x:30 y:110 w:830 Ta:j Ti:30">
+        			<p data-ui="pl:0"><span data-ui="P:a x:0 y:0 Fw:b"></span> 마침내 하인리히 4세가 두어 명의 수행원만 거느리고 교황인 내가 머물고 있던 카노사에 찾아왔소. 황제는 적대적이거나 거만한 모습이 전혀 없이 성문 앞에서 사흘 동안 용서를 빌었다오.</p>
+        			<p data-ui="Ta:r"><b></b>- 그레고리우스 7세, 『서한집』</p>
+        		</div>
+                    <div data-box="설명" data-ui="P:a x:940 y:110 w:830 Ta:j Ti:30">
+        			<p data-ui="pl:0"><span data-ui="P:a x:0 y:0 Fw:b"></span> 신성 로마 제국의 황제인 나, 하인리히 5세는 …… 영적 권력에 의한 모든 성직자 임명권을 가톨릭교회에 넘겨주고, 우리 왕국과 제국에 있는 모든 교회에서 교회법에 기초한 선거와 자유로운 성직자 임명이 이루어지는 것을 승인한다.</p>
+        		</div>
+
+				</div>
+				<div data-box="설명" data-ui="P:a x:870 y:50 w:880">
+					<p data-ui="pl:140"><b data-ui="P:a x:0 y:0">| 자료 2 | 보름스 협<span data-ui="LS:-2">약(</span>1122)</b></p>
+
+				</div>
+			</div>
+        </div>
+        
+        <!--data-tab="1~|video|image"-->
+        <div data-tab="1">
+        	<!--질문-->
+	    	<h2 data-question="녹색" data-ui="LS:-1"><span>1</span> <span>| 자료 1 |의 상황이 일어나게 된 배경을 써 보자.</span></h2>
+	    	
+    		<quizItem data-id="q-1" data-ui="BG:res/table.png h:560">
+				
+	            <assessmentItem 
+		            data-response-type="show" 
+		            data-box="종이" data-ui="h:100%">
+	            	
+	                <assessFeedback>
+	                	<span data-icon="예시 답안">예시 답안</span>
+	                    <div>
+	                    	<p data-ui="Ti:30">성직자 임명권을 둘러싸고 대립하던 과정에서 교황 그레고리우스 7세가 황제 하인리히 4세를 파문하였다.</p>
+	                    </div>
+	                    
+	                    <quizBtn data-id="q-1" 
+			            	data-skill="reset"
+			            	class="rightTop">다시하기</quizBtn>
+	                </assessFeedback>
+	                
+	                <quizBtn data-id="q-1" 
+		            	data-skill="answer"
+		            	class="center">정답</quizBtn>
+	                
+	            </assessmentItem>
+	            
+	        </quizItem>
+        </div>
+        
+        <!--data-tab="1~|video|image"-->
+        <div data-tab="2">
+	        <!--질문-->
+	    	<h2 data-question="녹색" data-ui="LS:-1"><span>2</span> <span>| 자료 2 |에서 교황이 가지게 된 권한을 찾아보고, 이후 교황권과 황제권은 어떻게 변화되었을지 써 보자.</span></h2>
+	    	
+    		<quizItem data-id="q-2" data-ui="BG:res/table.png h:560">
+				
+	            <assessmentItem 
+		            data-response-type="show" 
+		            data-box="종이" data-ui="h:100%">
+	            	
+	                <assessFeedback>
+	                	<span data-icon="예시 답안">예시 답안</span>
+	                    <div>
+	                    	<p data-ui="Ti:30">교황이 성직자 임명권을 가지게 되었고, 이후 교황권은 강해지고 황제권은 약해졌다.</p>
+	                    </div>
+	                    
+	                    <quizBtn data-id="q-2" 
+			            	data-skill="reset"
+			            	class="rightTop">다시하기</quizBtn>
+	                </assessFeedback>
+	                
+	                <quizBtn data-id="q-2" 
+		            	data-skill="answer"
+		            	class="center">정답</quizBtn>
+	                
+	            </assessmentItem>
+	            
+	        </quizItem>
+        </div>
+    </div>
+    
+</main></body>
+</html>
+
