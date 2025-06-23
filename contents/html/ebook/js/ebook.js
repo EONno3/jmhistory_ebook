@@ -82,7 +82,7 @@ DEV=(function(){
 		{
 			display:'double',
 			firstDisplay:'single',
-			format:'jpg',
+			format:'png',
 			pageInput:document.querySelector('.page-input>input'),
 			pageGoto:document.querySelector('.page-input>[data-btn="go"]'),
 			pageType:{cut:', ',bar:' / ',adder:''},
