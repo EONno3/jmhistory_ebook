@@ -220,6 +220,7 @@ header{margin-bottom:40px;}
 	font-size:56px;
 	font-weight:900;
 	line-height:88px;
+	min-height: 560px;
 	
 	color:#000;
 }
