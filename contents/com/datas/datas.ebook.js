@@ -16,5 +16,8 @@ DATAS.ebook.events = {
 	  {idx: '2', type: 'popup', w: '31', h: '31', x: '60', y: '270', icon: 'turn/icons/활동.png', tip: '활동', popup: '4-1-1', group: '112-2'},
     {idx: '5', type: 'popup', w: '31', h: '31', x: '260', y: '202', icon: 'turn/icons/단어 체크.png', tip: '단어 체크', popup: '4-1-1', group: '112-1'},
 	],
+	page_119: [
+	  {idx: '2', type: 'popup', w: '31', h: '31', x: '60', y: '270', icon: 'turn/icons/활동.png', tip: '활동', popup: '4-1-3', group: '119-2'},
+	],
 };
 
