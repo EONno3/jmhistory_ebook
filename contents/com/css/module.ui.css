@@ -158,14 +158,13 @@
 	src:local('※'), 
 	url('../../files/fonts/woff/NanumSquareRoundEB.woff') format("woff"), 
 	url('../../files/fonts/otf/NanumSquareRoundEB.otf') format("otf");
+	
 }
-
 /*Open Sans*/
 @font-face {
   font-family: 'Open Sans';
   font-style: normal;
   font-weight: 600;
-  font-stretch: 100%;
   font-display: swap;
   src:
 	url('../../files/fonts/woff/OpenSans-Semibold.woff') format("woff"), 
