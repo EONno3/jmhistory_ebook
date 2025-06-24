@@ -34,15 +34,16 @@ body.pointer #view:after{
 	[data-lesson="2"]>#content{background-image: url('./../ui/lesson-1.png');}
 	[data-lesson="3"]>#content{background-image: url('./../ui/lesson-2.png');}
 	[data-lesson="4"]>#content{background-image: url('./../ui/lesson-3.png');}
-	[data-lesson="5"]>#content{background-image: url('./../ui/lesson-1.png');}	
+	/*[data-lesson="5"]>#content{background-image: url('./../ui/lesson-4.png');}	
 	[data-lesson="6"]>#content{background-image: url('./../ui/lesson-2.png');}	
-	[data-lesson="7"]>#content{background-image: url('./../ui/lesson-3.png');}	
+	[data-lesson="7"]>#content{background-image: url('./../ui/lesson-3.png');}	*/
 /*========
  * 배경 설정
  =========*/		
 #head{
 	position:relative;
 	width:100%; height:67px;
+	margin-bottom: 0;
 }
 					
 	#path{

@@ -82,6 +82,10 @@ quizItem assessFeedback quizBtn[data-skill="reset"].on{
 [data-response-type="multipleChoice"][data-mode="check"] [data-choice]:before {
 	content:none;
 }
+/* 체크박스 */
+[data-choice] span + span{
+	font-weight: 700;
+}
 [data-response-type][data-mode="check"] [data-choice]>*:nth-child(1){
 	display:inline-block;
 	
@@ -160,6 +164,7 @@ img.blank{
 	position:absolute;left:50%;top:50%;
 	transform:translate(-50%,-50%);
 	background-color:#fff;
+	font-weight: 700;
 }
 em{
 	list-style:none;
@@ -206,11 +211,48 @@ h1 b{color:#fff579;}
 .com-flex > .col-1{
 	flex:1;
 }
+.com-flex.gap-30{
+  gap:30px;
+}
 .com-flex.gap-40{
   gap:40px;
 }
 .com-flex.gap-50{
   gap:50px;
+}
+.com-flex.align-center{
+	align-items: center;
+}
+.fz-35{
+	font-size: 35px;
+	line-height: 1.7;
+}
+.fz-32{
+	font-size: 32px;
+	line-height: 1.3;
+}
+.fw-700{
+	font-weight: 700;
+}
+
+.c-text-2{
+	color:#231815;
+}
+.c-text-3{
+	color:#595757;
+}
+
+.d-i-bloxk{
+	display: inline-block;
+}
+
+/* 아이콘 */
+.icon-arrow-l{	
+	background:url('../../[res]/icons/arrow-l.png') no-repeat center;
+	width: 38px;
+	height: 29px;
+	display: inline-block;
+	background-size: contain;
 }
 
 /**=============
@@ -235,6 +277,7 @@ header{margin-bottom:40px;}
 	font-weight:900;
 	line-height:88px;
 	min-height: 560px;
+
 	color:#000;
 }
 	[data-box="파랑"]{
@@ -248,6 +291,10 @@ header{margin-bottom:40px;}
 	}
 	[data-box="보라"]{
 		background-color:#f6ecf8;
+		max-height:720px;
+	}
+	[data-box="브라운"]{
+		background-color:#F5F1EE;
 	}
 
 	[data-box="종이"]:after{
@@ -283,7 +330,6 @@ header{margin-bottom:40px;}
 				min-height: auto;
  }
  [data-box="설명"] [data-box="브라운"]{
-		background-color:#F5F1EE;
 		padding: 30px;
 		font-weight: 700;
 		line-height:60px;
@@ -840,9 +886,9 @@ table{
 	border-radius:40px;
 	overflow:hidden;
 	width:100%;
-	font-size:50px;
-	font-weight:900;
-	line-height:70px;
+	font-size:56px;
+	font-weight:800;
+	line-height:1.58;
 	font-family:'Nanum'; 
 }
 table th,
@@ -853,23 +899,18 @@ table th{
 	background-color:#edf4dc; 
 	text-align:center;
 	vertical-align:middle;
-	font-weight:900; 
 }
 table td{
 	background-color:#f0f0f0;
+	line-height: 1.25;
+	padding-inline:25px;
 }
 
 table tr+tr{border-top:4px solid #fff;}
 table tr>*+*{border-left:3px solid #fff;}
 
 
-table th{
-	background-color:#d4e0f3;
-}
-table td{
-	background-color:#ffffff;
-	padding-inline:25px;
-}
+
 table th[data-ui="center"],
 table td[data-ui="center"]{
 	text-align: center;
@@ -881,7 +922,7 @@ table td[data-ui="left"]{
 }
 
 [data-table="파랑"]{
-	border:4px solid #00588f;
+	border:3px solid #01588F;
 	border-radius:50px;
 	overflow:hidden;
 }
@@ -890,21 +931,24 @@ table td[data-ui="left"]{
 	overflow:hidden;
 }
 [data-table="파랑"] table tr+tr{
-	border-top:3px solid #00588f;
+	border-top:3px solid #01588F;
 }
 [data-table="파랑"] table th{
-	border-right:3px solid #00588f;
+	border-right:3px solid #01588F;
+	background-color:#d4e0f3;
 }
 [data-table="파랑"] table td{
-	border-left:3px solid #00588f;
+	background-color:#fff;
 }
-
+[data-table="파랑"] table td p{
+	line-height: 1.25;
+	padding-bottom: 30px;
+}
 
 /**=============
  * 	quizItem
  =============*/
 quizItem{position:relative;}
-
 assessmentItem{position:relative;}
 
 	quizItem assessFeedback{
@@ -991,6 +1035,10 @@ assessmentItem{position:relative;}
 	}
 	
 	
+table quizItem,
+table assessmentItem{
+	height: 100%;
+}
 	
 /**=============
  * 	show
@@ -1401,63 +1449,9 @@ quizItem[data-design="단어"]{
 	}
 
 
-	.tooltip [data-tip],
-.tooltip .turn-icon{
-	cursor: pointer;
-	position: relative;
-	position:absolute;
-	display:table;
-	background-size:200% 100%;
-	top:200px;
-	left:100px;
-
-}
-	.tooltip [data-tip]>.icon,
-	.tooltip .turn-icon>.icon{
-		font-size:0;
-		position:absolute;
-		left:-20px;top:50%;
-		transform: translateY(-50%);
-		z-index:2;
-		display:inline-block;
-		background-size:64px 31px;
-		width:31px;height:31px;
-		width: 31px; height: 31px; background-image: url('../../../ebook/turn/icons/동영상.png');
-	}
-		.tooltip [data-tip]:hover>.icon,
-		.tooltip .turn-icon>:hover>.icon{
-			background-position-x:-33px;
-		}
-		
-	.tooltip [data-tip]>.tooltip,
-	.tooltip .turn-icon>.tooltip{
-		/*position:absolute;*/
-
-		width: 31px; height: 31px; 
-		z-index:1;
-		/*font-family: "Open Sans"; */
-		width:40px;
-		height:22px;
-		line-height:20px;
-		padding-inline: 12px 5px;
-		border:1.5px solid #FF6253;
-		background-color:#fff;
-		border-radius: 0px 4px 4px 0;
-		text-align:center;
-		font-size: 12px;
-		letter-spacing: -1px;
-		font-weight:800;
-		color:#FF6253;
-	}
-		.tooltip [data-tip]:hover>.tooltip,
-		.tooltip .turn-icon:hover>.tooltip{
-			border-color:#004AAB ;
-			color:#004AAB;
-		}
-	
 
 
-		/* 팝업 */
+/* 팝업 */
 .com_popup{
 position: fixed;
 	top: 0;
@@ -1472,11 +1466,11 @@ position: fixed;
 		/*display: flex;*/
 	}
 
-		.com_popup.active{
-		display: flex;
-		align-items: center;
+	.com_popup.active{
+	display: flex;
+	align-items: center;
 
-		}
+	}
 	.com_popup .bg_close {
 		position: fixed;
 		width: 100%;
