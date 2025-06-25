@@ -169,7 +169,7 @@
 							<assessFeedback data-ui="P:a x:470 y:2" data-id="q-4" style="display:none;">
 								<span data-ui="D:ib w:188 h:94 BGc:#cce6fd"></span>
 							</assessFeedback>
-							
+
 							<assessFeedback data-ui="P:a x:470 y:190" data-id="q-5" style="display:none;">
 								<span data-ui="D:ib w:94 h:187 BGc:#cce6fd"></span>
 							</assessFeedback>
@@ -255,6 +255,32 @@
 						</script>
 					</section>
 
+
+					<script>
+						//문자표 스크립트 
+						document.querySelectorAll('quizBtn').forEach(btn => {
+							btn.addEventListener('click', function () {
+								const id = this.getAttribute('data-id');
+								const feedback = document.querySelector(`assessFeedback[data-id="${id}"]`);
+								if (feedback) {
+									feedback.style.display = 'block';
+								}
+							});
+						});
+						//닫기
+						document.querySelectorAll('quizBtn[data-skill="reset"]').forEach(btn => {
+							btn.addEventListener('click', function () {
+								const ids = this.getAttribute('data-id').split(' ');
+								ids.forEach(id => {
+									const feedback = document.querySelector(`assessFeedback[data-id="${id}"]`);
+									if (feedback) {
+										feedback.style.display = 'none';
+									}
+								});
+							});
+						});
+					</script>
+
 				</main>
 			</section>
 			<footer id="foot">
@@ -280,31 +306,6 @@
 					</section>
 				</nav>
 			</footer>
-
-			<script>
-				//문자표 스크립트 
-				document.querySelectorAll('quizBtn').forEach(btn => {
-					btn.addEventListener('click', function () {
-						const id = this.getAttribute('data-id');
-						const feedback = document.querySelector(`assessFeedback[data-id="${id}"]`);
-						if (feedback) {
-							feedback.style.display = 'block';
-						}
-					});
-				});
-				//닫기
-				document.querySelectorAll('quizBtn[data-skill="reset"]').forEach(btn => {
-					btn.addEventListener('click', function () {
-						const ids = this.getAttribute('data-id').split(' ');
-						ids.forEach(id => {
-							const feedback = document.querySelector(`assessFeedback[data-id="${id}"]`);
-							if (feedback) {
-								feedback.style.display = 'none';
-							}
-						});
-					});
-				});
-			</script>
 		</main>
 	</div>
 </body>
