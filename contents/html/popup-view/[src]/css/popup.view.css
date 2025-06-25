@@ -340,6 +340,11 @@ h1 b{color:#fff579;}
 	background-size: contain;
 }
 
+.text-line{
+	border-bottom:2px solid #000;
+	padding-bottom: 5px;
+}
+
 /**=============
  * 	subject
  =============*/
@@ -776,6 +781,13 @@ header>[data-question]{
 		[data-note="·"]>*:nth-child(1){
 			position:absolute;left:0;top:0;
 		}
+	[data-note="· lg"]{
+		padding-left:40px;
+	}
+	[data-note="· lg"]>*:nth-child(1){
+			position:absolute;left:-10px;top:0;
+			font-size:80px;
+	}
 	
 	[data-note="-"]{
 		padding-left:35px;
