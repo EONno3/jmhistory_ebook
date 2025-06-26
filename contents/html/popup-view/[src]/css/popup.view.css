@@ -352,6 +352,20 @@ h1 b{color:#fff579;}
 	font-weight: 800;
 	line-height: 89px;
 }
+.title-2{
+	text-align: justify;
+	font-size: 40px;
+	font-weight: 800;
+	line-height: 50px;
+	color:#000;
+}
+.title-3{
+	text-align: justify;
+	font-size: 30px;
+	font-weight: 800;
+	line-height: 1.5;
+	color:#000;
+}
 
 /* 아이콘 */
 .icon-arrow-l{	
