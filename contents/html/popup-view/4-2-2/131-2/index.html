@@ -220,31 +220,30 @@
 			</script>
 		</section>
 
-
-		<script>
-			//문자표 스크립트 
-			document.querySelectorAll('quizBtn').forEach(btn => {
-				btn.addEventListener('click', function () {
-					const id = this.getAttribute('data-id');
-					const feedback = document.querySelector(`assessFeedback[data-id="${id}"]`);
-					if (feedback) {
-						feedback.style.display = 'block';
-					}
-				});
-			});
-			//닫기
-			document.querySelectorAll('quizBtn[data-skill="reset"]').forEach(btn => {
-				btn.addEventListener('click', function () {
-					const ids = this.getAttribute('data-id').split(' ');
-					ids.forEach(id => {
+			<script>
+				// 문자료 이벤트 
+				document.addEventListener('click', function (e) {
+					// 퀴즈 버튼 클릭
+					if (e.target.matches('quizBtn')) {
+						const id = e.target.getAttribute('data-id');
 						const feedback = document.querySelector(`assessFeedback[data-id="${id}"]`);
 						if (feedback) {
-							feedback.style.display = 'none';
+							feedback.style.display = 'block';
 						}
-					});
+					}
+
+					// 리셋 버튼 클릭
+					if (e.target.matches('quizBtn[data-skill="reset"]')) {
+						const ids = e.target.getAttribute('data-id').split(' ');
+						ids.forEach(id => {
+							const feedback = document.querySelector(`assessFeedback[data-id="${id}"]`);
+							if (feedback) {
+								feedback.style.display = 'none';
+							}
+						});
+					}
 				});
-			});
-		</script>
+			</script>
 
 	</main>
 </body>
