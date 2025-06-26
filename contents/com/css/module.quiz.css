@@ -146,6 +146,12 @@ quizItem[data-state] feedbackItem{
  	[data-response-type="word"][data-no="7"]:after{content:'⑦';}
  	[data-response-type="word"][data-no="8"]:after{content:'⑧';}
  	[data-response-type="word"][data-no="9"]:after{content:'⑨';}
+ 	[data-response-type="word"][data-no="10"]:after{content:'⑩';}
+ 	[data-response-type="word"][data-no="11"]:after{content:'⑪';}
+ 	[data-response-type="word"][data-no="12"]:after{content:'⑫';}
+ 	[data-response-type="word"][data-no="13"]:after{content:'⑬';}
+ 	[data-response-type="word"][data-no="14"]:after{content:'⑭';}
+ 	[data-response-type="word"][data-no="15"]:after{content:'⑮';}
  	
 /**===============
  * 	ox 기능

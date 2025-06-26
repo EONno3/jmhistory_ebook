@@ -23,109 +23,52 @@
 	<script type="text/javascript" src="../../[src]/js/popup.skill.js"></script>
 	<script type="text/javascript" src="../../[src]/js/popup.view.js"></script>
 	<!-- VIEW -->
-	<link rel="stylesheet" type="text/css" href="../../../popup/css/popup-group.css" />
 	<!--link rel="stylesheet" type="text/css" href="index.css" />
     <script type="text/javascript" src="index.js" ></script-->
 </head>
 
 <body>
-	<!--화면 전체 영역-->
-	<div id="screen" data-lesson="4">
-		<!--콘텐츠 전체 영역-->
-		<main id="content">
-			<header id="head">
-				<div id="path">
-					<div>
-						<p data-path="lesson"><span class="icon">IV</span></p>
-					</div>
-					<div>
-						<p data-path="chapter"><span class="icon">1.</span> <span>조선의 성립</span></p>
-					</div>
-					<div>
-						<p data-path="corner" style="display: block;">
-							<span class="icon"></span>
-							<span></span>
-						</p>
-					</div>
+	<main id="popup-view">
+
+		<!--data-tab="아이콘 타입"-->
+		<div data-skill="tab">
+
+			<!--data-tab="1~|video|image"-->
+			<div data-tab="video">
+				<!--질문-->
+				<div data-skill="video" data-src="res/MH2-4-1-01_2.mp4">
+					<img alt="동영상" src="res/동영상.jpg" data-ui="w:720 h:720">
 				</div>
+			</div>
+			<!--data-tab="1~|video|image"-->
+			<div data-tab="1">
+				<!--질문-->
+				<h2 data-question="Q" data-ui="LS:-0.5"><span>●</span> <span>태조 이성계와 정도전이 수도 건설 계획에 대해 논의하고 있습니다. 한양을<br> 건설하며
+						세운 유교적 덕목이 담긴
+						건축물에는 어떤 것이 있을까요?</span></h2>
 
-				<div id="page">
-					<div class="pageBox">
-						<p>
-							<span class="icon">북</span>
-							<span class="page">112</span> <span>쪽 바로 가기</span>
-						</p>
-					</div>
-				</div>
-			</header>
-			<section id="body">
-				<!-- 팝업 영역 -->
-				<main id="popup-view">
+				<quizItem data-id="q-1" data-ui="BG:res/table.png h:500">
 
-					<!--data-tab="아이콘 타입"-->
-					<div data-skill="tab">
+					<assessmentItem data-response-type="show" data-box="종이">
 
-						<!--data-tab="1~|video|image"-->
-						<div data-tab="video">
-							<!--질문-->
-							<div data-skill="video" data-src="res/MH2-4-1-01_2.mp4">
-								<img alt="동영상" src="res/동영상.jpg" data-ui="w:720 h:720">
+						<assessFeedback>
+							<span data-icon="예시 답안">예시 답안</span>
+							<div>
+								<p>사대문의 이름에 ‘인’과 ‘예’와 같은 유교 덕목의 내용이 들어가 있다.</p>
 							</div>
-						</div>
-						<!--data-tab="1~|video|image"-->
-						<div data-tab="1">
-							<!--질문-->
-							<h2 data-question="Q" data-ui="LS:-0.5"><span>●</span> <span>태조 이성계와 정도전이 수도 건설 계획에 대해 논의하고 있습니다. 한양을<br> 건설하며 세운 유교적 덕목이 담긴
-									건축물에는 어떤 것이 있을까요?</span></h2>
 
-							<quizItem data-id="q-1" data-ui="BG:res/table.png h:500">
+							<quizBtn data-id="q-1" data-skill="reset" class="rightTop">다시하기</quizBtn>
+						</assessFeedback>
 
-								<assessmentItem data-response-type="show" data-box="종이">
+						<quizBtn data-id="q-1" data-skill="answer" class="center">정답</quizBtn>
 
-									<assessFeedback>
-										<span data-icon="예시 답안">예시 답안</span>
-										<div>
-											<p>사대문의 이름에 ‘인’과 ‘예’와 같은 유교 덕목의 내용이 들어가 있다.</p>
-										</div>
+					</assessmentItem>
 
-										<quizBtn data-id="q-1" data-skill="reset" class="rightTop">다시하기</quizBtn>
-									</assessFeedback>
+				</quizItem>
+			</div>
+		</div>
 
-									<quizBtn data-id="q-1" data-skill="answer" class="center">정답</quizBtn>
-
-								</assessmentItem>
-
-							</quizItem>
-						</div>
-					</div>
-
-				</main>
-			</section>
-			<footer id="foot">
-				<nav>
-					<ul id="nav">
-						<li>
-							<button data-type="save"><span>진도 저장</span></button>
-						</li>
-						<li>
-							<button data-type="tools"><span>수업 도구</span></button>
-						</li>
-					</ul>
-					<section id="tools">
-						<ul>
-							<li><button data-btn-plugin="blackboard"><span>칠판</span></button></li>
-							<li><button data-btn-plugin="drawing"><span>그리기</span></button></li>
-							<li><button data-btn-plugin="blind"><span>깜깜이</span></button></li>
-							<li><button data-btn-plugin="pick"><span>발표자 뽑기</span></button></li>
-							<li><button data-btn-plugin="timer"><span>타이머</span></button></li>
-							<li><button data-btn-plugin="groups"><span>모둠 스티커판</span></button></li>
-							<li><button data-btn-plugin="attention"><span>주의 집중</span></button></li>
-						</ul>
-					</section>
-				</nav>
-			</footer>
-		</main>
-	</div>
+	</main>
 </body>
 
 </html>

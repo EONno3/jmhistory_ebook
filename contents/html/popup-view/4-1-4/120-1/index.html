@@ -23,168 +23,109 @@
 	<script type="text/javascript" src="../../[src]/js/popup.skill.js"></script>
 	<script type="text/javascript" src="../../[src]/js/popup.view.js"></script>
 	<!-- VIEW -->
-	<link rel="stylesheet" type="text/css" href="../../../popup/css/popup-group.css" />
 	<!--link rel="stylesheet" type="text/css" href="index.css" />
     <script type="text/javascript" src="index.js" ></script-->
 </head>
 
 <body>
-	<!--화면 전체 영역-->
-	<div id="screen" data-lesson="4">
-		<!--콘텐츠 전체 영역-->
-		<main id="content">
-			<header id="head">
-				<div id="path">
-					<div>
-						<p data-path="lesson"><span class="icon">IV</span></p>
+	<main id="popup-view">
+		<!--data-tab="아이콘 타입"-->
+		<div data-skill="tab">
+			<!--data-tab="1~|video|image"-->
+			<div data-tab="image">
+				<header>
+					<!--주제-->
+					<h1 data-subject="탐구하기"><span>탐구하기</span> <span>훈민정음의 창제와 활용</span></h1>
+				</header>
+
+				<div class="com-flex gap-40">
+					<div data-box="설명" data-ui="w:669">
+						<p data-ui="Ti:10"><b> | 자료 1 | 훈민정음 창제 목적</b></p>
+
+						<div data-box="브라운" style="height: 359px;">
+							<p data-ui="Ti:30 Ta:j"> …… 이에 새로 스물여덟 자를 만드니, 사람마다 하여금 쉬이 익혀 날마다 씀에 편안하게 하고자 할 따름이라. 
+
+							</p>
+							<p data-ui="Ta:r"><small>-『훈민정음』 언해본</small></p>
+						</div>
 					</div>
-					<div>
-						<p data-path="chapter"><span class="icon">1.</span> <span>조선의 성립</span></p>
-					</div>
-					<div>
-						<p data-path="corner" style="display: block;">
-							<span class="icon">04</span>
-							<span>훈민정음이 창제되고 민족 문화가 발달하다</span>
-						</p>
-					</div>
-				</div>
-
-				<div id="page">
-					<div class="pageBox">
-						<p>
-							<span class="icon">북</span>
-							<span class="page">120</span> <span>쪽 바로 가기</span>
-						</p>
-					</div>
-				</div>
-			</header>
-			</section>
-			<section id="body">
-				<!-- 팝업 영역 -->
-				<main id="popup-view">
-					<!--data-tab="아이콘 타입"-->
-					<div data-skill="tab">
-						<!--data-tab="1~|video|image"-->
-						<div data-tab="image">
-							<header>
-								<!--주제-->
-								<h1 data-subject="탐구하기"><span>탐구하기</span> <span>훈민정음의 창제와 활용</span></h1>
-							</header>
-
-							<div class="com-flex gap-40">
-								<div data-box="설명" data-ui="w:669">
-									<p data-ui="Ti:10"><b> | 자료 1 | 훈민정음 창제 목적</b></p>
-
-									<div data-box="브라운" style="height: 359px;">
-										<p data-ui="Ti:30 Ta:j"> …… 이에 새로 스물여덟 자를 만드니, 사람마다 하여금 쉬이 익혀 날마다 씀에 편안하게 하고자 할 따름이라. 
-
-										</p>
-										<p data-ui="Ta:r"><small>-『훈민정음』 언해본</small></p>
-									</div>
-								</div>
-								<div data-box="설명" data-ui="w:1030">
-									<p data-ui="Ti:10"><b> | 자료 2 | 나신걸의 한글 편지</b></p>
-									<div data-box="브라운" style="height: 359px;">
-										<div class="com-flex">
+					<div data-box="설명" data-ui="w:1030">
+						<p data-ui="Ti:10"><b> | 자료 2 | 나신걸의 한글 편지</b></p>
+						<div data-box="브라운" style="height: 359px;">
+							<div class="com-flex">
 
 
-											<p data-ui="mr:20  w:516"><img src="res/120-1.png" /></p>
-											<p data-ui="Ti:30 Ta:j mt:0" class="col-1"> 하급 군관 나신걸이 부인
-												에게 보낸 한글 편지이다.
-												가족에 대한 그리움과 집
-												안일 처리 문제에 대한 내
-												용이 담겨 있다.
-											</p>
-											 
-										</div>
-										</p>
-
-									</div>
-								</div>
+								<p data-ui="mr:20  w:516"><img src="res/120-1.png" /></p>
+								<p data-ui="Ti:30 Ta:j mt:0" class="col-1"> 하급 군관 나신걸이 부인
+									에게 보낸 한글 편지이다.
+									가족에 대한 그리움과 집
+									안일 처리 문제에 대한 내
+									용이 담겨 있다.
+								</p>
+								 
 							</div>
-						</div>
+							</p>
 
-						<!--data-tab="1~|video|image"-->
-						<div data-tab="1">
-							<!--질문-->
-							<h2 data-question="녹색" data-ui="mb:90">
-								<span>1</span>
-								<span>| 자료 1 |을 읽고, 훈민정음을 창제한 까닭을 써 보자.</span>
-							</h2>
-
-							<quizItem data-id="q-1" data-ui="h:560">
-								<assessmentItem data-response-type="show" data-box="종이" data-ui="h:100%">
-									<assessFeedback>
-										<span data-icon="예시 답안">예시 답안</span>
-
-										<div>
-											<p data-ui="Ti:35"> 백성들이 문자를 쉽게 익히고 사용할 수 있게 하기 위해 훈민정음을
-												창제하였다.
-											</p>
-										</div>
-
-										<quizBtn data-id="q-1" data-skill="reset" class="rightTop">다시하기</quizBtn>
-									</assessFeedback>
-
-									<quizBtn data-id="q-1" data-skill="answer" class="center">정답</quizBtn>
-								</assessmentItem>
-							</quizItem>
-						</div>
-
-						<!--data-tab="1~|video|image"-->
-						<div data-tab="2">
-							<!--질문-->
-							<h2 data-question="녹색">
-								<span>2</span>
-								<span>| 자료 2 |를 보고, 훈민정음의 사용으로 백성의 삶이 어떻게 변하였을지 <br>써 보자.
-								</span>
-							</h2>
-
-							<quizItem data-id="q-2" data-ui="h:560">
-								<assessmentItem data-response-type="show" data-box="종이" data-ui="h:100%">
-									<assessFeedback>
-										<span data-icon="예시 답안">예시 답안</span>
-
-										<div>
-											<p>백성들이 문자로 자신의 생각을 표현하고 전달할 수 있게 되었다.
-											</p>
-										</div>
-
-										<quizBtn data-id="q-2" data-skill="reset" class="rightTop">다시하기</quizBtn>
-									</assessFeedback>
-
-									<quizBtn data-id="q-2" data-skill="answer" class="center">정답</quizBtn>
-								</assessmentItem>
-							</quizItem>
 						</div>
 					</div>
-				</main>
-			</section>
-			<footer id="foot">
-				<nav>
-					<ul id="nav">
-						<li>
-							<button data-type="save"><span>진도 저장</span></button>
-						</li>
-						<li>
-							<button data-type="tools"><span>수업 도구</span></button>
-						</li>
-					</ul>
-					<section id="tools">
-						<ul>
-							<li><button data-btn-plugin="blackboard"><span>칠판</span></button></li>
-							<li><button data-btn-plugin="drawing"><span>그리기</span></button></li>
-							<li><button data-btn-plugin="blind"><span>깜깜이</span></button></li>
-							<li><button data-btn-plugin="pick"><span>발표자 뽑기</span></button></li>
-							<li><button data-btn-plugin="timer"><span>타이머</span></button></li>
-							<li><button data-btn-plugin="groups"><span>모둠 스티커판</span></button></li>
-							<li><button data-btn-plugin="attention"><span>주의 집중</span></button></li>
-						</ul>
-					</section>
-				</nav>
-			</footer>
-		</main>
-	</div>
+				</div>
+			</div>
+
+			<!--data-tab="1~|video|image"-->
+			<div data-tab="1">
+				<!--질문-->
+				<h2 data-question="녹색" data-ui="mb:90">
+					<span>1</span>
+					<span>| 자료 1 |을 읽고, 훈민정음을 창제한 까닭을 써 보자.</span>
+				</h2>
+
+				<quizItem data-id="q-1" data-ui="h:560">
+					<assessmentItem data-response-type="show" data-box="종이" data-ui="h:100%">
+						<assessFeedback>
+							<span data-icon="예시 답안">예시 답안</span>
+
+							<div>
+								<p data-ui="Ti:35"> 백성들이 문자를 쉽게 익히고 사용할 수 있게 하기 위해 훈민정음을
+									창제하였다.
+								</p>
+							</div>
+
+							<quizBtn data-id="q-1" data-skill="reset" class="rightTop">다시하기</quizBtn>
+						</assessFeedback>
+
+						<quizBtn data-id="q-1" data-skill="answer" class="center">정답</quizBtn>
+					</assessmentItem>
+				</quizItem>
+			</div>
+
+			<!--data-tab="1~|video|image"-->
+			<div data-tab="2">
+				<!--질문-->
+				<h2 data-question="녹색">
+					<span>2</span>
+					<span>| 자료 2 |를 보고, 훈민정음의 사용으로 백성의 삶이 어떻게 변하였을지 <br>써 보자.
+					</span>
+				</h2>
+
+				<quizItem data-id="q-2" data-ui="h:560">
+					<assessmentItem data-response-type="show" data-box="종이" data-ui="h:100%">
+						<assessFeedback>
+							<span data-icon="예시 답안">예시 답안</span>
+
+							<div>
+								<p>백성들이 문자로 자신의 생각을 표현하고 전달할 수 있게 되었다.
+								</p>
+							</div>
+
+							<quizBtn data-id="q-2" data-skill="reset" class="rightTop">다시하기</quizBtn>
+						</assessFeedback>
+
+						<quizBtn data-id="q-2" data-skill="answer" class="center">정답</quizBtn>
+					</assessmentItem>
+				</quizItem>
+			</div>
+		</div>
+	</main>
 </body>
 
 </html>

@@ -23,174 +23,116 @@
 	<script type="text/javascript" src="../../[src]/js/popup.skill.js"></script>
 	<script type="text/javascript" src="../../[src]/js/popup.view.js"></script>
 	<!-- VIEW -->
-	<link rel="stylesheet" type="text/css" href="../../../popup/css/popup-group.css" />
 	<!--link rel="stylesheet" type="text/css" href="index.css" />
     <script type="text/javascript" src="index.js" ></script-->
 </head>
 
 <body>
-	<!--화면 전체 영역-->
-	<div id="screen" data-lesson="4">
-		<!--콘텐츠 전체 영역-->
-		<main id="content">
-			<header id="head">
-				<div id="path">
-					<div>
-						<p data-path="lesson"><span class="icon">IV</span></p>
-					</div>
-					<div>
-						<p data-path="chapter"><span class="icon">1.</span> <span>조선의 성립</span></p>
-					</div>
-					<div>
-						<p data-path="corner" style="display: block;">
-							<span class="icon">02 </span>
-							<span>유교 이념에 따라 체제를 정비하다</span>
-						</p>
-					</div>
+	<main id="popup-view">
+		<!--data-tab="아이콘 타입"-->
+		<div data-skill="tab">
+			<!--data-tab="1~|video|image"-->
+			<div data-tab="image">
+				<header>
+					<!--주제-->
+					<h1 data-subject="탐구하기"><span>탐구하기</span> <span>조선의 정치·행정의 중심: 육조 거리</span></h1>
+				</header>
+				<div data-skill="img" class="center">
+					<img src="res/115.jpg" />
 				</div>
+			</div>
+			<!--data-tab="1~|video|image"-->
+			<div data-tab="1">
+				<!--질문-->
+				<h2 data-question="녹색">
+					<span>1</span>
+					<span>㉠, ㉡ 조직의 업무를 조사하여 각각 써 보자.</span>
+				</h2>
 
-				<div id="page">
-					<div class="pageBox">
-						<p>
-							<span class="icon">북</span>
-							<span class="page">115</span> <span>쪽 바로 가기</span>
-						</p>
-					</div>
+				<quizItem data-id="q-1" data-ui="h:560">
+					<assessmentItem data-response-type="show" data-box="종이" data-ui="h:100%">
+						<assessFeedback>
+							<span data-icon="예시 답안">예시 답안</span>
+
+							<div>
+								<p> ㉠: 나라의 사법과 형벌에 관한 일을 담당하였다. </p>
+								<p> ㉡: 3정승이 합의하여 국정을 총괄하였다.</p>
+							</div>
+
+							<quizBtn data-id="q-1" data-skill="reset" class="rightTop">다시하기</quizBtn>
+						</assessFeedback>
+
+						<quizBtn data-id="q-1" data-skill="answer" class="center">정답</quizBtn>
+					</assessmentItem>
+				</quizItem>
+			</div>
+
+			<!--data-tab="1~|video|image"-->
+			<div data-tab="2">
+				<!--질문-->
+				<h2 data-question="녹색">
+					<span>2</span>
+					<span>내가 조선 시대의 관리가 된다면 일하고 싶은 조직을 고르고, 조직의 업<br>무와 관련하여 그 까닭을 써 보자. <quizBtn data-connect="1"
+							data-id="q-3 q-4" data-skill="reset">정답</quizBtn></span>
+				</h2>
+
+				<div data-table="파랑" data-ui="w:1640 mx:auto Ta:c">
+					<table>
+						<colgroup>
+							<col width="400px">
+							<col width="auto">
+						</colgroup>
+						<tr>
+							<th>
+								<p>일하고 <br />
+									싶은 조직</p>
+							</th>
+							<td data-ui="left">
+								<quizItem data-id="q-3">
+									<assessmentItem data-response-type="show">
+										<assessFeedback>
+											<span data-icon="예시 답안">예시 답안</span>
+											<div>
+												<p>예조</p>
+											</div>
+										</assessFeedback>
+
+										<quizBtn data-id="q-3" data-connect="1" data-skill="answer" class="center">정답</quizBtn>
+									</assessmentItem>
+								</quizItem>
+							</td>
+						</tr>
+
+						<tr>
+							<th>
+								<p>까닭</p>
+							</th>
+
+							<td data-ui="left">
+								<quizItem data-id="q-4">
+									<assessmentItem data-response-type="show">
+										<assessFeedback>
+											<span data-icon="예시 답안">예시 답안</span>
+											<div>
+												<p data-ui="Ti:30"> 외교관이 되어 외교 활동으로 국익을 지키는 꿈이 있기 때문에 예조에서 일하고 싶다.</p>
+											</div>
+										</assessFeedback>
+
+										<quizBtn data-id="q-4" data-connect="1" data-skill="answer" class="center">정답</quizBtn>
+									</assessmentItem>
+								</quizItem>
+							</td>
+						</tr>
+					</table>
+					<style>
+						table td {
+							height: 266px;
+						}
+					</style>
 				</div>
-			</header>
-			<section id="body">
-				<!-- 팝업 영역 -->
-				<main id="popup-view">
-					<!--data-tab="아이콘 타입"-->
-					<div data-skill="tab">
-						<!--data-tab="1~|video|image"-->
-						<div data-tab="image">
-							<header>
-								<!--주제-->
-								<h1 data-subject="탐구하기"><span>탐구하기</span> <span>조선의 정치·행정의 중심: 육조 거리</span></h1>
-							</header>
-							<div data-skill="img" class="center">
-								<img src="res/115.jpg" />
-							</div>
-						</div>
-						<!--data-tab="1~|video|image"-->
-						<div data-tab="1">
-							<!--질문-->
-							<h2 data-question="녹색">
-								<span>1</span>
-								<span>㉠, ㉡ 조직의 업무를 조사하여 각각 써 보자.</span>
-							</h2>
-
-							<quizItem data-id="q-1" data-ui="h:560">
-								<assessmentItem data-response-type="show" data-box="종이" data-ui="h:100%">
-									<assessFeedback>
-										<span data-icon="예시 답안">예시 답안</span>
-
-										<div>
-											<p> ㉠: 나라의 사법과 형벌에 관한 일을 담당하였다. </p>
-											<p> ㉡: 3정승이 합의하여 국정을 총괄하였다.</p>
-										</div>
-
-										<quizBtn data-id="q-1" data-skill="reset" class="rightTop">다시하기</quizBtn>
-									</assessFeedback>
-
-									<quizBtn data-id="q-1" data-skill="answer" class="center">정답</quizBtn>
-								</assessmentItem>
-							</quizItem>
-						</div>
-
-						<!--data-tab="1~|video|image"-->
-						<div data-tab="2">
-							<!--질문-->
-							<h2 data-question="녹색">
-								<span>2</span>
-								<span>내가 조선 시대의 관리가 된다면 일하고 싶은 조직을 고르고, 조직의 업<br>무와 관련하여 그 까닭을 써 보자. <quizBtn data-connect="1"
-										data-id="q-3 q-4" data-skill="reset">정답</quizBtn></span>
-							</h2>
-
-							<div data-table="파랑" data-ui="w:1640 mx:auto Ta:c">
-								<table>
-									<colgroup>
-										<col width="400px">
-										<col width="auto">
-									</colgroup>
-									<tr>
-										<th>
-											<p>일하고 <br />
-												싶은 조직</p>
-										</th>
-										<td data-ui="left">
-											<quizItem data-id="q-3">
-												<assessmentItem data-response-type="show">
-													<assessFeedback>
-														<span data-icon="예시 답안">예시 답안</span>
-														<div>
-															<p>예조</p>
-														</div>
-													</assessFeedback>
-
-													<quizBtn data-id="q-3" data-connect="1" data-skill="answer" class="center">정답</quizBtn>
-												</assessmentItem>
-											</quizItem>
-										</td>
-									</tr>
-
-									<tr>
-										<th>
-											<p>까닭</p>
-										</th>
-
-										<td data-ui="left">
-											<quizItem data-id="q-4">
-												<assessmentItem data-response-type="show">
-													<assessFeedback>
-														<span data-icon="예시 답안">예시 답안</span>
-														<div>
-															<p data-ui="Ti:30"> 외교관이 되어 외교 활동으로 국익을 지키는 꿈이 있기 때문에 예조에서 일하고 싶다.</p>
-														</div>
-													</assessFeedback>
-
-													<quizBtn data-id="q-4" data-connect="1" data-skill="answer" class="center">정답</quizBtn>
-												</assessmentItem>
-											</quizItem>
-										</td>
-									</tr>
-								</table>
-								<style>
-									table td {
-										height: 266px;
-									}
-								</style>
-							</div>
-						</div>
-					</div>
-				</main>
-			</section>
-			<footer id="foot">
-				<nav>
-					<ul id="nav">
-						<li>
-							<button data-type="save"><span>진도 저장</span></button>
-						</li>
-						<li>
-							<button data-type="tools"><span>수업 도구</span></button>
-						</li>
-					</ul>
-					<section id="tools">
-						<ul>
-							<li><button data-btn-plugin="blackboard"><span>칠판</span></button></li>
-							<li><button data-btn-plugin="drawing"><span>그리기</span></button></li>
-							<li><button data-btn-plugin="blind"><span>깜깜이</span></button></li>
-							<li><button data-btn-plugin="pick"><span>발표자 뽑기</span></button></li>
-							<li><button data-btn-plugin="timer"><span>타이머</span></button></li>
-							<li><button data-btn-plugin="groups"><span>모둠 스티커판</span></button></li>
-							<li><button data-btn-plugin="attention"><span>주의 집중</span></button></li>
-						</ul>
-					</section>
-				</nav>
-			</footer>
-		</main>
-	</div>
+			</div>
+		</div>
+	</main>
 </body>
 
 </html>

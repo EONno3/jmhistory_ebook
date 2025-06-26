@@ -142,10 +142,14 @@ quizItem assessFeedback quizBtn[data-skill="reset"].on{
 	text-align:center;line-height:93.5px;
 	font-size:45px;
 }
-	[data-response-type] .box.on{
+/* 클릭 불필요한 퀴즈 항목의 경우 'on' 클래스 비활성화 - khr*/
+	[data-response-type]:not(.quiz-table) .box.on{
 		background-color:#cce6fd;
 	}
-
+/* 정답 선택 시 활성화 - khr */
+	[data-response-type] .box.active{
+		background-color:#cce6fd;
+	}
 
 	
 
@@ -174,7 +178,7 @@ em{
 	font-style:normal;
 }
 
-/* 문자표 */
+/* 문자표 - khr  */
 [data-response-type].quiz-table itembody{
 	display: flex;
 	flex-direction: column;
@@ -183,6 +187,10 @@ em{
 [data-response-type].quiz-table p{
 	display: flex;
 	flex: 1;
+}
+/* 활성화 영역 */
+[data-response-type].quiz-table assessFeedback{
+	z-index:-1;
 }
 
 [data-response-type].quiz-table p:last-child .box{
@@ -203,6 +211,7 @@ em{
 	border-radius: 20px;
 	border: 3px solid #6F9BC8;
   pointer-events: none; 
+	z-index: 1;
 }
 [data-response-type].quiz-table .box{
 	flex:1;
@@ -341,7 +350,7 @@ h1 b{color:#fff579;}
 	text-align: justify;
 	font-size: 47px;
 	font-weight: 800;
-	line-height: 1.8;
+	line-height: 89px;
 }
 
 /* 아이콘 */
