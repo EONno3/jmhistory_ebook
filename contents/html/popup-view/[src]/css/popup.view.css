@@ -524,7 +524,11 @@ header{margin-bottom:40px;}
 		 font-weight: 700;
 		 line-height: 45px;
 	}
-	
+
+	[data-box="브라운"] .text dl{
+    text-indent: 0;
+		line-height: 60px;
+	}
 	
 	/**=============*/
 
@@ -640,7 +644,8 @@ header{margin-bottom:40px;}
 		[data-subject="?"]>span:nth-child(1){
 			width:101px;height:220px;
 			position:absolute;
-			left:50px;top:-25px;
+			left:50px;top:50%;
+			transform: translateY(-50%);
 			background-image:url('../../[res]/titles/물음표.png');
 		}
 		[data-subject="?"]>span:nth-child(2){
