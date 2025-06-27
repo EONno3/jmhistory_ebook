@@ -142,11 +142,10 @@ quizItem assessFeedback quizBtn[data-skill="reset"].on{
 	text-align:center;line-height:93.5px;
 	font-size:45px;
 }
-/* 클릭 불필요한 퀴즈 항목의 경우 'on' 클래스 비활성화 - khr*/
-	[data-response-type]:not(.quiz-table) .box.on{
+/* 정답 선택 시 활성화 */
+	[data-response-type] .box.on{
 		background-color:#cce6fd;
 	}
-/* 정답 선택 시 활성화 - khr */
 	[data-response-type] .box.active{
 		background-color:#cce6fd;
 	}
@@ -193,15 +192,14 @@ em{
 	z-index:-1;
 }
 
-[data-response-type].quiz-table p:last-child .box{
-	border-bottom: 0;
+[data-response-type].quiz-table p:first-child .box{
+	border-top: 0;
 }
 
-[data-response-type].quiz-table .box:last-child{
-	border-right: 0;
+[data-response-type].quiz-table .box:first-child{ 
+	border-left: 0;
 }
 [data-response-type].quiz-table::after{
-
 	content:'';
 	position: absolute;
 	top:0;
@@ -216,16 +214,18 @@ em{
 [data-response-type].quiz-table .box{
 	flex:1;
 stroke: #6F9BC8;
-border-right:3px dashed #6F9BC8;
-border-bottom:3px dashed #6F9BC8;
+border-left:3px dashed #6F9BC8;
+border-top:3px dashed #6F9BC8;
 display: flex;
 align-items: center;
 justify-content: center;
 width: auto;
 height: auto;
-line-height: 1;
+line-height: 86px;
+/*background-image: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='3'%3E%3Ccircle cx='1.5' cy='1.5' r='1.5' fill='%236F9BC8' /%3E%3C/svg%3E");
+background-repeat: repeat-x;
+background-size: 10px 3px;*/
 }
-
 	[data-response-type].quiz-table[data-color="오렌지"]::after{
    border-color:#D57332 ;
 
@@ -329,7 +329,9 @@ h1 b{color:#fff579;}
 .c-text-3{
 	color:#595757;
 }
-
+.primary{
+	color:#0081F4;
+}
 .d-i-bloxk{
 	display: inline-block;
 }
@@ -354,7 +356,7 @@ h1 b{color:#fff579;}
 }
 .title-2{
 	text-align: justify;
-	font-size: 40px;
+	font-size: 42px;
 	font-weight: 800;
 	line-height: 50px;
 	color:#000;
@@ -367,11 +369,26 @@ h1 b{color:#fff579;}
 	color:#000;
 }
 
+
 /* 아이콘 */
 .icon-arrow-l{	
 	background:url('../../[res]/icons/arrow-l.png') no-repeat center;
 	width: 38px;
 	height: 29px;
+	display: inline-block;
+	background-size: contain;
+}
+.icon-arrow-r{	
+	background:url('../../[res]/icons/arrow-r.png') no-repeat center;
+	width: 38px;
+	height: 29px;
+	display: inline-block;
+	background-size: contain;
+}
+.icon-arrow-r-sm{	
+	background:url('../../[res]/icons/arrow-r.png') no-repeat center;
+	width: 20px;
+	height: 15px;
 	display: inline-block;
 	background-size: contain;
 }
@@ -492,6 +509,22 @@ header{margin-bottom:40px;}
 		position:absolute;left:20px;top:15px;
 		font-size:0;
 	}
+
+	[data-box="브라운"].p-sm{
+    padding: 30px;
+	}
+	[data-box="브라운"] .text{
+     font-size: 40px;
+		 font-weight: 700;
+		 line-height: 55px;
+		 text-indent: 30px;
+	}
+	[data-box="브라운"] .text-sm{
+     font-size: 32px;
+		 font-weight: 700;
+		 line-height: 45px;
+	}
+	
 	
 	/**=============*/
 
@@ -1093,7 +1126,15 @@ table td[data-ui="left"]{
 	line-height: 1.25;
 	padding-bottom: 30px;
 }
-
+[data-table="파랑"] table td .arrow-r{
+		background:url('../../[res]/icons/arrow-r-bk.png') no-repeat center / cover;
+		width: 32px;
+		height: 27px;
+		position: relative;
+		top:15px;
+		display: inline-block;
+		margin-inline: 10px;
+}
 /**=============
  * 	quizItem
  =============*/
@@ -1596,7 +1637,6 @@ quizItem[data-design="단어"]{
 		width:74px;height:69px;
 		background-image:url('../../[res]/btns/btn-no.png'); 
 	}
-
 
 
 
