@@ -125,7 +125,7 @@ quizItem assessFeedback quizBtn[data-skill="reset"].on{
 		width:67px; height:67px;
 		border:6px solid #f00;
 		border-radius:100px;
-		
+	
 		position:absolute; left:50%; top:50%;
 		transform:translate(-50%, -50%);
 	}
@@ -1123,7 +1123,7 @@ table td[data-ui="left"]{
 	border-right: 0;
 }
 [data-table="파랑"] table td p{
-	line-height: 1.25;
+	line-height: 1.5;
 	padding-bottom: 30px;
 }
 [data-table="파랑"] table td .arrow-r{
@@ -1131,9 +1131,14 @@ table td[data-ui="left"]{
 		width: 32px;
 		height: 27px;
 		position: relative;
-		top:15px;
+		top:18px;
 		display: inline-block;
 		margin-inline: 10px;
+}
+[data-table="파랑"] table td  [data-note="-"],
+[data-table="파랑"] table td  [data-note="·"]{
+	line-height: 1.5;
+	padding-bottom: 0;
 }
 /**=============
  * 	quizItem
