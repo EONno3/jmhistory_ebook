@@ -98,7 +98,7 @@ return{
 		var obj;
 		var $lesson, $title, $ul;
 		
-		var arr=['','Ⅰ ', 'Ⅱ ', 'Ⅲ ', 'Ⅳ ', 'Ⅴ ', 'Ⅵ ', 'Ⅶ ', 'Ⅷ ', 'Ⅸ ', 'Ⅹ ']
+		var arr=['Ⅰ ', 'Ⅱ ', 'Ⅲ ', 'Ⅳ ', 'Ⅴ ', 'Ⅵ ', 'Ⅶ ', 'Ⅷ ', 'Ⅸ ', 'Ⅹ ']
 		var is=false;
 		var _p;
 		for(var i=0; i<list.length; i++){
