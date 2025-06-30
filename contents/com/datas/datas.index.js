@@ -96,7 +96,6 @@ IL.push(IL_1={list:[], page:110, icon:'Ⅳ', title:'조선의 성립과 발전'}
 		/*팝업 리스트 */
 		IL_2.list.push({page:133, icon:'01', title:'왜란으로 동아시아 질서가 변화하다'});
 		IL_2.list.push({page:137, icon:'02', title:'호란으로 동아시아 질서가 재편성되다'});	
-		
 /*대단원 */
 IL.push(IL_1={list:[], page:142, icon:'Ⅴ', title:'조선 사회의 변동'});
 	/*차시 목차 */
