@@ -363,5 +363,27 @@
 		</div>
 	</main>
 </body>
+<script>
+try {
+  const chapterElements = parent.document.querySelectorAll('[data-path="chapter"]');
+  chapterElements.forEach(el => el.remove());
+} catch (error) {
+  console.error('부모 창 접근 실패:', error);
+}
+const cornerElements = parent.document.querySelectorAll('[data-path="corner"]');
 
+cornerElements.forEach(el => {
+  const spans = el.querySelectorAll('span');
+
+  // 첫 번째 span 제거
+  if (spans[0]) {
+    spans[0].textContent = '';
+  }
+
+  // 두 번째 span 텍스트 변경
+  if (spans[1]) {
+    spans[1].textContent = '조선의 성립과 발전';  // 원하는 텍스트로 바꿔주세요
+  }
+});
+</script>
 </html>
