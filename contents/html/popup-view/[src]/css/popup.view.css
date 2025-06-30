@@ -446,6 +446,9 @@ header{margin-bottom:40px;}
 	[data-box="브라운"]{
 		background-color:#F5F1EE;
 	}
+ [data-box].mh-auto{
+		min-height: auto;
+	}
 
 	[data-box="종이"]:after{
 		content:'';
@@ -524,7 +527,6 @@ header{margin-bottom:40px;}
 		 font-weight: 700;
 		 line-height: 45px;
 	}
-
 	[data-box="브라운"] .text dl{
     text-indent: 0;
 		line-height: 60px;
@@ -588,7 +590,7 @@ header{margin-bottom:40px;}
 			background-image:url('../../[res]/titles/캐릭터.png');
 		}
 		[data-subject="캐릭터-2"]>span:nth-child(1){
-			width:210px;height:220px;
+			width:218px;height:238px;
 			/*position:absolute;
 			left:0px;top:-25px;*/
 			background-image:url('../../[res]/titles/캐릭터-2.png');
@@ -1122,6 +1124,7 @@ table td[data-ui="left"]{
 [data-table="파랑"] table td{
 	background-color:#fff;
 	border-right: 3px solid #00588f;
+  border-left: 3px solid #00588f;
 }
 [data-table="파랑"] table th:last-child,
 [data-table="파랑"] table td:last-child{
@@ -1130,6 +1133,9 @@ table td[data-ui="left"]{
 [data-table="파랑"] table td p{
 	line-height: 1.5;
 	padding-bottom: 30px;
+}
+[data-table="파랑"] table td:first-child{
+	border-left:0;
 }
 [data-table="파랑"] table td .arrow-r{
 		background:url('../../[res]/icons/arrow-r-bk.png') no-repeat center / cover;
