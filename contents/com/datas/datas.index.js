@@ -31,14 +31,14 @@ IL.push(IL_1={list:[], page:42, icon:'Ⅱ', title:'통일신라와 발해'});
 	IL_1.list.push(IL_2={list:[], page:44, icon:'1.', title:'삼국 통일과 발해의 성립'});
 		/*팝업 리스트 */
 		IL_2.list.push({page:45, icon:'01', title:'고구려가 수·당의 침략을 막아 내다'});
-		IL_2.list.push({page:47, icon:'02', title:'신라가 삼국을 통일하고 2 발해가 성립하다'});
+		IL_2.list.push({page:47, icon:'02', title:'신라가 삼국을 통일하고 발해가 성립하다'});
 		
 	/*차시 목차 */
 	IL_1.list.push(IL_2={list:[], page:52, icon:'2.', title:'통일신라와 발해의 정치'});
 		/*팝업 리스트 */
-		IL_2.list.push({page:53, icon:'01', title:'통일신라가 국왕 중심의 1 통치 체제를 마련하다'});
+		IL_2.list.push({page:53, icon:'01', title:'통일신라가 국왕 중심의 통치 체제를 마련하다'});
 		IL_2.list.push({page:55, icon:'02', title:'발해가 해동성국이라 불리다'});
-		IL_2.list.push({page:57, icon:'03', title:'신라 사회가 동요하고 3 후삼국이 성립하다'});
+		IL_2.list.push({page:57, icon:'03', title:'신라 사회가 동요하고 후삼국이 성립하다'});
 	
 	/*차시 목차 */
 	IL_1.list.push(IL_2={list:[], page:60, icon:'3.', title:'통일신라와 발해의 문화'});
@@ -60,7 +60,7 @@ IL.push(IL_1={list:[], page:72, icon:'Ⅲ', title:'고려의 성립과 변천'})
 		/*팝업 리스트 */
 		IL_2.list.push({page:81, icon:'01', title:'문벌 사회가 형성되다'});
 		IL_2.list.push({page:83, icon:'02', title:'무신이 권력을 장악하다'});
-		IL_2.list.push({page:86, icon:'03', title:'다원적 국제 질서를 형성하고 3 몽골과 싸우다'});
+		IL_2.list.push({page:86, icon:'03', title:'다원적 국제 질서를 형성하고 몽골과 싸우다'});
 		
 	/*차시 목차 */
 	IL_1.list.push(IL_2={list:[], page:90, icon:'3.', title:'원의 간섭과 고려의 개혁'});
@@ -82,8 +82,8 @@ IL.push(IL_1={list:[], page:110, icon:'Ⅳ', title:'조선의 성립과 발전'}
 		/*팝업 리스트 */
 		IL_2.list.push({page:113, icon:'01', title:'조선이 건국되고 국가의 기틀을 마련하다'});
 		IL_2.list.push({page:115, icon:'02', title:'유교 이념에 따라 체제를 정비하다'});
-		IL_2.list.push({page:118, icon:'03', title:'사대교린을 바탕으로  주변국과 관계를 맺다'});
-		IL_2.list.push({page:120, icon:'04', title:'훈민정음이 창제되고  민족 문화가 발달하다'});
+		IL_2.list.push({page:118, icon:'03', title:'사대교린을 바탕으로 주변국과 관계를 맺다'});
+		IL_2.list.push({page:120, icon:'04', title:'훈민정음이 창제되고 민족 문화가 발달하다'});
 	
 	/*차시 목차 */
 	IL_1.list.push(IL_2={list:[], page:126, icon:'2.', title:'사림의 성장과 성리학적 질서의 확산'});
