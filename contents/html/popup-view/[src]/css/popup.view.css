@@ -1098,6 +1098,9 @@ table th{
 table .ff-2{
 	font-family:'Paper';
 }
+table .ff-1{
+	font-family:'Nanum'; 
+}
 table td{
 	background-color:#f0f0f0;
 	line-height: 1.25;
