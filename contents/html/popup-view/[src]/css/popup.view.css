@@ -187,13 +187,14 @@ em{
 	display: flex;
 	flex: 1;
 }
+
 /* 활성화 영역 */
 [data-response-type].quiz-table assessFeedback{
 	z-index:-1;
 }
 
-[data-response-type].quiz-table p:first-child .box{
-	border-top: 0;
+[data-response-type].quiz-table  p:nth-of-type(1) .box{
+  border-top: 0;
 }
 
 [data-response-type].quiz-table .box:first-child{ 
@@ -403,6 +404,27 @@ h1 b{color:#fff579;}
 .text-line{
 	border-bottom:2px solid #000;
 	padding-bottom: 5px;
+}
+
+/* 보기 */
+.ex-box{
+	position: relative;
+	border:5px solid #231815;
+	padding:35px 50px;
+	border-radius: 30px;
+	font-size: 46px;
+	font-weight: 700;
+	line-height: 50px;
+	align-self: flex-start;
+	min-width: 445px;
+}
+.ex-box .tit{
+	background-color: #fff;
+	font-size: 37px;
+	position: absolute;
+	top:-30px;
+	left:40px;
+	padding-inline: 5px;
 }
 
 /**=============
