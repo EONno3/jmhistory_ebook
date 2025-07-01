@@ -291,15 +291,7 @@ h1 b{color:#fff579;}
 .com-flex > .col-1{
 	flex:1;
 }
-.com-flex.gap-30{
-  gap:30px;
-}
-.com-flex.gap-40{
-  gap:40px;
-}
-.com-flex.gap-50{
-  gap:50px;
-}
+
 .com-flex.align-center{
 	align-items: center;
 }
@@ -597,13 +589,13 @@ header{margin-bottom:40px;}
 	[data-subject="캐릭터-2"],
 	[data-subject="캐릭터-3"]{
 		display: flex;
-		gap:40px;
 		margin-bottom: 0;
 	}
 	[data-subject="캐릭터"] span,
 	[data-subject="캐릭터-2"] span,
 	[data-subject="캐릭터-3"] span{
 		flex: 0 0 auto;
+		margin-right: 40px;
 	}
 		[data-subject="캐릭터"]>span:nth-child(1){
 			width:210px;height:238px;
