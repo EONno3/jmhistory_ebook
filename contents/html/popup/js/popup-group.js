@@ -31,6 +31,7 @@ DEV=(function(){
 	function loadContent(){
 		
 		UTIL.query('#screen').attr('data-lesson', USER.depths[0]+1);
+
 		
 		/*페이지*/
 		var $page=UTIL.query('#page').attr('data-page',USER.page);

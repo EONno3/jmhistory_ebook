@@ -49,7 +49,7 @@
 	.TURN [data-tip]>.tooltip,
 	.TURN .turn-icon>.tooltip{
 		position:absolute;
-		left:22px;
+		left:25px;
 		top:50%;
 		transform:translateY(-50%);
 		z-index:1;
@@ -57,7 +57,7 @@
 		width:70px;
 		height:22px;
 		line-height:20px;
-		padding-inline: 12px 5px;
+		/*padding-inline: 5px;*/
 		border:1.5px solid #FF6253;
 		background-color:#fff;
 		border-radius: 0px 4px 4px 0;
@@ -77,15 +77,19 @@
 	.TURN [data-tip="활동"]>.tooltip,
 	.TURN [data-tip="큐알"]>.tooltip,
 	.TURN [data-tip="형성"]>.tooltip{
-		width:50px;
+		width:45px;
 	}	
 	
 	.TURN [data-tip="보충 자료"]>.tooltip,
 	.TURN [data-tip="용어 정리"]>.tooltip,
 	.TURN [data-tip="단어 체크"]>.tooltip,
 	.TURN [data-tip="내용 정리"]>.tooltip{
-		width:70px;
+		width:64px;
 	}
+		
+	.TURN [data-tip="동영상"]>.tooltip{
+		width:53px;
+	}	
 	
 /* -------
  * 오디오 영역 
