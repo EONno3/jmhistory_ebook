@@ -6,8 +6,8 @@
 /*================================================
  * 배경 설정
  ================================================*/
-#screen{
-	background-image:url('./../ui/bg.png');
+#screen>#content{
+	background:url('./../ui/bg.png') no-repeat center 0;
 }
 
 #content>header{}
@@ -16,7 +16,7 @@
 		left:80px; top:34px;
 	}
 		header #logo>img{
-			height:60px;
+			height:90px;
 		}
 	header [data-btn="close"]{
 		position:absolute;
@@ -33,36 +33,35 @@
 	
 #view{
 	position:absolute;
-    left:115px;
-    top:163px;
-    width:1770px;
+    left:102px;
+    top:162px;
+    width:1774px;
     height:876px;
 }
 	#view section.view-1{
 		position:absolute;
-		left:0px;top:10px;
-		width:436px;
+		left:20px;top:120px;
+		width:433px;
 	}
-		#view section.view-1>ul{
+		/*#view section.view-1>ul{
 			position:absolute;
-			left:20px;top:40px;width:100%;
-		}
+			left:20px;top:40px;
+			width: 100%;
+		}*/
 			#view section.view-1>ul>li{
 				cursor:pointer;
-				
 				font-size:22px;
 				font-weight:900;
 				line-height:54px;
 				letter-spacing:-1px;
 				height:50px;
-				
 				border-radius:22px 0px 0px 22px;
-				padding-left:15px;
+				padding-left: 35px;
 			}
 				#view section.view-1>ul>li.on,
 				#view section.view-1>ul>li:hover{
-					background-color:#fff4b2;
-					color:#3fb295;
+					background-color:#E7F6C7;
+					color:#FF8330;
 				}
 			#view section.view-1>ul>li+li{
 				margin-top:25px;
@@ -93,7 +92,7 @@
 			line-height:62px;
 			color:#fff;
 			
-			background-color:#bdbec0;
+			background-color:#BDBEC0;
 			border-radius:15px 15px 0 0;
 		}
 		#view section.view-2 [data-dp="2"] li+li{
@@ -101,7 +100,7 @@
 		}
 			#view section.view-2 [data-dp="2"] li.on,
 			#view section.view-2 [data-dp="2"] li:hover{
-				background-color:#ff7d1d;
+				background-color:#396EA0;
 			}
 			
 	#view section.view-3{
@@ -112,7 +111,7 @@
 		#view section.view-3 .chapter{
 			line-height:70px;
 			font-size:24px;
-			font-weight:bold;
+			font-weight:800;
 			padding-left:30px;
 		}
 			#view section.view-3 .chapter>[data-icon]:after{
@@ -147,7 +146,7 @@
 		}
 		#view section.view-3 [data-dp="3"]>li.on,
 		#view section.view-3 [data-dp="3"]>li:hover{
-			background-color:#ffe480;
+			background-color:#D0EF91;
 		}
 			#view section.view-3 [data-dp="3"]>li+li{
 				border-left:2px solid #fff;
@@ -166,7 +165,7 @@
 			position:relative;
 			
 			font-size:20px;
-			font-weight:bold;
+			font-weight:700;
 			line-height:70px;
 			text-align:left;
 			
