@@ -35,8 +35,8 @@ DATAS.ebook.events = {
 		y: '205',
 		icon: 'turn/icons/단어 체크.png',
 		tip: '단어 체크',
-		popup: 'MH2-1-1-01_1',
-		group: '11-1'
+		popup: '1-1-1',
+		group: '10-1'
 	}, {
 		idx: '3',
 		type: 'popup',
@@ -46,8 +46,8 @@ DATAS.ebook.events = {
 		y: '290',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-1-1-01_2',
-		group: '11-2'
+		popup: '1-1-1',
+		group: '10-2'
 	}],
 	page_11: [{
 		idx: '1',
@@ -74,7 +74,7 @@ DATAS.ebook.events = {
 	}, {
 		idx: '3',
 		type: 'popup',
-		w: '31',
+		w: '84',
 		h: '31',
 		x: '70',
 		y: '570',
@@ -132,14 +132,14 @@ DATAS.ebook.events = {
 	}, {
 		idx: '3',
 		type: 'popup',
-		w: '31',
+		w: '90',
 		h: '31',
-		x: '595',
+		x: '600',
 		y: '345',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-1-01_4',
-		group: '13-1'
+		popup: '1-1-1',
+		group: '12-1'
 	}, {
 		idx: '4',
 		type: 'popup',
@@ -149,8 +149,8 @@ DATAS.ebook.events = {
 		y: '690',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-1-1-01_5',
-		group: '13-2'
+		popup: '1-1-1',
+		group: '12-2'
 	}, {
 		idx:'5',
 		type:'img',
@@ -174,14 +174,14 @@ DATAS.ebook.events = {
 	}, {
 		idx: '2',
 		type: 'popup',
-		w: '31',
+		w: '182',
 		h: '31',
-		x: '528',
+		x: '533',
 		y: '358',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-1-01_6',
-		group: '15-1'
+		popup: '1-1-1',
+		group: '13-1'
 	}, {
 		idx: '3',
 		type: 'popup',
@@ -191,8 +191,8 @@ DATAS.ebook.events = {
 		y: '637',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
-		popup: 'MH2-1-1-01_7',
-		group: '15-2'
+		popup: '1-1-1',
+		group: '13-2'
 	}, {
 		idx: '4',
 		type: 'img',
@@ -216,14 +216,14 @@ DATAS.ebook.events = {
 	}, {
 		idx: '2',
 		type: 'popup',
-		w: '31',
+		w: '63',
 		h: '31',
 		x: '290',
 		y: '517',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-1-02_1',
-		group: '16-1'
+		popup: '1-1-2',
+		group: '14-1'
 	}, {
 		idx: '3',
 		type: 'img',
@@ -236,14 +236,14 @@ DATAS.ebook.events = {
 	page_15: [{
 		idx: '1',
 		type: 'popup',
-		w: '31',
+		w: '54',
 		h: '31',
-		x: '175',
+		x: '185',
 		y: '205',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-1-02_2',
-		group: '17-1'
+		popup: '1-1-2',
+		group: '15-1'
 	}, {
 		idx: '2',
 		type: 'switch',
@@ -274,14 +274,14 @@ DATAS.ebook.events = {
 	}, {
 		idx: '4',
 		type: 'popup',
-		w: '31',
+		w: '36',
 		h: '31',
-		x: '493',
+		x: '503',
 		y: '520',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-1-02_3',
-		group: '17-2'
+		popup: '1-1-2',
+		group: '15-2'
 	}, {
 		idx: '5',
 		type: 'img',
@@ -290,18 +290,26 @@ DATAS.ebook.events = {
 		x: '190',
 		y: '200',
 		img: 'turn/images/용어.png'
+	}, {
+		idx: '6',
+		type: 'img',
+		w: '10',
+		h: '10',
+		x: '503',
+		y: '520',
+		img: 'turn/images/용어.png'
 	}],
 	page_16: [{
 		idx: '1',
 		type: 'popup',
-		w: '31',
+		w: '104',
 		h: '31',
-		x: '443',
+		x: '453',
 		y: '313',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-1-02_4',
-		group: '18-1'
+		popup: '1-1-2',
+		group: '16-1'
 	}, {
 		idx: '2',
 		type: 'link',
@@ -322,8 +330,8 @@ DATAS.ebook.events = {
 		y: '831',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-1-1-02_6',
-		group: '18-2'
+		popup: '1-1-2',
+		group: '16-3'
 	}, {
 		idx: '4',
 		type: 'popup',
@@ -333,8 +341,8 @@ DATAS.ebook.events = {
 		y: '791',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
-		popup: 'MH2-1-1-02_5',
-		group: '18-3'
+		popup: '1-1-2',
+		group: '16-2'
 	}, {
 		idx: '5',
 		type: 'link',
@@ -364,8 +372,8 @@ DATAS.ebook.events = {
 		y: '75',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-1-1-02_7',
-		group: '19-1'
+		popup: '1-1-2',
+		group: '17-1'
 	}, {
 		idx: '2',
 		type: 'popup',
@@ -375,20 +383,20 @@ DATAS.ebook.events = {
 		y: '680',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-1-1-02_8',
-		group: '19-2'
+		popup: '1-1-2',
+		group: '17-2'
 	}],
 	page_18: [{
 		idx: '1',
 		type: 'popup',
-		w: '31',
+		w: '144',
 		h: '31',
-		x: '72',
+		x: '82',
 		y: '243',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-1-02_9',
-		group: '20-1'
+		popup: '1-1-2',
+		group: '18-1'
 	}, {
 		idx: '2',
 		type: 'switch',
@@ -460,14 +468,14 @@ DATAS.ebook.events = {
 	page_19: [{
 		idx: '1',
 		type: 'popup',
-		w: '31',
+		w: '72',
 		h: '31',
 		x: '150',
 		y: '80',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-1-02_10',
-		group: '21-1'
+		popup: '1-1-2',
+		group: '19-1'
 	}, {
 		idx: '2',
 		type: 'switch',
@@ -561,8 +569,8 @@ DATAS.ebook.events = {
 		y: '200',
 		icon: 'turn/icons/단어 체크.png',
 		tip: '단어 체크',
-		popup: 'MH2-1-2-01_1',
-		group: '22-1'
+		popup: '1-2-1',
+		group: '20-1'
 	}, {
 		idx: '3',
 		type: 'popup',
@@ -573,7 +581,7 @@ DATAS.ebook.events = {
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
 		popup: 'MH2-1-2-01_2',
-		group: '22-2'
+		group: '20-2'
 	}],
 	page_21: [{
 		idx: '1',
@@ -611,7 +619,7 @@ DATAS.ebook.events = {
 		y: '351',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-2-01_3',
+		popup: '1-2-1',
 		group: '21-1'
 	}, {
 		idx: '4',
@@ -631,7 +639,7 @@ DATAS.ebook.events = {
 		y: '95',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-2-01_4',
+		popup: '1-2-1',
 		group: '22-1'
 	}, {
 		idx: '2',
@@ -642,7 +650,7 @@ DATAS.ebook.events = {
 		y: '447',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-2-01_5',
+		popup: '1-2-1',
 		group: '22-2'
 	}, {
 		idx: '3',
@@ -669,7 +677,7 @@ DATAS.ebook.events = {
 		y: '639',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-2-01_6',
+		popup: '1-2-1',
 		group: '22-3'
 	}, {
 		idx: '',
@@ -748,7 +756,7 @@ DATAS.ebook.events = {
 		y: '713',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-2-01_7',
+		popup: '1-2-1',
 		group: '23-1'
 	}, {
 		idx: '5',
@@ -779,7 +787,7 @@ DATAS.ebook.events = {
 		y: '402',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-1-2-01_8',
+		popup: '1-2-1',
 		group: '24-1'
 	}],
 	page_25: [{
@@ -807,7 +815,7 @@ DATAS.ebook.events = {
 		y: '300',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
-		popup: 'MH2-1-2-01_9',
+		popup: '1-2-1',
 		group: '25-1'
 	}, {
 		idx: '3',
@@ -857,7 +865,7 @@ DATAS.ebook.events = {
 		y: '603',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-1-2-02_1',
+		popup: '1-2-2',
 		group: '26-1'
 	}, {
 		idx: '4',
@@ -891,7 +899,7 @@ DATAS.ebook.events = {
 		y: '179',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-2-02_2',
+		popup: '1-2-2',
 		group: '27-1'
 	}, {
 		idx: '2',
@@ -1002,7 +1010,7 @@ DATAS.ebook.events = {
 		y: '321',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
-		popup: 'MH2-1-2-02_3',
+		popup: '1-2-2',
 		group: '28-1'
 	}, {
 		idx: '3',
@@ -1013,7 +1021,7 @@ DATAS.ebook.events = {
 		y: '526',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-1-2-02_4',
+		popup: '1-2-2',
 		group: '28-2'
 	}],
 	page_29: [{
@@ -1036,7 +1044,7 @@ DATAS.ebook.events = {
 		y: '342',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
-		popup: 'MH2-1-2-02_5',
+		popup: '1-2-2',
 		group: '29-1'
 	}],
 	page_30: [{
@@ -1048,7 +1056,7 @@ DATAS.ebook.events = {
 		y: '76',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-1-2-02_6',
+		popup: '1-2-2',
 		group: '30-1'
 	}, {
 		idx: '2',
@@ -1059,7 +1067,7 @@ DATAS.ebook.events = {
 		y: '683',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-1-2-02_7',
+		popup: '1-2-2',
 		group: '30-2'
 	}],
 	page_31: [{
@@ -1163,7 +1171,7 @@ DATAS.ebook.events = {
 		y: '208',
 		icon: 'turn/icons/단어 체크.png',
 		tip: '단어 체크',
-		popup: 'MH2-1-3-01_1',
+		popup: '1-3-1',
 		group: '32-1'
 	}, {
 		idx: '3',
@@ -1174,7 +1182,7 @@ DATAS.ebook.events = {
 		y: '289',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-1-3-01_2',
+		popup: '1-3-1',
 		group: '32-2'
 	}],
 	page_33: [{
@@ -1213,8 +1221,8 @@ DATAS.ebook.events = {
 		y: '427',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
-		popup: 'MH2-1-3-01_4',
-		group: '33-1'
+		popup: '1-3-1',
+		group: '33-2'
 	}, {
 		idx: '4',
 		type: 'popup',
@@ -1224,8 +1232,8 @@ DATAS.ebook.events = {
 		y: '430',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-3-01_3',
-		group: '33-2'
+		popup: '1-3-1',
+		group: '33-1'
 	}, {
 		idx: '5',
 		type: 'img',
@@ -1266,7 +1274,7 @@ DATAS.ebook.events = {
 		y: '232',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-3-01_5',
+		popup: '1-3-1',
 		group: '34-1'
 	}, {
 		idx: '4',
@@ -1297,7 +1305,7 @@ DATAS.ebook.events = {
 		y: '74',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-1-3-01_6',
+		popup: '1-3-1',
 		group: '35-1'
 	}, {
 		idx: '2',
@@ -1475,7 +1483,7 @@ DATAS.ebook.events = {
 		y: '458',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
-		popup: 'MH2-1-3-02_1',
+		popup: '1-3-2',
 		group: '36-1'
 	}, {
 		idx: '5',
@@ -1486,7 +1494,7 @@ DATAS.ebook.events = {
 		y: '535',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-1-3-02_2',
+		popup: '1-3-2',
 		group: '36-2'
 	}, {
 		idx: '4',
@@ -1509,8 +1517,8 @@ DATAS.ebook.events = {
 		y: '77',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-1-3-02_4',
-		group: '37-1'
+		popup: '1-3-2',
+		group: '37-2'
 	}, {
 		idx: '2',
 		type: 'popup',
@@ -1520,8 +1528,8 @@ DATAS.ebook.events = {
 		y: '120',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-3-02_3',
-		group: '37-2'
+		popup: '1-3-2',
+		group: '37-1'
 	}, {
 		idx: '3',
 		type: 'link',
@@ -1542,7 +1550,7 @@ DATAS.ebook.events = {
 		y: '177',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-3-02_5',
+		popup: '1-3-2',
 		group: '37-3'
 	}, {
 		idx: '5',
@@ -1592,7 +1600,7 @@ DATAS.ebook.events = {
 		y: '581',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-3-03_1',
+		popup: '1-3-3',
 		group: '38-1'
 	}, {
 		idx: '3',
@@ -1635,7 +1643,7 @@ DATAS.ebook.events = {
 		y: '877',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-3-03_2',
+		popup: '1-3-3',
 		group: '38-2'
 	}, {
 		idx: '6',
@@ -1663,7 +1671,7 @@ DATAS.ebook.events = {
 		y: '311',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-1-3-03_3',
+		popup: '1-3-3',
 		group: '39-1'
 	}, {
 		idx: '2',
@@ -1690,7 +1698,7 @@ DATAS.ebook.events = {
 		y: '656',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
-		popup: 'MH2-1-3-03_4',
+		popup: '1-3-3',
 		group: '39-2'
 	}, {
 		idx: '4',
@@ -1712,7 +1720,7 @@ DATAS.ebook.events = {
 		y: '683',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-1-3-03_5',
+		popup: '1-3-3',
 		group: '39-3'
 	}, {
 		idx: '6',
@@ -1743,7 +1751,7 @@ DATAS.ebook.events = {
 		y: '131',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-1-3-03_06',
+		popup: '1-3-3',
 		group: '40-1'
 	}],
 	page_42: [{
@@ -1778,7 +1786,7 @@ DATAS.ebook.events = {
 		y: '205',
 		icon: 'turn/icons/단어 체크.png',
 		tip: '단어 체크',
-		popup: 'MH2-2-1-01_1',
+		popup: '2-1-1',
 		group: '44-1'
 	}, {
 		idx: '3',
@@ -1789,7 +1797,7 @@ DATAS.ebook.events = {
 		y: '289',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-2-1-01_2',
+		popup: '2-1-1',
 		group: '44-2'
 	}],
 	page_45: [{
@@ -1812,8 +1820,8 @@ DATAS.ebook.events = {
 		y: '321',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-1-01_3',
-		group: '45-1'
+		popup: '2-1-1',
+		group: '45-2'
 	}, {
 		idx: '3',
 		type: 'switch',
@@ -1850,8 +1858,8 @@ DATAS.ebook.events = {
 		y: '612',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-1-01_4',
-		group: '45-2'
+		popup: '2-1-1',
+		group: '45-1'
 	}, {
 		idx: '',
 		type: 'img',
@@ -1905,7 +1913,7 @@ DATAS.ebook.events = {
 		y: '339',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-1-01_5',
+		popup: '2-1-1',
 		group: '46-1'
 	}, {
 		idx: '4',
@@ -1963,7 +1971,7 @@ DATAS.ebook.events = {
 		y: '459',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-1-02_1',
+		popup: '2-1-2',
 		group: '47-1'
 	}, {
 		idx: '4',
@@ -1985,7 +1993,7 @@ DATAS.ebook.events = {
 		y: '894',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
-		popup: 'MH2-2-1-02_2',
+		popup: '2-1-2',
 		group: '47-2'
 	}, {
 		idx: '6',
@@ -2005,7 +2013,7 @@ DATAS.ebook.events = {
 		y: '312',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-1-02_3',
+		popup: '2-1-2',
 		group: '48-1'
 	}, {
 		idx: '2',
@@ -2016,7 +2024,7 @@ DATAS.ebook.events = {
 		y: '425',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
-		popup: 'MH2-2-1-02_4',
+		popup: '2-1-2',
 		group: '48-2'
 	}, {
 		idx: '',
@@ -2052,7 +2060,7 @@ DATAS.ebook.events = {
 		y: '179',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-1-02_5',
+		popup: '2-1-2',
 		group: '49-1'
 	}, {
 		idx: '3',
@@ -2063,7 +2071,18 @@ DATAS.ebook.events = {
 		y: '461',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-2-1-02_7',
+		popup: '2-1-2',
+		group: '49-3'
+	}, {
+		idx: '4',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '663',
+		y: '396',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: '2-1-2',
 		group: '49-2'
 	}, {
 		idx: '',
@@ -2099,7 +2118,7 @@ DATAS.ebook.events = {
 		y: '288',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-1-02_8',
+		popup: '2-1-2',
 		group: '50-1'
 	}, {
 		idx: '3',
@@ -2110,7 +2129,7 @@ DATAS.ebook.events = {
 		y: '368',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
-		popup: 'MH2-2-1-02_9',
+		popup: '2-1-2',
 		group: '50-2'
 	}, {
 		idx: '4',
@@ -2141,7 +2160,7 @@ DATAS.ebook.events = {
 		y: '76',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-2-1-02_10',
+		popup: '2-1-2',
 		group: '51-1'
 	}, {
 		idx: '2',
@@ -2152,7 +2171,7 @@ DATAS.ebook.events = {
 		y: '686',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-2-1-02_11',
+		popup: '2-1-2',
 		group: '51-2'
 	}],
 	page_52: [{
@@ -2175,7 +2194,7 @@ DATAS.ebook.events = {
 		y: '203',
 		icon: 'turn/icons/단어 체크.png',
 		tip: '단어 체크',
-		popup: 'MH2-2-2-01_1',
+		popup: '2-2-1',
 		group: '52-1'
 	}, {
 		idx: '3',
@@ -2186,7 +2205,7 @@ DATAS.ebook.events = {
 		y: '287',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-2-2-01_2',
+		popup: '2-2-1',
 		group: '52-2'
 	}],
 	page_53: [{
@@ -2209,7 +2228,7 @@ DATAS.ebook.events = {
 		y: '294',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-2-01_3',
+		popup: '2-2-1',
 		group: '53-1'
 	}, {
 		idx: '3',
@@ -2267,7 +2286,7 @@ DATAS.ebook.events = {
 		y: '123',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-2-01_5',
+		popup: '2-2-1',
 		group: '54-1'
 	}, {
 		idx: '3',
@@ -2278,7 +2297,7 @@ DATAS.ebook.events = {
 		y: '284',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-2-01_6',
+		popup: '2-2-1',
 		group: '54-2'
 	}, {
 		idx: '4',
@@ -2289,7 +2308,7 @@ DATAS.ebook.events = {
 		y: '395',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-2-01_7',
+		popup: '2-2-1',
 		group: '54-3'
 	}, {
 		idx: '5',
@@ -2311,7 +2330,7 @@ DATAS.ebook.events = {
 		y: '543',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-2-2-01_8',
+		popup: '2-2-1',
 		group: '54-4'
 	}, {
 		idx: '',
@@ -2385,7 +2404,7 @@ DATAS.ebook.events = {
 		y: '406',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-2-02_1',
+		popup: '2-2-2',
 		group: '55-1'
 	}, {
 		idx: '5',
@@ -2396,7 +2415,7 @@ DATAS.ebook.events = {
 		y: '624',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
-		popup: 'MH2-2-2-02_2',
+		popup: '2-2-2',
 		group: '55-2'
 	}, {
 		idx: '6',
@@ -2432,7 +2451,7 @@ DATAS.ebook.events = {
 		y: '95',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-2-02_3',
+		popup: '2-2-2',
 		group: '56-1'
 	}, {
 		idx: '3',
@@ -2490,7 +2509,7 @@ DATAS.ebook.events = {
 		y: '460',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
-		popup: 'MH2-2-2-03_1',
+		popup: '2-2-3',
 		group: '57-1'
 	}, {
 		idx: '4',
@@ -2501,7 +2520,7 @@ DATAS.ebook.events = {
 		y: '597',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
-		popup: 'MH2-2-2-03_2',
+		popup: '2-2-3',
 		group: '57-2'
 	}, {
 		idx: '5',
@@ -2512,7 +2531,7 @@ DATAS.ebook.events = {
 		y: '776',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-2-03_3',
+		popup: '2-2-3',
 		group: '57-3'
 	}, {
 		idx: '6',
@@ -2526,13 +2545,13 @@ DATAS.ebook.events = {
 	page_58: [{
 		idx: '1',
 		type: 'popup',
-		w: '31',
+		w: '36',
 		h: '31',
-		x: '612',
-		y: '122',
+		x: '542',
+		y: '152',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-2-03_4',
+		popup: '2-2-3',
 		group: '58-1'
 	}, {
 		idx: '2',
@@ -2559,7 +2578,7 @@ DATAS.ebook.events = {
 		y: '578',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-2-03_5',
+		popup: '2-2-3',
 		group: '58-2'
 	}, {
 		idx: '4',
@@ -2577,8 +2596,8 @@ DATAS.ebook.events = {
 		type: 'img',
 		w: '10',
 		h: '10',
-		x: '627',
-		y: '117',
+		x: '550',
+		y: '145',
 		img: 'turn/images/용어.png'
 	}, {
 		idx: '',
@@ -2598,7 +2617,7 @@ DATAS.ebook.events = {
 		y: '73',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-2-2-03_6',
+		popup: '2-2-3',
 		group: '59-1'
 	}, {
 		idx: '2',
@@ -2609,7 +2628,7 @@ DATAS.ebook.events = {
 		y: '664',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-2-2-03_7',
+		popup: '2-2-3',
 		group: '59-2'
 	}],
 	page_60: [{
@@ -2632,7 +2651,7 @@ DATAS.ebook.events = {
 		y: '200',
 		icon: 'turn/icons/단어 체크.png',
 		tip: '단어 체크',
-		popup: 'MH2-2-2-01_1',
+		popup: '2-3-1',
 		group: '60-1'
 	}, {
 		idx: '3',
@@ -2643,7 +2662,7 @@ DATAS.ebook.events = {
 		y: '281',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-2-2-01_2',
+		popup: '2-3-1',
 		group: '60-2'
 	}],
 	page_61: [{
@@ -2666,7 +2685,7 @@ DATAS.ebook.events = {
 		y: '402',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-3-01_3',
+		popup: '2-3-1',
 		group: '61-1'
 	}, {
 		idx: '3',
@@ -2688,7 +2707,7 @@ DATAS.ebook.events = {
 		y: '678',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-3-01_4',
+		popup: '2-3-1',
 		group: '61-2'
 	}, {
 		idx: '5',
@@ -2699,7 +2718,7 @@ DATAS.ebook.events = {
 		y: '680',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
-		popup: 'MH2-2-3-01_5',
+		popup: '2-3-1',
 		group: '61-3'
 	}, {
 		idx: '6',
@@ -2727,7 +2746,7 @@ DATAS.ebook.events = {
 		y: '258',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-3-01_6',
+		popup: '2-3-1',
 		group: '62-1'
 	}, {
 		idx: '2',
@@ -2738,7 +2757,7 @@ DATAS.ebook.events = {
 		y: '312',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-3-01_7',
+		popup: '2-3-1',
 		group: '62-2'
 	}, {
 		idx: '3',
@@ -2749,7 +2768,7 @@ DATAS.ebook.events = {
 		y: '407',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
-		popup: 'MH2-2-3-01_8',
+		popup: '2-3-1',
 		group: '62-3'
 	}, {
 		idx: '4',
@@ -2822,7 +2841,7 @@ DATAS.ebook.events = {
 		y: '486',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
-		popup: 'MH2-2-3-02_1',
+		popup: '2-3-2',
 		group: '64-1'
 	}, {
 		idx: '3',
@@ -2833,7 +2852,7 @@ DATAS.ebook.events = {
 		y: '632',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-3-02_2',
+		popup: '2-3-2',
 		group: '64-2'
 	}, {
 		idx: '4',
@@ -2869,7 +2888,7 @@ DATAS.ebook.events = {
 		y: '205',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-3-02_3',
+		popup: '2-3-2',
 		group: '65-1'
 	}, {
 		idx: '3',
@@ -2891,7 +2910,7 @@ DATAS.ebook.events = {
 		y: '481',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-2-3-02_4',
+		popup: '2-3-2',
 		group: '65-2'
 	}, {
 		idx: '5',
@@ -2922,7 +2941,7 @@ DATAS.ebook.events = {
 		y: '375',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-3-03_1',
+		popup: '2-3-3',
 		group: '66-1'
 	}, {
 		idx: '3',
@@ -2933,7 +2952,7 @@ DATAS.ebook.events = {
 		y: '489',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
-		popup: 'MH2-2-3-03_2',
+		popup: '2-3-3',
 		group: '66-2'
 	}, {
 		idx: '4',
@@ -2944,7 +2963,7 @@ DATAS.ebook.events = {
 		y: '556',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-3-03_3',
+		popup: '2-3-3',
 		group: '66-3'
 	}, {
 		idx: '5',
@@ -2983,7 +3002,7 @@ DATAS.ebook.events = {
 		y: '83',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-2-3-03_4',
+		popup: '2-3-3',
 		group: '67-1'
 	}, {
 		idx: '2',
@@ -3010,7 +3029,7 @@ DATAS.ebook.events = {
 		y: '672',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-2-3-03_5',
+		popup: '2-3-3',
 		group: '67-2'
 	}],
 	page_68: [{
@@ -3033,7 +3052,7 @@ DATAS.ebook.events = {
 		y: '703',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-3-03_6',
+		popup: '2-3-3',
 		group: '68-1'
 	}, {
 		idx: '',
@@ -3053,7 +3072,7 @@ DATAS.ebook.events = {
 		y: '699',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-2-3-03_7',
+		popup: '2-3-3',
 		group: '69-1'
 	}, {
 		idx: '2',
@@ -3084,7 +3103,7 @@ DATAS.ebook.events = {
 		y: '137',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-2-3-03_8',
+		popup: '2-3-3',
 		group: '70-1'
 	}],
 	page_72: [{
@@ -3108,7 +3127,7 @@ DATAS.ebook.events = {
 		y: '122',
 		icon: 'turn/icons/용어 정리.png',
 		tip: '용어 정리',
-		link: '지학_역사_②_중_노_3_1_고려의 성립_역사 용어 PPT.pptx',
+		link: '3단원/용어 정리/지학_역사_②_중_노_3_1_고려의 성립_역사 용어 PPT.pptx',
 		iconMode: 'file'
 	}, {
 		idx: '2',
@@ -3119,7 +3138,7 @@ DATAS.ebook.events = {
 		y: '198',
 		icon: 'turn/icons/단어 체크.png',
 		tip: '단어 체크',
-		popup: 'MH2-3-1-01_1',
+		popup: '3-1-1',
 		group: '74-1'
 	}, {
 		idx: '3',
@@ -3130,7 +3149,7 @@ DATAS.ebook.events = {
 		y: '262',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-3-1-01_2',
+		popup: '3-1-1',
 		group: '74-2'
 	}],
 	page_75: [{
@@ -3142,7 +3161,7 @@ DATAS.ebook.events = {
 		y: '110',
 		icon: 'turn/icons/내용 정리.png',
 		tip: '내용 정리',
-		link: '지학_역사_②_중_노_3_1_1_왕건이 고려를 건국하고 후삼국을 통일하다_내용 정리 PPT.pptx',
+		link: '3단원/내용 정리/지학_역사_②_중_노_3_1_1_왕건이 고려를 건국하고 후삼국을 통일하다_내용 정리 PPT.pptx',
 		iconMode: 'file'
 	}, {
 		idx: '2',
@@ -3154,8 +3173,8 @@ DATAS.ebook.events = {
 		icon: 'turn/icons/확대.png',
 		tip: '확대',
 		tImg: 'turn/targets/75_popup.png',
-		tW: '0',
-		tH: '0',
+		tW: '811',
+		tH: '1020',
 		tX: '0',
 		tY: '0',
 		iconMode: 'popup',
@@ -3169,7 +3188,7 @@ DATAS.ebook.events = {
 		y: '546',
 		icon: 'turn/icons/용어.png',
 		tip: '',
-		popup: 'MH2-3-1-01_3',
+		popup: '3-1-1',
 		group: '75-1'
 	}, {
 		idx: '4',
@@ -3202,8 +3221,7 @@ DATAS.ebook.events = {
 		y: '570',
 		img: 'turn/images/용어.png'
 	}],
-	page_76: [
-	{
+	page_76: [{
 		idx: '1',
 		type: 'popup',
 		w: '31',
@@ -3212,7 +3230,7 @@ DATAS.ebook.events = {
 		y: '229',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
-		popup: 'MH2-3-1-01_4',
+		popup: '3-1-1',
 		group: '76-1'
 	}, {
 		idx: '2',
@@ -3223,7 +3241,7 @@ DATAS.ebook.events = {
 		y: '505',
 		icon: 'turn/icons/용어.png',
 		tip: '형광펜',
-		popup: 'MH2-3-1-01_5',
+		popup: '3-1-1',
 		group: '76-2'
 	}, {
 		idx: '3',
@@ -3234,53 +3252,53 @@ DATAS.ebook.events = {
 		y: '250',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-3-1-01_6',
+		popup: '3-1-1',
 		group: '76-3'
 	}],
 	page_77: [{
-	    idx: '1',
-	    type: 'link',
-	    w: '31',
-	    h: '31',
-	    x: '399',
-	    y: '93',
-	    icon: 'turn/icons/내용 정리.png',
-	    tip: '내용 정리',
-	    link: '지학_역사_②_중_노_3_1_2_통치 체제가 정비되다_내용 정리 PPT',
-	    iconMode: 'file'
+		idx: '1',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '399',
+		y: '93',
+		icon: 'turn/icons/내용 정리.png',
+		tip: '내용 정리',
+		link: '3단원/내용 정리/지학_역사_②_중_노_3_1_2_통치 체제가 정비되다_내용 정리 PPT',
+		iconMode: 'file'
 	}, {
-	    idx: '3',
-	    type: 'link',
-	    w: '31',
-	    h: '31',
-	    x: '258',
-	    y: '235',
-	    icon: 'turn/icons/동영상.png',
-	    tip: '동영상',
-	    link: 'https://www.youtube.com/watch?v=2_TWduWSuC8',
-	    iconMode: 'url'
+		idx: '2',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '258',
+		y: '235',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://www.youtube.com/watch?v=2_TWduWSuC8',
+		iconMode: 'url'
 	}, {
-	    idx: '4',
-	    type: 'popup',
-	    w: '31',
-	    h: '31',
-	    x: '431',
-	    y: '350',
-	    icon: 'turn/icons/형광펜.png',
-	    tip: '형광펜',
-	    popup: 'MH2-3-1-02_1',
-	    group: '77-2'
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '431',
+		y: '350',
+		icon: 'turn/icons/형광펜.png',
+		tip: '형광펜',
+		popup: '3-1-2',
+		group: '77-2'
 	}, {
-	    idx: '2',
-	    type: 'popup',
-	    w: '31',
-	    h: '31',
-	    x: '331',
-	    y: '575',
-	    icon: 'turn/icons/활동.png',
-	    tip: '활동',
-	    popup: 'MH2-3-1-02_2',
-	    group: '77-1'
+		idx: '4',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '331',
+		y: '575',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: '3-1-2',
+		group: '77-1'
 	}],
 	page_78: [{
 		idx: '1',
@@ -3288,14 +3306,14 @@ DATAS.ebook.events = {
 		w: '31',
 		h: '31',
 		x: '62',
-		y: '86',
+		y: '76',
 		icon: 'turn/icons/확대.png',
 		tip: '확대',
 		tImg: 'turn/targets/78_popup_1.png',
-		tW: '0',
-		tH: '0',
-		tX: '10',
-		tY: '10',
+		tW: '1336',
+		tH: '1020',
+		tX: '0',
+		tY: '0',
 		iconMode: 'popup',
 		tState: 'popup'
 	}, {
@@ -3303,133 +3321,133 @@ DATAS.ebook.events = {
 		type: 'popup',
 		w: '31',
 		h: '31',
-		x: '333',
-		y: '298',
-		icon: 'turn/icons/형광펜.png',
-		tip: '도병마사와 식목도감',
-		popup: 'MH2-3-1-02_3',
+		x: '340',
+		y: '282',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: '3-1-2',
 		group: '78-1'
 	}, {
 		idx: '3',
-		type: 'popup',
-		w: '31',
-		h: '31',
-		x: '627',
-		y: '645',
-		icon: 'turn/icons/형광펜.png',
-		tip: '향리',
-		popup: 'MH2-3-1-02_4',
-		group: '78-1'
-	}, {
-		idx: '4',
 		type: 'switch',
 		w: '31',
 		h: '31',
-		x: '80',
+		x: '65',
 		y: '381',
 		icon: 'turn/icons/확대.png',
 		tip: '확대',
 		tImg: 'turn/targets/78_popup_2.png',
-		tW: '0',
-		tH: '0',
-		tX: '10',
-		tY: '10',
+		tW: '857',
+		tH: '1020',
+		tX: '0',
+		tY: '0',
 		iconMode: 'popup',
 		tState: 'popup'
-	}],
-	page_79: [{
-		idx: '1',
-		type: 'switch',
-		w: '31',
-		h: '31',
-		x: '682',
-		y: '101',
-		icon: 'turn/icons/확대.png',
-		tip: '확대',
-		tImg: 'turn/targets/79_popup_1.png',
-		tW: '0',
-		tH: '0',
-		tX: '10',
-		tY: '10',
-		iconMode: 'popup',
-		tState: 'popup'
-	}, {
-		idx: '2',
-		type: 'popup',
-		w: '31',
-		h: '31',
-		x: '80',
-		y: '538',
-		icon: 'turn/icons/형광펜.png',
-		tip: '음서',
-		popup: 'MH2-3-1-02_5',
-		group: '79-1'
-	}, {
-		idx: '3',
-		type: 'popup',
-		w: '31',
-		h: '31',
-		x: '407',
-		y: '468',
-		icon: 'turn/icons/활동.png',
-		tip: '활동',
-		popup: 'MH2-3-1-02_6',
-		group: '79-2'
 	}, {
 		idx: '4',
 		type: 'popup',
 		w: '31',
 		h: '31',
-		x: '161',
-		y: '650',
-		icon: 'turn/icons/활동.png',
-		tip: '활동',
-		popup: 'MH2-3-1-02_7',
-		group: '79-3'
-	}, {
-		idx: '5',
+		x: '622',
+		y: '655',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: '3-1-2',
+		group: '78-2'
+	}],
+	page_79: [{
+		idx: '1',
 		type: 'link',
 		w: '31',
 		h: '31',
-		x: '289',
-		y: '255',
+		x: '300',
+		y: '62',
 		icon: 'turn/icons/동영상.png',
 		tip: '동영상',
 		link: 'https://www.youtube.com/watch?v=WnLkPmvG87o',
 		iconMode: 'url'
+	}, {
+		idx: '2',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '500',
+		y: '118',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/79_popup.png',
+		tW: '1259',
+		tH: '1020',
+		tX: '0',
+		tY: '0',
+		iconMode: 'popup',
+		tState: 'popup'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '86',
+		y: '344',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: '3-1-2',
+		group: '79-1'
+	}, {
+		idx: '4',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '501',
+		y: '445',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: '3-1-2',
+		group: '79-2'
+	}, {
+		idx: '5',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '168',
+		y: '664',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: '3-1-2',
+		group: '79-3'
 	}],
 	page_80: [{
 		idx: '1',
 		type: 'link',
 		w: '31',
 		h: '31',
-		x: '441',
-		y: '122',
+		x: '576',
+		y: '97',
 		icon: 'turn/icons/용어 정리.png',
 		tip: '용어 정리',
-		link: '3단원/중단원 2/수업 자료/지학_역사_②_중_노_3_2_고려의 정치적 변동과 대외 관계_역사 용어 PPT.pptx',
+		link: '3단원/용어 정리/지학_역사_②_중_노_3_2_고려의 정치적 변동과 대외 관계_역사 용어 PPT.pptx',
 		iconMode: 'file'
 	}, {
 		idx: '2',
 		type: 'popup',
 		w: '31',
 		h: '31',
-		x: '237',
-		y: '240',
+		x: '255',
+		y: '198',
 		icon: 'turn/icons/단어 체크.png',
 		tip: '단어 체크',
-		popup: 'MH2-3-2-01_1',
+		popup: '3-2-1',
 		group: '80-1'
 	}, {
 		idx: '3',
 		type: 'popup',
 		w: '31',
 		h: '31',
-		x: '82',
-		y: '310',
+		x: '63',
+		y: '282',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
-		popup: 'MH2-3-2-01_2',
+		popup: '3-2-1',
 		group: '80-2'
 	}],
 	page_81: [{
@@ -3437,45 +3455,1037 @@ DATAS.ebook.events = {
 		type: 'link',
 		w: '31',
 		h: '31',
-		x: '348',
-		y: '120',
+		x: '406',
+		y: '94',
 		icon: 'turn/icons/내용 정리.png',
 		tip: '내용 정리',
-		link: '3단원/중단원 2/수업 자료/지학_역사_②_중_노_3_2_1_문벌 사회가 형성되다_내용 정리 PPT.pptx',
+		link: '3단원/내용 정리/지학_역사_②_중_노_3_2_1_문벌 사회가 형성되다_내용 정리 PPT.pptx',
 		iconMode: 'file'
 	}, {
 		idx: '2',
 		type: 'popup',
 		w: '31',
 		h: '31',
-		x: '231',
-		y: '500',
-		icon: 'turn/icons/형광펜.png',
-		tip: '경원(인주) 이씨 가문',
-		popup: 'MH2-3-2-01_3',
+		x: '233',
+		y: '403',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: '3-2-1',
 		group: '81-1'
 	}, {
 		idx: '3',
 		type: 'link',
 		w: '31',
 		h: '31',
-		x: '165',
-		y: '425',
+		x: '175',
+		y: '475',
 		icon: 'turn/icons/동영상.png',
 		tip: '동영상',
 		link: 'https://www.youtube.com/watch?v=OKqeL6SRXnM',
 		iconMode: 'url'
 	}],
+	page_82: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '423',
+		y: '285',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: '3-2-1',
+		group: '82-1'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '515',
+		y: '512',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: '3-2-1',
+		group: '82-2'
+	}],
+	page_83: [{
+		idx: '1',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '425',
+		y: '94',
+		icon: 'turn/icons/내용 정리.png',
+		tip: '내용 정리',
+		link: '3단원/내용 정리/지학_역사_②_중_노_3_2_2_무신이 권력을 장악하다_내용 정리 PPT.pptx',
+		iconMode: 'file'
+	}, {
+		idx: '2',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '388',
+		y: '322',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://www.youtube.com/watch?v=Y8tZ1OQyTZ4',
+		iconMode: 'url'
+	}],
+	page_84: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '498',
+		y: '97',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: '3-2-2',
+		group: '84-1'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '608',
+		y: '288',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: '3-2-2',
+		group: '84-2'
+	}, {
+		idx: '3',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '69',
+		y: '423',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/84_popup.png',
+		tW: '1500',
+		tH: '451',
+		tX: '0',
+		tY: '0',
+		iconMode: 'popup',
+		tState: 'popup'
+	}, {
+		idx: '4',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '293',
+		y: '689',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://www.youtube.com/watch?v=cp_kPr0osbA',
+		iconMode: 'url'
+	}],
+	page_85: [{
+		idx: '1',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '503',
+		y: '67',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/85_popup.png',
+		tW: '817',
+		tH: '1020',
+		tX: '0',
+		tY: '0',
+		iconMode: 'popup',
+		tState: 'popup'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '116',
+		y: '233',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: '3-2-2',
+		group: '85-1'
+	}, {
+		idx: '3',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '163',
+		y: '447',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://www.youtube.com/watch?v=Q30zbWd6AXc',
+		iconMode: 'url'
+	}, {
+		idx: '4',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '330',
+		y: '567',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: '3-2-2',
+		group: '85-2'
+	}],
+	page_86: [{
+		idx: '1',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '313',
+		y: '111',
+		icon: 'turn/icons/내용 정리.png',
+		tip: '내용 정리',
+		link: '3단원/내용 정리/지학_역사_②_중_노_3_2_3_다원적 국제 질서를 형성하고 몽골과 싸우다_내용 정리 PPT.pptx',
+		iconMode: 'file'
+	}, {
+		idx: '2',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '62',
+		y: '474',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/86_popup.png',
+		tW: '1188',
+		tH: '1020',
+		tX: '0',
+		tY: '0',
+		iconMode: 'popup',
+		tState: 'popup'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '477',
+		y: '475',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: '3-2-3',
+		group: '86-1'
+	}, {
+		idx: '4',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '234',
+		y: '707',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://www.youtube.com/watch?v=VXCnFIJYqG4',
+		iconMode: 'url'
+	}],
+	page_87: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '486',
+		y: '230',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: '3-2-3',
+		group: '87-1'
+	}, {
+		idx: '2',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '628',
+		y: '506',
+		icon: 'turn/icons/큐알.png',
+		tip: '큐알',
+		link: 'https://code.jihak.co.kr/qr/ZJ4MCrkpDmgMw6re',
+		iconMode: 'url'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '315',
+		y: '574',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: '3-2-3',
+		group: '87-2'
+	}],
+	page_88: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '145',
+		y: '170',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: '3-2-3',
+		group: '88-1'
+	}, {
+		idx: '2',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '565',
+		y: '284',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://www.youtube.com/watch?v=tSlNqNbKF2o',
+		iconMode: 'url'
+	}, {
+		idx: '3',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '190',
+		y: '562',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/88_popup.png',
+		tW: '837',
+		tH: '1020',
+		tX: '0',
+		tY: '0',
+		iconMode: 'popup',
+		tState: 'popup'
+	}],
+	page_89: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '222',
+		y: '64',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: '3-2-3',
+		group: '89-1'
+	}, {
+		idx: '2',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '583',
+		y: '275',
+		icon: 'turn/icons/큐알.png',
+		tip: '큐알',
+		link: 'https://code.jihak.co.kr/qr/YUhyydjjDN1YF7WH',
+		iconMode: 'url'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '184',
+		y: '670',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: '3-2-3',
+		group: '89-2'
+	}],
+	page_90: [{
+		idx: '1',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '622',
+		y: '123',
+		icon: 'turn/icons/용어 정리.png',
+		tip: '용어 정리',
+		link: '3단원/용어 정리/지학_역사_②_중_노_3_3_원의 간섭과 고려의 개혁_역사 용어 PPT.pptx',
+		iconMode: 'file'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '261',
+		y: '203',
+		icon: 'turn/icons/단어 체크.png',
+		tip: '단어 체크',
+		popup: '3-3-1',
+		group: '90-1'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '78',
+		y: '290',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: '3-3-1',
+		group: '90-2'
+	}],
+	page_91: [{
+		idx: '1',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '399',
+		y: '107',
+		icon: 'turn/icons/내용 정리.png',
+		tip: '내용 정리',
+		link: '3단원/내용 정리/지학_역사_②_중_노_3_3_1_원이 간섭하고 권문세족이 등장하다_내용 정리 PPT.pptx',
+		iconMode: 'file'
+	}, {
+		idx: '2',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '477',
+		y: '240',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/91_popup.png',
+		tW: '1500',
+		tH: '728',
+		tX: '0',
+		tY: '0',
+		iconMode: 'popup',
+		tState: 'popup'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '541',
+		y: '522',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: '3-3-1',
+		group: '91-2'
+	}, {
+		idx: '4',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '103',
+		y: '599',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: '3-3-1',
+		group: '91-1'
+	}, {
+		idx: '5',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '647',
+		y: '600',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: '3-3-1',
+		group: '91-3'
+	}, {
+		idx: '6',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '397',
+		y: '784',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: '3-3-1',
+		group: '91-4'
+	}],
+	page_92: [{
+		idx: '1',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '200',
+		y: '39',
+		icon: 'turn/icons/큐알.png',
+		tip: '큐알',
+		link: 'https://code.jihak.co.kr/qr/Pod5CeyJzgRbTc3i',
+		iconMode: 'url'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '626',
+		y: '342',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: '3-3-1',
+		group: '92-1'
+	}, {
+		idx: '3',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '137',
+		y: '432',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/92_popup.png',
+		tW: '932',
+		tH: '1020',
+		tX: '0',
+		tY: '0',
+		iconMode: 'popup',
+		tState: 'popup'
+	}]
+	page_93: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '423',
+		y: '107',
+		icon: 'turn/icons/내용 정리.png',
+		tip: '내용 정리',
+		popup: '3단원/내용 정리/지학_역사_②_중_노_3_3_2_개혁 정치가 추진되고 새로운 세력이 등장하다_내용 정리 PPT.pptx'
+	}, {
+		idx: '2',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '180',
+		y: '233',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://www.youtube.com/watch?v=j52Tn6a6Wtw',
+		iconMode: 'url'
+	}, {
+		idx: '3',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '520',
+		y: '231',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/93_popup.png',
+		tW: '1319',  
+		tH: '1020',
+		tX: '0',
+		tY: '0',
+		iconMode: 'popup',
+		tState: 'popup'
+	}, {
+		idx: '4',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '635',
+		y: '442',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: 'MH2-3-3-02_1'
+	}, {
+		idx: '5',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '418',
+		y: '711',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-3-3-02_2'
+	}],
+	page_94: [{
+		idx: '1',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '381',
+		y: '173',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://www.youtube.com/watch?v=5cnxr9FRHJ8',
+		iconMode: 'url'
+	}, {
+		idx: '2',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '240',
+		y: '380',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/94_popup.png',
+		tW: '840',  
+		tH: '1020',  
+		tX: '0',
+		tY: '0',
+		iconMode: 'popup',
+		tState: 'popup'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '520',
+		y: '384',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: 'MH2-3-3-02_3'
+	}],
+	page_95: [{
+		idx: '1',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '480',
+		y: '161',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://www.youtube.com/watch?v=Dqby3FirYk8',
+		iconMode: 'url'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '211',
+		y: '178',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: 'MH2-3-3-02_4'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '127',
+		y: '340',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: 'MH2-3-3-02_5'
+	}, {
+		idx: '4',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '186',
+		y: '684',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-3-3-02_6'
+	}],
+	page_96: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '624',
+		y: '119',
+		icon: 'turn/icons/용어 정리.png',
+		tip: '용어 정리',
+		popup: '3단원/용어 정리/지학_역사_②_중_노_3_4_고려의 사회 · 문화와 교류_역사 용어 PPT.pptx'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '262',
+		y: '200',
+		icon: 'turn/icons/단어 체크.png',
+		tip: '단어 체크',
+		popup: 'MH2-3-4-01_1'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '85',
+		y: '290',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-3-4-01_2'
+	}],
+	page_97: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '407',
+		y: '107',
+		icon: 'turn/icons/내용 정리.png',
+		tip: '내용 정리',
+		popup: '3단원/내용 정리/지학_역사_②_중_노_3_4_1_고려의 신분 제도와 사회 제도가 확립되다_내용 정리 PPT.pptx'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '490',
+		y: '190',
+		icon: 'turn/icons/큐알.png',
+		tip: '큐알',
+		popup: 'https://code.jihak.co.kr/qr/VuafwURc3Shwkwal'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '387',
+		y: '460',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: 'MH2-3-4-01_3'
+	}, {
+		idx: '4',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '229',
+		y: '854',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: 'MH2-3-4-01_4'
+	}],
+	page_98: [{
+		idx: '1',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '474',
+		y: '62',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://www.youtube.com/watch?v=GGT4JZperKo',
+		iconMode: 'url'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '318',
+		y: '531',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-3-4-01_5'
+	}],
+	page_99: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '532',
+		y: '90',
+		icon: 'turn/icons/내용 정리.png',
+		tip: '내용 정리',
+		popup: '3단원/내용 정리/지학_역사_②_중_노_3_4_2_다양한 사상과 문화 예술이 발달하다_내용 정리 PPT.pptx'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '330',
+		y: '297',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: 'MH2-3-4-02_1'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '221',
+		y: '909',
+		icon: 'turn/icons/큐알.png',
+		tip: '큐알',
+		popup: 'https://code.jihak.co.kr/qr/0dM84C83PV3uIMJK'
+	}],
+	page_100: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '150',
+		y: '172',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: 'MH2-3-4-02_2'
+	}, {
+		idx: '2',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '330',
+		y: '596',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://www.youtube.com/watch?v=b1mg1UEDZDI',
+		iconMode: 'url'
+	}],
+	page_101: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '604',
+		y: '115',
+		icon: 'turn/icons/큐알.png',
+		tip: '큐알',
+		popup: 'https://code.jihak.co.kr/qr/m8drn3nE0pN6sXer'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '258',
+		y: '373',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: 'MH2-3-4-02_3'
+	}, {
+		idx: '3',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '562',
+		y: '643',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/101_popup_1.png',
+		tW: '772',  
+		tH: '1020',  
+		tX: '0',
+		tY: '0',
+		iconMode: 'popup',
+		tState: 'popup'
+	}, {
+		idx: '4',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '301',
+		y: '687',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://www.youtube.com/watch?v=5lxW7LEhQ2c',
+		iconMode: 'url'
+	}, {
+		idx: '5',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '562',
+		y: '882',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/101_popup_2.png',
+		tW: '1500',  
+		tH: '495', 
+		tX: '0',
+		tY: '0',
+		iconMode: 'popup',
+		tState: 'popup'
+	}],
+	page_102: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '500',
+		y: '664',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: 'MH2-3-4-02_4'
+	}, {
+		idx: '2',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '451',
+		y: '725',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/102_popup.png',
+		tW: '1459',  
+		tH: '1020',  
+		tX: '0',
+		tY: '10',
+		iconMode: 'popup',
+		tState: 'popup'
+	}],
+	page_103: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '530',
+		y: '93',
+		icon: 'turn/icons/내용 정리.png',
+		tip: '내용 정리',
+		popup: '3단원/내용 정리/지학_역사_②_중_노_3_4_3_주변 여러 나라와 활발하게 교류하다_내용 정리 PPT.pptx'
+	}, {
+		idx: '2',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '542',
+		y: '285',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/103_popup_1.png',
+		tW: '1045',  
+		tH: '1020',  
+		tX: '0',
+		tY: '0',
+		iconMode: 'popup',
+		tState: 'popup'
+	}, {
+		idx: '3',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '393',
+		y: '322',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://www.museum.go.kr/streaming_player2.jsp?cid=22495&poster=22517',
+		iconMode: 'url'
+	}, {
+		idx: '4',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '662',
+		y: '534',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-3-4-03_2'
+	}, {
+		idx: '5',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '112',
+		y: '700',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/103_popup_2.png',
+		tW: '0',
+		tH: '0',
+		tX: '10',
+		tY: '10',
+		iconMode: 'popup',
+		tState: 'popup'
+	}, {
+		idx: '6',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '90',
+		y: '900',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: 'MH2-3-4-03_1'
+	}],
+	page_104: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '155',
+		y: '507',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: 'MH2-3-4-03_3'
+	}, {
+		idx: '2',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '140',
+		y: '729',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://www.youtube.com/watch?v=nzOvguDNr2o',
+		iconMode: 'url'
+	}],
+	page_105: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '317',
+		y: '75',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-3-4-03_4'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '195',
+		y: '668',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-3-4-03_5'
+	}],
+	page_106: [{
+		idx: '1',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '530',
+		y: '697',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://www.youtube.com/watch?v=TLee89i-AgA',
+		iconMode: 'url'
+	}],
+	page_107: [{
+		idx: '1',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '467',
+		y: '67',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/107_popup.png',
+		tW: '523',  
+		tH: '1020',  
+		tX: '0',
+		tY: '0',
+		iconMode: 'popup',
+		tState: 'popup'
+	}],
+	page_108: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '429',
+		y: '27',
+		icon: 'turn/icons/큐알.png',
+		tip: '큐알',
+		popup: 'https://code.jihak.co.kr/qr/QF9yGsa39bt7HiNo'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '171',
+		y: '131',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-3-4-03_8'
+	}],
+
 	page_110: [{
 		idx: '1',
 		type: 'link',
 		w: '31',
 		h: '31',
-		x: '400',
-		y: '386',
+		x: '386',
+		y: '337',
 		icon: 'turn/icons/큐알.png',
 		tip: '큐알',
-		link: 'https://code.jihak.co.kr/qr/yotTN107I8JtoNBO',
+		link: 'https://code.jihak.co.kr/qr/yotTN107I8JtoNB',
 		iconMode: 'url'
 	}],
 	page_112: [{
@@ -4557,5 +5567,959 @@ DATAS.ebook.events = {
 		popup: '4-3-2',
 		group: '140-1'
 	}],
+	page_142: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '230',
+		y: '300',
+		icon: 'turn/icons/큐알.png',
+		tip: '큐알',
+		popup: 'https://code.jihak.co.kr/qr/WeowdlQIjvFouAYE'
+	}],
+	page_144: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '515',
+		y: '95',
+		icon: 'turn/icons/용어 정리.png',
+		tip: '용어 정리',
+		popup: '지학_역사_②_중_노_5_1_왜란과 호란 이후 체제의 재정비_역사 용어 PPT'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '258',
+		y: '200',
+		icon: 'turn/icons/단어 체크.png',
+		tip: '단어 체크',
+		popup: 'MH2-5-1-01_1'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '82',
+		y: '290',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-5-1-01_2'
+	}],
+	page_145: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '520',
+		y: '95',
+		icon: 'turn/icons/내용 정리.png',
+		tip: '내용 정리',
+		popup: '지학_역사_②_중_노_5_1_1_양 난 이후 국가 체제가 재정비되다_내용 정리 PPT'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '250',
+		y: '559',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: 'MH2-5-1-01_3'
+	}, {
+		idx: '3',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '373',
+		y: '723',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://youtu.be/O5tbh9X7NrY?si=waZPDTgTRlfjogVb',
+		iconMode: 'url'
+	}],
+	page_146: [{
+		idx: '1',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '237',
+		y: '226',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/146_popup_1.png',
+		tW: '0',
+		tH: '0',
+		tX: '0',
+		tY: '0',
+		iconMode: 'popup',
+		tState: 'popup'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '524',
+		y: '421',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: 'MH2-5-1-01_4'
+	}, {
+		idx: '3',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '625',
+		y: '530',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://youtu.be/ATsRF6EAkuY?si=vxLSAH-7K0YchOwv',
+		iconMode: 'url'
+	}, {
+		idx: '4',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '277',
+		y: '574',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-5-1-01_5'
+	}],
+	page_147: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '405',
+		y: '95',
+		icon: 'turn/icons/내용 정리.png',
+		tip: '내용 정리',
+		popup: '지학_역사_②_중_노_5_1_2_붕당 정치가 전개되다_내용 정리 PPT'
+	}, {
+		idx: '2',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '664',
+		y: '241',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/147_popup_1.png',
+		tW: '0',
+		tH: '0',
+		tX: '0',
+		tY: '0',
+		iconMode: 'popup',
+		tState: 'popup'
+	}, {
+		idx: '3',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '254',
+		y: '514',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://youtu.be/ObH2BjyQNgw?si=aG3fUHPkcmjIdp9x',
+		iconMode: 'url'
+	}, {
+		idx: '4',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '325',
+		y: '617',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: 'MH2-5-1-02_1'
+	}],
+	page_148: [{
+		idx: '1',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '370',
+		y: '67',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://youtu.be/vJrYxe4pQ6I?si=otToedo6g-Nj-HZL',
+		iconMode: 'url'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '160',
+		y: '120',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: 'MH2-5-1-02_2'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '370',
+		y: '568',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-5-1-02_3'
+	}],
+	page_149: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '407',
+		y: '90',
+		icon: 'turn/icons/내용 정리.png',
+		tip: '내용 정리',
+		popup: '지학_역사_②_중_노_5_1_3_탕평 정치가 실시되다_내용 정리 PPT'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '172',
+		y: '298',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: 'MH2-5-1-03_1'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '87',
+		y: '569',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: 'MH2-5-1-03_2'
+	}],
+	page_150: [{
+		idx: '1',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '144',
+		y: '290',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://youtu.be/-0ZmSxIuAUs?si=_oKX3ZDoJ8CkyXtt',
+		iconMode: 'url'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '495',
+		y: '344',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: 'MH2-5-1-03_3'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '67',
+		y: '547',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: 'MH2-5-1-03_4'
+	}, {
+		idx: '4',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '380',
+		y: '709',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-5-1-03_5'
+	}],
+	page_151: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '343',
+		y: '74',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-5-1-03_6'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '167',
+		y: '684',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-5-1-03_7'
+	}],
+	page_152: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '70',
+		y: '190',
+		icon: 'turn/icons/큐알.png',
+		tip: '큐알',
+		popup: 'https://code.jihak.co.kr/qr/8b63Pv8PbQqjhVPp'
+	}, {
+		idx: '2',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '628',
+		y: '314',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/152_popup_1.png',
+		tW: '0',
+		tH: '0',
+		tX: '10',
+		tY: '10',
+		iconMode: 'popup',
+		tState: 'popup'
+	}],
+	page_153: [{
+		idx: '1',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '618',
+		y: '481',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/153_popup_1.png',
+		tW: '0',
+		tH: '0',
+		tX: '10',
+		tY: '10',
+		iconMode: 'popup',
+		tState: 'popup'
+	}],
+	page_154: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '585',
+		y: '120',
+		icon: 'turn/icons/용어 정리.png',
+		tip: '용어 정리',
+		popup: '지학_역사_②_중_노_5_2_조선 후기 문화의 변화_역사 용어 PPT'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '260',
+		y: '203',
+		icon: 'turn/icons/단어 체크.png',
+		tip: '단어 체크',
+		popup: 'MH2-5-2-01_1'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '78',
+		y: '270',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-5-2-01_2'
+	}],
+	page_155: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '362',
+		y: '109',
+		icon: 'turn/icons/내용 정리.png',
+		tip: '내용 정리',
+		popup: '지학_역사_②_중_노_5_2_1_통신사와 연행사를 통해 문화를 교류하다_내용 정리 PPT'
+	}, {
+		idx: '2',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '190',
+		y: '405',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://youtu.be/s4XRfvhtkbk?si=bdQlnf_lF-lAXpjM',
+		iconMode: 'url'
+	}, {
+		idx: '3',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '607',
+		y: '601',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/155_popup_1.png',
+		tW: '0',
+		tH: '0',
+		tX: '10',
+		tY: '10',
+		iconMode: 'popup',
+		tState: 'popup'
+	}],
+	page_156: [{
+		idx: '1',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '646',
+		y: '57',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/156_popup_1.png',
+		tW: '0',
+		tH: '0',
+		tX: '10',
+		tY: '10',
+		iconMode: 'popup',
+		tState: 'popup'
+	}, {
+		idx: '2',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '654',
+		y: '631',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://youtu.be/BSgT4VEbwYg?si=k6szmgo4C_0AvUva',
+		iconMode: 'url'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '219',
+		y: '833',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-5-2-01_4'
+	}, {
+		idx: '4',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '558',
+		y: '892',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: 'MH2-5-2-01_3'
+	}],
+	page_157: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '486',
+		y: '95',
+		icon: 'turn/icons/내용 정리.png',
+		tip: '내용 정리',
+		popup: '지학_역사_②_중_노_5_2_2_새로운 학문과 예술이 나타나다_내용 정리 PPT'
+	}, {
+		idx: '2',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '217',
+		y: '518',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://youtu.be/V2OBo_68hf4?si=iCjYhRT2jR6lMW2r',
+		iconMode: 'url'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '497',
+		y: '600',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-5-2-02_1'
+	}],
+	page_158: [{
+		idx: '1',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '66',
+		y: '60',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/158_popup_1.png',
+		tW: '0',
+		tH: '0',
+		tX: '0',
+		tY: '0',
+		iconMode: 'popup',
+		tState: 'popup'
+	}, {
+		idx: '2',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '272',
+		y: '438',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://youtu.be/gIIJu9eviDU?si=81U1cQU8w77TaWPf',
+		iconMode: 'url'
+	}, {
+		idx: '3',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '450',
+		y: '603',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://youtu.be/4e_FMCFjopg?si=LB9CWKM7moMy95pR',
+		iconMode: 'url'
+	}],
+	page_159: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '271',
+		y: '526',
+		icon: 'turn/icons/큐알.png',
+		tip: '큐알',
+		popup: 'https://code.jihak.co.kr/qr/Bf8lMaX4LWDz6mEa'
+	}, {
+		idx: '2',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '321',
+		y: '729',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/159_popup_1.png',
+		tW: '0',
+		tH: '0',
+		tX: '0',
+		tY: '0',
+		iconMode: 'popup',
+		tState: 'popup'
+	}],
+	page_160: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '372',
+		y: '93',
+		icon: 'turn/icons/내용 정리.png',
+		tip: '내용 정리',
+		popup: '지학_역사_②_중_노_5_2_3_서민 문화가 발달하다_내용 정리 PPT'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '486',
+		y: '433',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: 'MH2-5-2-03_2'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '532',
+		y: '665',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-5-2-03_1'
+	}],
+	page_161: [{
+		idx: '1',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '575',
+		y: '35',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://youtu.be/J7xfkhpit3I?si=cgTVjVb8DEMZr67-',
+		iconMode: 'url'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '404',
+		y: '310',
+		icon: 'turn/icons/큐알.png',
+		tip: '큐알',
+		popup: 'https://code.jihak.co.kr/qr/gIl9YTVsSuOgY4Q9'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '100',
+		y: '857',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: 'MH2-5-2-03_3'
+	}],
+	page_162: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '413',
+		y: '659',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-5-2-03_4'
+	}],
+	page_163: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '392',
+		y: '679',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-5-2-03_5'
+	}],
+	page_164: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '440',
+		y: '95',
+		icon: 'turn/icons/용어 정리.png',
+		tip: '용어 정리',
+		popup: '지학_역사_②_중_노_5_3_조선 후기의 사회 모순과 대응_역사 용어 PPT'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '264',
+		y: '203',
+		icon: 'turn/icons/단어 체크.png',
+		tip: '단어 체크',
+		popup: 'MH2-5-3-01_1'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '86',
+		y: '290',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-5-3-01_2'
+	}],
+	page_165: [{
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '448',
+		y: '80',
+		icon: 'turn/icons/내용 정리.png',
+		tip: '내용 정리',
+		popup: '지학_역사_②_중_노_5_3_1_상품 화폐 경제가 발달하고 신분 질서가 흔들리다_내용 정리 PPT'
+	}, {
+		idx: '2',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '385',
+		y: '378',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://youtu.be/f2ZZuTC277s?si=A4oFc8M_TnbaCySG',
+		iconMode: 'url'
+	}, {
+				idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '93',
+		y: '595',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: 'MH2-5-3-01_3'
+	}],
+	page_166: [{
+		idx: '1',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '141',
+		y: '190',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://youtu.be/f2ZZuTC277s?si=A4oFc8M_TnbaCySG',
+		iconMode: 'url'
+	}, {
+		idx: '2',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '170',
+		y: '475',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/166_popup_1.png',
+		tW: '0',
+		tH: '0',
+		tX: '0',
+		tY: '00',
+		iconMode: 'popup',
+		tState: 'popup'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '301',
+		y: '552',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-5-3-01_4'
+	}],
+	page_167: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '404',
+		y: '113',
+		icon: 'turn/icons/내용 정리.png',
+		tip: '내용 정리',
+		popup: '지학_역사_②_중_노_5_3_2_세도 정치의 폐단 속에서 농민 봉기가 일어나다_내용 정리 PPT'
+	}, {
+		idx: '2',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '660',
+		y: '217',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/167_popup_1.png',
+		tW: '0',
+		tH: '0',
+		tX: '10',
+		tY: '10',
+		iconMode: 'popup',
+		tState: 'popup'
+	}, {
+		idx: '3',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '95',
+		y: '637',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://youtu.be/1gZBbIVxUlo?si=3CCWMAUw9EwEeflM',
+		iconMode: 'url'
+	}],
+	page_168: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '578',
+		y: '151',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: 'MH2-5-3-02_1'
+	}, {
+		idx: '2',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '390',
+		y: '333',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://youtu.be/vMfJIF-cuLM?si=k1HivUgomaSf22Ia',
+		iconMode: 'url'
+	}, {
+		idx: '3',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '73',
+		y: '350',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/168_popup_1.png',
+		tW: '0',
+		tH: '0',
+		tX: '10',
+		tY: '10',
+		iconMode: 'popup',
+		tState: 'popup'
+	}],
+	page_169: [{
+		idx: '1',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '449',
+		y: '133',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/169_popup_1.png',
+		tW: '0',
+		tH: '0',
+		tX: '0',
+		tY: '0',
+		iconMode: 'popup',
+		tState: 'popup'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '327',
+		y: '234',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: 'MH2-5-3-02_2'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '341',
+		y: '556',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-5-3-02_3'
+	}],
+	page_170: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '433',
+		y: '95',
+		icon: 'turn/icons/내용 정리.png',
+		tip: '내용 정리',
+		popup: '지학_역사_②_중_노_5_3_3_흥선 대원군이 개혁에 나서다_내용 정리 PPT'
+	}, {
+		idx: '2',
+		type: 'link',
+		w: '31',
+		h: '31',
+		x: '469',
+		y: '349',
+		icon: 'turn/icons/동영상.png',
+		tip: '동영상',
+		link: 'https://youtu.be/C2tOLvcOTeU?si=qXtP2gSg_4ZhVYYB',
+		iconMode: 'url'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '455',
+		y: '887',
+		icon: 'turn/icons/용어.png',
+		tip: '형광펜',
+		popup: 'MH2-5-3-03_1'
+	}],
+	page_171: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '675',
+		y: '25',
+		icon: 'turn/icons/큐알.png',
+		tip: '큐알',
+		popup: 'https://code.jihak.co.kr/qr/FByS64JbUoKsl9Nw'
+	}, {
+		idx: '2',
+		type: 'switch',
+		w: '31',
+		h: '31',
+		x: '595',
+		y: '292',
+		icon: 'turn/icons/확대.png',
+		tip: '확대',
+		tImg: 'turn/targets/171_popup_1.png',
+		tW: '0',
+		tH: '0',
+		tX: '10',
+		tY: '10',
+		iconMode: 'popup',
+		tState: 'popup'
+	}, {
+		idx: '3',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '472',
+		y: '618',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: 'MH2-5-3-03_2'
+	}, {
+		idx: '4',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '181',
+		y: '664',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-5-3-03_3'
+	}],
+	page_172: [{
+		idx: '1',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '442',
+		y: '30',
+		icon: 'turn/icons/큐알.png',
+		tip: '큐알',
+		popup: 'https://code.jihak.co.kr/qr/0TG96JX8GJvS9QgG'
+	}, {
+		idx: '2',
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '190',
+		y: '131',
+		icon: 'turn/icons/활동.png',
+		tip: '활동',
+		popup: 'MH2-5-3-03_4'
+	}]
 };
 
