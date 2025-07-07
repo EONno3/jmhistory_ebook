@@ -613,9 +613,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '3',
 		type: 'popup',
-		w: '31',
+		w: '51',
 		h: '31',
-		x: '239',
+		x: '244',
 		y: '351',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -633,9 +633,9 @@ DATAS.ebook.events = {
 	page_22: [{
 		idx: '1',
 		type: 'popup',
-		w: '31',
+		w: '51',
 		h: '31',
-		x: '631',
+		x: '636',
 		y: '95',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -646,7 +646,7 @@ DATAS.ebook.events = {
 		type: 'popup',
 		w: '31',
 		h: '31',
-		x: '635',
+		x: '645',
 		y: '447',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -671,9 +671,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '4',
 		type: 'popup',
-		w: '31',
+		w: '70',
 		h: '31',
-		x: '150',
+		x: '160',
 		y: '639',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -750,9 +750,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '4',
 		type: 'popup',
-		w: '31',
+		w: '120',
 		h: '31',
-		x: '365',
+		x: '375',
 		y: '713',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -893,9 +893,9 @@ DATAS.ebook.events = {
 	page_27: [{
 		idx: '1',
 		type: 'popup',
-		w: '31',
+		w: '70',
 		h: '31',
-		x: '373',
+		x: '388',
 		y: '179',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -1226,9 +1226,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '4',
 		type: 'popup',
-		w: '31',
+		w: '119',
 		h: '31',
-		x: '106',
+		x: '116',
 		y: '430',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -1267,17 +1267,6 @@ DATAS.ebook.events = {
 		iconMode: 'url'
 	}, {
 		idx: '3',
-		type: 'popup',
-		w: '31',
-		h: '31',
-		x: '422',
-		y: '232',
-		icon: 'turn/icons/용어.png',
-		tip: '',
-		popup: '1-3-1',
-		group: '34-1'
-	}, {
-		idx: '4',
 		type: 'link',
 		w: '31',
 		h: '31',
@@ -1287,14 +1276,6 @@ DATAS.ebook.events = {
 		tip: '동영상',
 		link: 'https://youtu.be/RsnCbYWvul0?si=hCFBa8QB6eJulpST',
 		iconMode: 'url'
-	}, {
-		idx: '',
-		type: 'img',
-		w: '10',
-		h: '10',
-		x: '432',
-		y: '227',
-		img: 'turn/images/용어.png'
 	}],
 	page_35: [{
 		idx: '1',
@@ -1522,9 +1503,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '2',
 		type: 'popup',
-		w: '31',
+		w: '70',
 		h: '31',
-		x: '163',
+		x: '173',
 		y: '120',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -1544,9 +1525,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '4',
 		type: 'popup',
-		w: '31',
+		w: '51',
 		h: '31',
-		x: '474',
+		x: '484',
 		y: '177',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -1594,8 +1575,8 @@ DATAS.ebook.events = {
 	}, {
 		idx: '2',
 		type: 'popup',
-		w: '31',
-		h: '31',
+		w: '140',
+		h: '50',
 		x: '360',
 		y: '581',
 		icon: 'turn/icons/용어.png',
@@ -1637,7 +1618,7 @@ DATAS.ebook.events = {
 	}, {
 		idx: '5',
 		type: 'popup',
-		w: '31',
+		w: '182',
 		h: '31',
 		x: '205',
 		y: '877',
@@ -1665,9 +1646,9 @@ DATAS.ebook.events = {
 	page_39: [{
 		idx: '1',
 		type: 'popup',
-		w: '31',
+		w: '85',
 		h: '31',
-		x: '102',
+		x: '107',
 		y: '311',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -1813,17 +1794,6 @@ DATAS.ebook.events = {
 		iconMode: 'file'
 	}, {
 		idx: '2',
-		type: 'popup',
-		w: '31',
-		h: '31',
-		x: '458',
-		y: '321',
-		icon: 'turn/icons/용어.png',
-		tip: '',
-		popup: '2-1-1',
-		group: '45-2'
-	}, {
-		idx: '3',
 		type: 'switch',
 		w: '31',
 		h: '31',
@@ -1839,7 +1809,7 @@ DATAS.ebook.events = {
 		iconMode: 'popup',
 		tState: 'popup'
 	}, {
-		idx: '4',
+		idx: '3',
 		type: 'link',
 		w: '31',
 		h: '31',
@@ -1850,11 +1820,11 @@ DATAS.ebook.events = {
 		link: 'https://www.youtube.com/watch?v=e_3d-CiDtUE',
 		iconMode: 'url'
 	}, {
-		idx: '5',
+		idx: '4',
 		type: 'popup',
-		w: '31',
+		w: '64',
 		h: '31',
-		x: '116',
+		x: '126',
 		y: '612',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -1865,18 +1835,21 @@ DATAS.ebook.events = {
 		type: 'img',
 		w: '10',
 		h: '10',
-		x: '473',
-		y: '316',
-		img: 'turn/images/용어.png'
-	}, {
-		idx: '',
-		type: 'img',
-		w: '10',
-		h: '10',
 		x: '131',
 		y: '607',
 		img: 'turn/images/용어.png'
-	}],
+	}, {
+                idx: '5',
+                type: 'popup',
+                w: '31',
+                h: '31',
+                x: '218',
+                y: '405',
+                icon: 'turn/icons/보충 자료.png',
+                tip: '보충 자료',
+                popup: '2-1-1',
+                group: '45-1'
+        } ],
 	page_46: [{
 		idx: '1',
 		type: 'switch',
@@ -1907,9 +1880,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '3',
 		type: 'popup',
-		w: '31',
+		w: '85',
 		h: '31',
-		x: '379',
+		x: '385',
 		y: '339',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -1965,7 +1938,7 @@ DATAS.ebook.events = {
 	}, {
 		idx: '3',
 		type: 'popup',
-		w: '31',
+		w: '68',
 		h: '31',
 		x: '127',
 		y: '459',
@@ -2007,9 +1980,9 @@ DATAS.ebook.events = {
 	page_48: [{
 		idx: '1',
 		type: 'popup',
-		w: '31',
+		w: '51',
 		h: '31',
-		x: '559',
+		x: '565',
 		y: '312',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -2056,17 +2029,6 @@ DATAS.ebook.events = {
 		type: 'popup',
 		w: '31',
 		h: '31',
-		x: '90',
-		y: '179',
-		icon: 'turn/icons/용어.png',
-		tip: '',
-		popup: '2-1-2',
-		group: '49-1'
-	}, {
-		idx: '3',
-		type: 'popup',
-		w: '31',
-		h: '31',
 		x: '437',
 		y: '461',
 		icon: 'turn/icons/활동.png',
@@ -2074,7 +2036,7 @@ DATAS.ebook.events = {
 		popup: '2-1-2',
 		group: '49-3'
 	}, {
-		idx: '4',
+		idx: '3',
 		type: 'popup',
 		w: '31',
 		h: '31',
@@ -2085,13 +2047,16 @@ DATAS.ebook.events = {
 		popup: '2-1-2',
 		group: '49-2'
 	}, {
-		idx: '',
-		type: 'img',
-		w: '10',
-		h: '10',
-		x: '105',
-		y: '174',
-		img: 'turn/images/용어.png'
+		idx: '4', //전 형광펜
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '420',
+		y: '229',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: '2-1-2',
+		group: '49-1'
 	}],
 	page_50: [{
 		idx: '1',
@@ -2112,9 +2077,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '2',
 		type: 'popup',
-		w: '31',
+		w: '170',
 		h: '31',
-		x: '520',
+		x: '530',
 		y: '288',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -2222,9 +2187,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '2',
 		type: 'popup',
-		w: '31',
+		w: '85',
 		h: '31',
-		x: '133',
+		x: '138',
 		y: '294',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -2280,9 +2245,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '2',
 		type: 'popup',
-		w: '31',
+		w: '51',
 		h: '31',
-		x: '647',
+		x: '657',
 		y: '123',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -2291,9 +2256,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '3',
 		type: 'popup',
-		w: '31',
+		w: '51',
 		h: '31',
-		x: '384',
+		x: '394',
 		y: '284',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -2302,9 +2267,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '4',
 		type: 'popup',
-		w: '31',
+		w: '51',
 		h: '31',
-		x: '365',
+		x: '375',
 		y: '395',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -2398,9 +2363,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '4',
 		type: 'popup',
-		w: '31',
+		w: '136',
 		h: '31',
-		x: '234',
+		x: '244',
 		y: '406',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -2445,9 +2410,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '2',
 		type: 'popup',
-		w: '31',
+		w: '68',
 		h: '31',
-		x: '587',
+		x: '597',
 		y: '95',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -2525,9 +2490,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '5',
 		type: 'popup',
-		w: '31',
+		w: '51',
 		h: '31',
-		x: '115',
+		x: '125',
 		y: '776',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -2570,17 +2535,6 @@ DATAS.ebook.events = {
 		iconMode: 'popup',
 		tState: 'popup'
 	}, {
-		idx: '3',
-		type: 'popup',
-		w: '31',
-		h: '31',
-		x: '257',
-		y: '578',
-		icon: 'turn/icons/용어.png',
-		tip: '',
-		popup: '2-2-3',
-		group: '58-2'
-	}, {
 		idx: '4',
 		type: 'link',
 		w: '31',
@@ -2592,21 +2546,16 @@ DATAS.ebook.events = {
 		link: 'https://www.youtube.com/watch?si=PjvcZTlp5ZmS2UyX&v=Svpi0QLLiYg&feature=youtu.be',
 		iconMode: 'url'
 	}, {
-		idx: '',
-		type: 'img',
-		w: '10',
-		h: '10',
-		x: '550',
-		y: '145',
-		img: 'turn/images/용어.png'
-	}, {
-		idx: '',
-		type: 'img',
-		w: '10',
-		h: '10',
-		x: '272',
-		y: '573',
-		img: 'turn/images/용어.png'
+		idx: '5', //전 형광펜
+		type: 'popup',
+		w: '31',
+		h: '31',
+		x: '585',
+		y: '632',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
+		popup: '2-2-3',
+		group: '58-2'
 	}],
 	page_59: [{
 		idx: '1',
@@ -2681,7 +2630,7 @@ DATAS.ebook.events = {
 		type: 'popup',
 		w: '31',
 		h: '31',
-		x: '415',
+		x: '425',
 		y: '402',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -2701,9 +2650,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '4',
 		type: 'popup',
-		w: '31',
+		w: '102',
 		h: '31',
-		x: '224',
+		x: '229',
 		y: '678',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -2740,8 +2689,8 @@ DATAS.ebook.events = {
 	page_62: [{
 		idx: '1',
 		type: 'popup',
-		w: '31',
-		h: '31',
+		w: '190',
+		h: '70',
 		x: '42',
 		y: '258',
 		icon: 'turn/icons/용어.png',
@@ -2751,9 +2700,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '2',
 		type: 'popup',
-		w: '31',
+		w: '119',
 		h: '31',
-		x: '580',
+		x: '585',
 		y: '312',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -2846,9 +2795,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '3',
 		type: 'popup',
-		w: '31',
+		w: '140',
 		h: '31',
-		x: '200',
+		x: '210',
 		y: '632',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -2882,9 +2831,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '2',
 		type: 'popup',
-		w: '31',
+		w: '119',
 		h: '31',
-		x: '266',
+		x: '276',
 		y: '205',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -2935,9 +2884,9 @@ DATAS.ebook.events = {
 	}, {
 		idx: '2',
 		type: 'popup',
-		w: '31',
+		w: '51',
 		h: '31',
-		x: '511',
+		x: '521',
 		y: '375',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -2959,7 +2908,7 @@ DATAS.ebook.events = {
 		type: 'popup',
 		w: '31',
 		h: '31',
-		x: '480',
+		x: '485',
 		y: '556',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -3044,31 +2993,23 @@ DATAS.ebook.events = {
 		link: 'https://www.gyeongju.go.kr/tour/index.do',
 		iconMode: 'url'
 	}, {
-		idx: '2',
+		idx: '2', //전 형광펜
 		type: 'popup',
 		w: '31',
 		h: '31',
-		x: '264',
-		y: '703',
-		icon: 'turn/icons/용어.png',
-		tip: '',
+		x: '605',
+		y: '770',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
 		popup: '2-3-3',
 		group: '68-1'
-	}, {
-		idx: '',
-		type: 'img',
-		w: '10',
-		h: '10',
-		x: '279',
-		y: '700',
-		img: 'turn/images/용어.png'
 	}],
 	page_69: [{
 		idx: '1',
 		type: 'popup',
-		w: '31',
+		w: '102',
 		h: '31',
-		x: '256',
+		x: '266',
 		y: '699',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -8374,7 +8315,6 @@ tImg: 'turn/targets/102_popup.png',
 		tip: '큐알',
 		link: 'https://code.jihak.co.kr/qr/Sa9xdEfvQJsD5rhQ',
 		iconMode: 'url'
-
 	},{
 		idx: '2',
 		type: 'popup',
