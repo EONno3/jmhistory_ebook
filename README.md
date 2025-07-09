@@ -35,13 +35,8 @@
 ## 🚀 실행 방법
 
 1. 웹서버 루트로 이동 또는 배포
-```bash
-cd /var/www/html/ebook/jmhs2
-```
 
-2. 웹 브라우저에서 `contents/html/intro/intro.html` 또는 `home.html` 실행
-
-3. 정적 파일 서버 (ex. Nginx, Apache) 구성 시 `/contents/html`을 루트로 지정
+2. 웹 브라우저에서 `index.html` 실행
 
 ---
 
