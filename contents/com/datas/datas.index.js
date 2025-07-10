@@ -8,7 +8,7 @@ var IL_1,IL_2;
 /*대단원 */
 IL.push(IL_1={list:[], page:9, icon:'Ⅰ', title:'국가의 형성과 발전'});
 	/*차시 목차 */
-	IL_1.list.push(IL_2={list:[], page:10, icon:'1.', title:'고조선과 여러나라의 형성'});
+	IL_1.list.push(IL_2={list:[], page:10, icon:'1.', title:'고조선과 여러 나라의 형성'});
 		/*팝업 리스트 */
 		IL_2.list.push({page:11, icon:'01', title:'청동기 문화를 바탕으로 고조선이 성립하다'});
 		IL_2.list.push({page:14, icon:'02', title:'철기 문화를 바탕으로 여러 나라가 성장하다'});
