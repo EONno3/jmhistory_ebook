@@ -19,7 +19,7 @@ IL.push(IL_1={list:[], page:9, icon:'Ⅰ', title:'국가의 형성과 발전'});
 		IL_2.list.push({page:21, icon:'01', title:'삼국과 가야가 나라의 기틀을 다지다'});
 		IL_2.list.push({page:26, icon:'02', title:'삼국과 가야가 경쟁하며 발전하다'});
 	/*차시 목차 */
-	IL_1.list.push(IL_2={list:[], page:32, icon:'3.', title:'삼국과 가야의 문화와 대외교류'});
+	IL_1.list.push(IL_2={list:[], page:32, icon:'3.', title:'삼국과 가야의 문화와 대외 교류'});
 		/*팝업 리스트 */
 		IL_2.list.push({page:33, icon:'01', title:'문화유산에 생활의 흔적을 남기다'});
 		IL_2.list.push({page:36, icon:'02', title:'종교와 학문이 발달하다'});

@@ -159,7 +159,7 @@ FILES={
 		list:[
 			{
 				icon:'1',
-				title:'고조선과 여러나라의 형성',
+				title:'고조선과 여러 나라의 형성',
 				download:'files/자료실/1단원/중단원 1',
 				list:[
 					{
@@ -707,7 +707,7 @@ FILES={
 			},
 			{
 				icon:'3',
-				title:'삼국과 가야의 문화와 대외교류',
+				title:'삼국과 가야의 문화와 대외 교류',
 				download:'files/자료실/1단원/중단원 3',
 				list:[
 					{
