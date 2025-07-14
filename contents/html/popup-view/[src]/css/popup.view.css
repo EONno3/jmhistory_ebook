@@ -1168,7 +1168,7 @@ table td[data-ui="left"]{
 	border-left:0;
 }
 [data-table="파랑"] table td .arrow-r{
-		background:url('../../[res]/icons/arrow-r-bk.png') no-repeat center / cover;
+		background:url('../../[res]/icons/arrow-r-bk.png') no-repeat center / 100% auto;
 		width: 32px;
 		height: 27px;
 		position: relative;
