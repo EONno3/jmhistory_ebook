@@ -8,7 +8,7 @@ var IL_1,IL_2;
 /*대단원 */
 IL.push(IL_1={list:[], page:9, icon:'Ⅰ', title:'국가의 형성과 발전'});
 	/*차시 목차 */
-	IL_1.list.push(IL_2={list:[], page:10, icon:'1.', title:'고조선과 여러나라의 형성'});
+	IL_1.list.push(IL_2={list:[], page:10, icon:'1.', title:'고조선과 여러 나라의 형성'});
 		/*팝업 리스트 */
 		IL_2.list.push({page:11, icon:'01', title:'청동기 문화를 바탕으로 고조선이 성립하다'});
 		IL_2.list.push({page:14, icon:'02', title:'철기 문화를 바탕으로 여러 나라가 성장하다'});
@@ -19,7 +19,7 @@ IL.push(IL_1={list:[], page:9, icon:'Ⅰ', title:'국가의 형성과 발전'});
 		IL_2.list.push({page:21, icon:'01', title:'삼국과 가야가 나라의 기틀을 다지다'});
 		IL_2.list.push({page:26, icon:'02', title:'삼국과 가야가 경쟁하며 발전하다'});
 	/*차시 목차 */
-	IL_1.list.push(IL_2={list:[], page:32, icon:'3.', title:'삼국과 가야의 문화와 대외교류'});
+	IL_1.list.push(IL_2={list:[], page:32, icon:'3.', title:'삼국과 가야의 문화와 대외 교류'});
 		/*팝업 리스트 */
 		IL_2.list.push({page:33, icon:'01', title:'문화유산에 생활의 흔적을 남기다'});
 		IL_2.list.push({page:36, icon:'02', title:'종교와 학문이 발달하다'});
@@ -121,7 +121,7 @@ IL.push(IL_1={list:[], page:142, icon:'Ⅴ', title:'조선 사회의 변동'});
 
 
 /*대단원 */
-IL.push(IL_1={list:[], page:174, icon:'Ⅵ', title:'근 · 현대 사회로의 전환'});
+IL.push(IL_1={list:[], page:174, icon:'Ⅵ', title:'근·현대 사회로의 전환'});
 	/*차시 목차 */
 	IL_1.list.push(IL_2={list:[], page:176, icon:'1.', title:'근대 국가 수립을 위한 노력'});
 		/*팝업 리스트 */

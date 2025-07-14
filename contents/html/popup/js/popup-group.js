@@ -55,23 +55,15 @@ DEV=(function(){
 					var $d3=UTIL.query('[data-path="corner"]');
 					
 					switch(USER.group){
-						case '56-1':
-							$d3.hide();
-							$d2.innerHTML='<span>'+ol.title+'</span>';
-						break;
-						case '92-1':
+						case '112-2':
 							$d3.hide();
 							$d2.innerHTML='<span>'+ol.title+'</span>';
 						break;
 						case '132-1':
 							$d3.hide();
-							$d2.innerHTML='<span>'+ol.title+'</span>';
+							$d2.innerHTML = '<span class="icon">' + oc.icon + '</span> <span>' + oc.title + '</span>';
 						break;
 						case '172-1':
-							$d3.hide();
-							$d2.innerHTML='<span>'+ol.title+'</span>';
-						break;
-						case '208-1':
 							$d3.hide();
 							$d2.innerHTML='<span>'+ol.title+'</span>';
 						break;
@@ -79,47 +71,57 @@ DEV=(function(){
 							$d3.hide();
 							$d2.innerHTML='<span>'+ol.title+'</span>';
 						break;
-						case '18-1':
+						
+						case '40-1': // <-- 1. 40페이지 팝업의 실제 ID로 바꿔주세요.
+						$d3.hide(); // 2. 아래 소제목은 숨깁니다.
+						$d2.innerHTML = '<span>' + ol.title + '</span>'; // 3. 제목 위치에 대단원 제목을 넣습니다.
+						break;
+						case '70-1': // <-- 1. 40페이지 팝업의 실제 ID로 바꿔주세요.
+						$d3.hide(); // 2. 아래 소제목은 숨깁니다.
+						$d2.innerHTML = '<span>' + ol.title + '</span>'; // 3. 제목 위치에 대단원 제목을 넣습니다.
+						break;
+						case '108-1': // <-- 1. 40페이지 팝업의 실제 ID로 바꿔주세요.
+						$d3.hide(); // 2. 아래 소제목은 숨깁니다.
+						$d2.innerHTML = '<span>' + ol.title + '</span>'; // 3. 제목 위치에 대단원 제목을 넣습니다.
+						break;
+						case '214-1': // <-- 1. 40페이지 팝업의 실제 ID로 바꿔주세요.
+						$d3.hide(); // 2. 아래 소제목은 숨깁니다.
+						$d2.innerHTML = '<span>' + ol.title + '</span>'; // 3. 제목 위치에 대단원 제목을 넣습니다.
+						break;
+						case '10-2':
+						case '20-2':
 						case '32-1':
 						case '46-1':
 						case '18-2':
 						case '32-2':
-						case '46-2':
-						
+						case '44-2':
+						case '52-2':
+
 						case '60-1':
 						case '70-1':
-						case '82-1':
 						case '60-2':
 						case '70-2':
+						case '74-2':
+						case '80-2':
 						case '82-2':
-						
+						case '90-2':
+
 						case '96-1':
 						case '108-1':
-						case '120-1':
 						case '96-2':
 						case '108-2':
-						case '120-2':
-						
+						case '126-2':
+						case '132-2':		
 						case '136-1':
-						case '148-1':
-						case '156-1':
+						case '144-2':	
 						case '136-2':
-						case '148-2':
-						case '156-2':
+						case '154-2':
+						case '164-2':
+						case '186-2':
+						case '194-2':
 						
 						case '176-1':
-						case '190-1':
-						case '198-1':
 						case '176-2':
-						case '190-2':
-						case '198-2':
-						
-						case '212-1':
-						case '226-1':
-						case '236-1':
-						case '212-2':
-						case '226-2':
-						case '236-2':
 							$d3.hide();
 						break;
 						default:
@@ -165,7 +167,7 @@ DEV=(function(){
 			UTIL.iframe.unselectRemove($view, $ifr.attr('name'));
 			
 			$ifr.css('opacity',1);
-			
+
 			/*플러그인 정보 교체*/
 			changePlugins();
 		});
