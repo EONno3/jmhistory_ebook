@@ -5814,14 +5814,15 @@ DATAS.ebook.events = {
 	}],
 	page_142: [{
 		idx: '1',
-		type: 'popup',
+		type: 'link',
 		w: '31',
 		h: '31',
 		x: '230',
 		y: '300',
 		icon: 'turn/icons/큐알.png',
 		tip: '큐알',
-		popup: 'https://code.jihak.co.kr/qr/WeowdlQIjvFouAYE'
+		link: 'https://code.jihak.co.kr/qr/WeowdlQIjvFouAYE',
+		iconMode: 'url'
 	}],
 	page_144: [{
 		idx: '1',
