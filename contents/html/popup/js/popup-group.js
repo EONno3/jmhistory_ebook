@@ -57,7 +57,8 @@ DEV=(function(){
 					switch(USER.group){
 						case '112-2':
 							$d3.hide();
-							$d2.innerHTML='<span>'+ol.title+'</span>';
+							// 'ol.title'을 'oc.title'로 바꾸고, 아이콘도 함께 표시해줍니다.
+							$d2.innerHTML = '<span class="icon">' + oc.icon + '</span> <span>' + oc.title + '</span>';
 						break;
 						case '132-1':
 							$d3.hide();
@@ -91,7 +92,6 @@ DEV=(function(){
 						case '10-2':
 						case '20-2':
 						case '32-1':
-						case '46-1':
 						case '18-2':
 						case '32-2':
 						case '44-2':
@@ -103,7 +103,6 @@ DEV=(function(){
 						case '70-2':
 						case '74-2':
 						case '80-2':
-						case '82-2':
 						case '90-2':
 
 						case '96-1':
