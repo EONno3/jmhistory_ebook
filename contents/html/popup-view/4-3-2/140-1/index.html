@@ -361,20 +361,46 @@ try {
 } catch (error) {
   console.error('부모 창 접근 실패:', error);
 }
-const cornerElements = parent.document.querySelectorAll('[data-path="corner"]');
 
-cornerElements.forEach(el => {
-  const spans = el.querySelectorAll('span');
+// 부모 창의 corner 요소에 제목 설정
+try {
+  const cornerElements = parent.document.querySelectorAll('[data-path="corner"]');
+  
+  cornerElements.forEach(el => {
+    const spans = el.querySelectorAll('span');
+    
+    // 모든 span을 초기화하고 제목 설정
+    if (spans.length >= 2) {
+      // 첫 번째 span: 빈 문자열 또는 필요한 구분자
+      spans[0].textContent = '';
+      
+      // 두 번째 span: 제목만
+      spans[1].textContent = '조선의 성립과 발전';
+    } else if (spans.length === 1) {
+      // span이 하나만 있는 경우 제목만 설정
+      spans[0].textContent = '조선의 성립과 발전';
+    }
+    
+    // 추가 span이 있다면 제거
+    for (let i = 2; i < spans.length; i++) {
+      spans[i].textContent = '';
+    }
+  });
+} catch (error) {
+  console.error('제목 설정 실패:', error);
+}
 
-  // 첫 번째 span 제거
-  if (spans[0]) {
-    spans[0].textContent = '';
-  }
-
-  // 두 번째 span 텍스트 변경
-  if (spans[1]) {
-    spans[1].textContent = '조선의 성립과 발전';  // 원하는 텍스트로 바꿔주세요
-  }
+// 현재 페이지에서도 제목이 표시되는 경우를 대비한 설정
+document.addEventListener('DOMContentLoaded', function() {
+  // 현재 페이지 내의 제목 요소도 확인하여 설정
+const titleElements = document.querySelectorAll('h1[data-subject]');
+titleElements.forEach(el => {
+  // 빨간 밑줄이 있는 제목 부분을 숨김
+  const parentElement = el.closest('header');
+  if (parentElement) {
+    parentElement.style.display = 'none';
+    }
+  });
 });
 </script>
 </html>

@@ -72,7 +72,7 @@ DEV=(function(){
 							$d3.hide();
 							$d2.innerHTML='<span>'+ol.title+'</span>';
 						break;
-						
+						break;
 						case '40-1': // <-- 1. 40페이지 팝업의 실제 ID로 바꿔주세요.
 						$d3.hide(); // 2. 아래 소제목은 숨깁니다.
 						$d2.innerHTML = '<span>' + ol.title + '</span>'; // 3. 제목 위치에 대단원 제목을 넣습니다.
