@@ -12,7 +12,7 @@ DATAS.ebook.events = {
 		y: '300',
 		icon: 'turn/icons/큐알.png',
 		tip: '큐알',
-		link: 'https://code.jihak.co.kr/qr/ZaL3csEPf3YVzYMa',
+		link: 'https://code.jihak.co.kr/qr/yotTN107I8JtoNBO',
 		iconMode: 'url'
 	}],
 	page_10: [{
@@ -5222,7 +5222,7 @@ DATAS.ebook.events = {
 		w: '10',
 		h: '10',
 		x: '95',
-		y: '560',
+		y: '556',
 		img: 'turn/images/용어.png'
 	}],
 	page_124: [{

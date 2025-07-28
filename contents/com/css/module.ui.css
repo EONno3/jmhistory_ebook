@@ -188,10 +188,14 @@ body{
 #screen{
 	position:absolute; left:0px; top:0px;
 	width:2320px; height:1080px;
+	width: 100%;
+	max-width: 2320px;
 	overflow:hidden;
 }
 	#screen>#content{
 		position:absolute; left:200px; top:0px;
+		left:50%;
+		transform: translateX(-50%);
 		width:1920px; height:1080px;
 	}
 
