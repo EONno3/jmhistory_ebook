@@ -244,7 +244,7 @@ background-size: 10px 3px;*/
 	
 	text-align:justify;
 	padding:55px 90px 0px 90px;
-	/*border: 1px solid black;*/
+	border: 1px solid black;
 }
 .scroll{position:relative;overflow-x:hidden;overflow-y:auto;padding-right:20px;
 }
