@@ -12,7 +12,7 @@ DATAS.ebook.events = {
 		y: '300',
 		icon: 'turn/icons/큐알.png',
 		tip: '큐알',
-		 link: 'https://code.jihak.co.kr/qr/yotTN107i8JtoNBO',
+		 link: 'https://code.jihak.co.kr/qr/ZaL3csEPf3YVzYMa',
 		iconMode: 'url'
 	}],
 	page_10: [{
@@ -646,7 +646,7 @@ DATAS.ebook.events = {
 		type: 'popup',
 		w: '31',
 		h: '31',
-		x: '645',
+		x: '660',
 		y: '447',
 		icon: 'turn/icons/용어.png',
 		tip: '',
@@ -692,8 +692,8 @@ DATAS.ebook.events = {
 		type: 'img',
 		w: '10',
 		h: '10',
-		x: '650',
-		y: '446',
+		x: '657',
+		y: '447',
 		img: 'turn/images/용어.png'
 	}, {
 		idx: '',
@@ -1549,8 +1549,8 @@ DATAS.ebook.events = {
 		type: 'link',
 		w: '31',
 		h: '31',
-		x: '573',
-		y: '545',
+		x: '670',
+		y: '531',
 		icon: 'turn/icons/동영상.png',
 		tip: '동영상',
 		link: 'https://youtu.be/A_TE1obuXMw?si=Yu2ben22vtn8CR5W',
