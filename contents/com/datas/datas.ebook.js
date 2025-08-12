@@ -3802,8 +3802,8 @@ DATAS.ebook.events = {
 		type: 'img',
 		w: '10',
 		h: '10',
-		x: '500',
-		y: '504',
+		x: '504',
+		y: '229',
 		img: 'turn/images/용어.png'
 	}],
 	page_88: [{
@@ -4268,7 +4268,7 @@ DATAS.ebook.events = {
 		type: 'popup',
 		w: '31',
 		h: '31',
-		x: '85',
+		x: '62',
 		y: '290',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
@@ -6165,7 +6165,7 @@ DATAS.ebook.events = {
 		w: '10',
 		h: '10',
 		x: '105',
-		y: '568',
+		y: '566',
 		img: 'turn/images/용어.png'
 	}],
 	page_150: [{
