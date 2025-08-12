@@ -22,6 +22,7 @@
 	<link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
 	<script type="text/javascript" src="../../[src]/js/popup.skill.js"></script>
 	<script type="text/javascript" src="../../[src]/js/popup.view.js"></script>
+	<script type="text/javascript" src="../../[src]/js/jquery-1.12.4.min.js"></script>
 	<!-- VIEW -->
 
 </head>
@@ -209,27 +210,24 @@
 
 			<script>
 				// 문자표 이벤트 
-				document.addEventListener('click', function (e) {
-					// 퀴즈 버튼 클릭
-					if (e.target.matches('quizBtn')) {
-						const id = e.target.getAttribute('data-id');
-						const feedback = document.querySelector(`assessFeedback[data-id="${id}"]`);
-						if (feedback) {
-							feedback.style.display = 'block';
+				$(document).on('click', 'quizBtn[data-skill="answer"]', function () {
+						var id = $(this).data('id');
+						var feedback = $('assessFeedback[data-id="' + id + '"]');
+						if (feedback.length) {
+								feedback.show();
 						}
-					}
-
-					// 리셋 버튼 클릭
-					if (e.target.matches('quizBtn[data-skill="reset"]')) {
-						const ids = e.target.getAttribute('data-id').split(' ');
-						ids.forEach(id => {
-							const feedback = document.querySelector(`assessFeedback[data-id="${id}"]`);
-							if (feedback) {
-								feedback.style.display = 'none';
-							}
-						});
-					}
 				});
+
+				$(document).on('click', 'quizBtn[data-skill="reset"]', function () {
+						var ids = $(this).data('id').toString().split(' ');
+						ids.forEach(function (id) {
+								var feedback = $('assessFeedback[data-id="' + id + '"]');
+								if (feedback.length) {
+										feedback.hide();
+								}
+						});
+				});
+
 			</script>
 		</section>
 
