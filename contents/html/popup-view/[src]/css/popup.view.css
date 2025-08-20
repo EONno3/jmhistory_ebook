@@ -246,7 +246,6 @@ background-size: 10px 3px;*/
 	padding:55px 90px 0px 90px;
   word-break: break-all;
 	/*border: 1px solid black;*/
-	border-bottom: 1px solid #ddd;
 }
 .scroll{position:relative;overflow-x:hidden;overflow-y:auto;padding-right:20px;
 }
