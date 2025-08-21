@@ -2797,7 +2797,7 @@ DATAS.ebook.events = {
 		y: '268',
 		icon: 'turn/icons/큐알.png',
 		tip: '큐알',
-		link: 'https://www.gyeongju.go.kr/',
+		link: 'https://code.jihak.co.kr/qr/eRdQPgGWYHzUHdbS',
 		iconMode: 'url'
 	}],
 	page_64: [{
@@ -8176,8 +8176,8 @@ DATAS.ebook.events = {
 	  type: 'img',
 		w:'10',
 		h:'10',
-		x: '113',
-		y: '175',
+		x: '490',
+		y: '146',
 	  img: 'turn/images/용어.png' 
 	},{
 		idx: '5',
