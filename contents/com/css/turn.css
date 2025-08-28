@@ -614,3 +614,29 @@
 	max-height: 100%;
 	position: static !important;
 }
+
+/* 특정 팝업 이미지 확대 - page 23 popup_1 (1.5x) */
+.turn-target-img[src*="23_popup_1"]{
+	transform: scale(1.4);
+	transform-origin: center center;
+}
+
+/* 지정 페이지 팝업 이미지 전체 1.4배 확대 */
+.turn-target-img[src*="23_popup_1"],
+.turn-target-img[src*="23_popup_2"],
+.turn-target-img[src*="25_popup"],
+.turn-target-img[src*="33_popup"],
+.turn-target-img[src*="45_popup"],
+.turn-target-img[src*="46_popup"],
+.turn-target-img[src*="86_popup"],
+.turn-target-img[src*="91_popup"],
+.turn-target-img[src*="93_popup"],
+.turn-target-img[src*="101_popup_1"],
+.turn-target-img[src*="101_popup_2"],
+.turn-target-img[src*="146_popup"],
+.turn-target-img[src*="147_popup"],
+.turn-target-img[src*="159_popup"],
+.turn-target-img[src*="171_popup"]{
+	transform: scale(1.4);
+	transform-origin: center center;
+}
