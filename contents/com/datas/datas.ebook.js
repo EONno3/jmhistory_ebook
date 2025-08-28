@@ -1344,22 +1344,6 @@ DATAS.ebook.events = {
 		popup: '1-3-3',
 		group: '38-1'
 	}, {
-		idx: '3',
-		type: 'switch',
-		w: '31',
-		h: '31',
-		x: '217',
-		y: '566',
-		icon: 'turn/icons/확대.png',
-		tip: '확대',
-		tImg: 'turn/targets/38_popup_1.png',
-		tW: '0',
-		tH: '0',
-		tX: '0',
-		tY: '0',
-		iconMode: 'popup',
-		tState: 'popup'
-	}, {
 		idx: '4',
 		type: 'switch',
 		w: '31',
@@ -2904,7 +2888,7 @@ DATAS.ebook.events = {
 		type: 'popup',
 		w: '31',
 		h: '31',
-		x: '104',
+		x: '120',
 		y: '567',
 		icon: 'turn/icons/용어.png',
 		tip: '',

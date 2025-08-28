@@ -512,11 +512,6 @@ header{margin-bottom:40px;}
 	[data-box="설명"] p{
 		position:relative;
 	}
-	[data-box="설명"] p.PositionAb {
-		position: absolute;
-		right: 30px; 
-		bottom: 30px;
-	}
 	[data-box="설명"] p+p{
 		margin-top:18px;
 	}
