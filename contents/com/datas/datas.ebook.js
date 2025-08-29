@@ -2129,12 +2129,12 @@ DATAS.ebook.events = {
 	}, {
 		idx: '4',
 		type: 'popup',
-		w: '136',
+		w: '31',
 		h: '31',
-		x: '244',
-		y: '406',
-		icon: 'turn/icons/용어.png',
-		tip: '',
+		x: '290',
+		y: '376',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
 		popup: '2-2-2',
 		group: '55-1'
 	}, {
@@ -2142,20 +2142,12 @@ DATAS.ebook.events = {
 		type: 'popup',
 		w: '31',
 		h: '31',
-		x: '416',
+		x: '420',
 		y: '491',
 		icon: 'turn/icons/보충 자료.png',
 		tip: '보충 자료',
 		popup: '2-2-2',
 		group: '55-2'
-	}, {
-		idx: '6',
-		type: 'img',
-		w: '10',
-		h: '10',
-		x: '249',
-		y: '401',
-		img: 'turn/images/용어.png'
 	}],
 	page_56: [{
 		idx: '1',
