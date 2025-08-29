@@ -1124,8 +1124,8 @@ header>[data-question]{
  =============*/
 [data-img="그림-17"] {
 	background-image: url('../../1-1-2/17-1/res/117-2.png');
-	background-size: 1065px 451px;
-	background-position: calc(50% + 202px) calc(50% + 52px);
+	background-size: 1028px 513.51px;
+	background-position: calc(50% + 199px) calc(50% + 13px);
 }
 [data-img="그림-17"][data-state=true] {
 	background-image: none;
