@@ -1119,6 +1119,17 @@ header>[data-question]{
 	font-size:0;
 }
 
+/**=============
+ * 	img
+ =============*/
+[data-img="그림-17"] {
+	background-image: url('../../1-1-2/17-1/res/117-2.png');
+	background-size: 1065px 451px;
+	background-position: calc(50% + 220px) center;
+}
+[data-img="그림-17"][data-state=true] {
+	background-image: none;
+}
 
 
 /**=============
