@@ -1830,6 +1830,17 @@ DATAS.ebook.events = {
 		popup: '2-1-2',
 		group: '50-1'
 	}, {
+		idx: '2-2',
+		type: 'popup',
+		w: '39',
+		h: '31',
+		x: '314',
+		y: '312',
+		icon: 'turn/icons/용어.png',
+		tip: '',
+		popup: '2-1-2',
+		group: '50-1'
+	}, {
 		idx: '3',
 		type: 'popup',
 		w: '31',
@@ -2571,8 +2582,8 @@ DATAS.ebook.events = {
 		type: 'img',
 		w: '10',
 		h: '10',
-		x: '222',
-		y: '636',
+		x: '224',
+		y: '637',
 		img: 'turn/images/용어.png'
 	}],
 	page_65: [{
@@ -2702,7 +2713,7 @@ DATAS.ebook.events = {
 		w: '10',
 		h: '10',
 		x: '495',
-		y: '556',
+		y: '557',
 		img: 'turn/images/용어.png'
 	}],
 	page_67: [{
@@ -2737,7 +2748,7 @@ DATAS.ebook.events = {
 		type: 'popup',
 		w: '31',
 		h: '31',
-		x: '177',
+		x: '168',
 		y: '672',
 		icon: 'turn/icons/활동.png',
 		tip: '활동',
@@ -4569,7 +4580,7 @@ DATAS.ebook.events = {
 		h: '31',
 		x: '270',
 		y: '513',
-		icon: 'turn/icons/동영상.png',
+		icon: 'turn/icons/ .png',
 		tip: '동영상',
 		link: 'https://www.youtube.com/watch?v=acmOln_Se7I',
 		iconMode: 'url'
@@ -7393,23 +7404,15 @@ DATAS.ebook.events = {
 	},{
 		idx: '2',
 		type: 'popup',
-		w: '60',
+		w: '31',
 		h: '31',
-		x: '483',
-		y: '384',
-		icon: 'turn/images/용어.png',
-		tip: '',
+		x: '370',
+		y: '328',
+		icon: 'turn/icons/보충 자료.png',
+		tip: '보충 자료',
 		popup: '6-2-2',
 		group: '190-1'
-	},
-	{ idx: '3',
-	  type: 'img',
-		w:'10',
-		h:'10',
-		x: '483',
-		y: '384',
-	  img: 'turn/images/용어.png' 
-	},{
+	}, {
 		idx: '4',
 		type: 'link',
 		w: '31',
@@ -7863,12 +7866,12 @@ DATAS.ebook.events = {
  page_203: [{
 		idx: '1',
 		type: 'popup',
-		w: '31',
+		w: '70',
 		h: '31',
-		x: '544',
-		y: '90',
-		icon: 'turn/icons/보충 자료.png',
-		tip: '보충 자료',
+		x: '155',
+		y: '120',
+		icon: 'turn/images/용어.png',
+		tip: '',
 		popup: '6-3-3',
 		group: '203-1'
 	},{
@@ -7912,6 +7915,13 @@ DATAS.ebook.events = {
 		tip: '활동',
 		popup: '6-3-3',
 		group: '203-3'
+	}, { idx: '6',
+	  type: 'img',
+		w:'10',
+		h:'10',
+		x: '154',
+		y: '118',
+	  img: 'turn/images/용어.png' 
 	}],
 	page_204: [{
 		idx: '1',

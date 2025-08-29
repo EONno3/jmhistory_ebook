@@ -361,6 +361,10 @@ h1 b{color:#fff579;}
  display: inline-block;
 }
 
+.verticalMid {
+	vertical-align: middle;
+}
+
 /* 타이틀 */
 .title-1{
 	text-align: justify;
@@ -439,12 +443,16 @@ h1 b{color:#fff579;}
 	left:40px;
 	padding-inline: 5px;
 }
- .ff-2{
-	font-family:'Paper' !important;
-}
+
  .ff-1{
 	font-family:'Nanum'  !important;
 }
+ .ff-2{
+	font-family:'Paper' !important;
+}
+ .ff-3 {
+	font-family: 'Tmoney' !important;
+ }
 
 /**=============
  * 	subject
@@ -1110,6 +1118,7 @@ header>[data-question]{
 	background-image:url('../../[res]/icons/arrow-b.png');
 	font-size:0;
 }
+
 
 
 /**=============
