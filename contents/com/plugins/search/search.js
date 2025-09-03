@@ -119,7 +119,7 @@ return{
 	 * 검색 리스트 만들기
 	 */
 	function startSearch(){
-		if(typeof DATAS==undefined) return;
+		if (typeof DATAS === 'undefined') return;
 		if(!DATAS.search) return;
 		
 		/*검색리스트 비우기*/
