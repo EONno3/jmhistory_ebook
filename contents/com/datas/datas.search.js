@@ -1,4 +1,5 @@
-const datas = [
+if(typeof DATAS=='undefined') DATAS={};
+DATAS.search = [
   {
     page: 4,
     words: [
