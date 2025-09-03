@@ -37,7 +37,9 @@
 			<div data-tab="video">
 				<!--질문-->
 				<div data-skill="video" data-src="res/MH2-4-1-01_2.mp4">
-					<img alt="동영상" src="res/동영상.png" data-ui="w:858 h:660">
+					<div data-ui="w:720 h:720">
+						<img alt="동영상" src="res/동영상.png" class="img-objectFit">
+					</div>					
 				</div>
 			</div>
 			<!--data-tab="1~|video|image"-->
@@ -67,7 +69,14 @@
 				</quizItem>
 			</div>
 		</div>
-
+		<style>
+			[data-skill="video"] img.img-objectFit {
+				border: none;
+				object-fit: cover;
+				width: 100%;
+				height: 100%;
+			}
+		</style>
 	</main>
 </body>
 

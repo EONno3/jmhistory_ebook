@@ -22,6 +22,7 @@
 	<link rel="stylesheet" type="text/css" href="../../[src]/css/screen.css" />
 	<script type="text/javascript" src="../../[src]/js/popup.skill.js"></script>
 	<script type="text/javascript" src="../../[src]/js/popup.view.js"></script>
+	<script type="text/javascript" src="../../[src]/js/jquery-1.12.4.min.js"></script>
 	<!-- VIEW -->
 
 </head>
@@ -50,26 +51,26 @@
 					<span>1.</span>
 					<p>
 						<span>고구려 소수림왕은 율령을 반포하고 불교를 수용하였으며,</span>
-						<quizItem data-ui="mx:5" data-id="q-1" class="d-i-bloxk">
+						<quizItem data-ui="ml:5 mr:-5" data-id="q-1" class="d-i-bloxk">
 							<assessmentItem data-response-type="word" data-ui="w:200 h:66 LH:66 Fw:900 P:r">
 								<itembody class="d-i-bloxk">태학</itembody>
 								<quizBtn data-id="q-1" data-connect="1" data-skill="answer" class="center">정답</quizBtn>
 
 							</assessmentItem>
 						</quizItem>
-						<span> 을/를 세워 인재를 양성하였다. </span>
+						<span>을/를 세워 인재를 양성하였다. </span>
 					</p>
 				</div>
 				<div data-note="2." data-ui="mt:20">
 					<span>2.</span>
 					<p data-ui="LS:-1.5">
 						<span>백제 무령왕은 지방에 22</span>
-						<quizItem data-ui="mx:5" data-id="q-2" class="d-i-bloxk">
+						<quizItem data-ui="ml:-5 mr:5" data-id="q-2" class="d-i-bloxk">
 							<assessmentItem data-response-type="word" data-ui="w:200 h:66 LH:66 Fw:900 P:r">
 								<itembody class="d-i-bloxk">담로</itembody>
 								<quizBtn data-id="q-2" data-connect="1" data-skill="answer" class="center">정답</quizBtn>
 							</assessmentItem>
-						</quizItem><span> 을/를 설치하여 지방 통
+						</quizItem><span>을/를 설치하여 지방 통
 							제를 강화하였다.</span>
 					</p>
 				</div>
@@ -83,7 +84,7 @@
 								<quizBtn data-id="q-3" data-connect="1" data-skill="answer" class="center">정답</quizBtn>
 
 							</assessmentItem>
-						</quizItem><span> 을/를
+						</quizItem><span>을/를
 							공인하였다. </span>
 					</p>
 				</div>
@@ -93,14 +94,14 @@
 						<span>
 							신라 진흥왕은 정복한 지역에
 						</span>
-						<quizItem data-ui="mx:5" data-id="q-4" class="d-i-bloxk">
+						<quizItem data-ui="ml:5 mr:-5" data-id="q-4" class="d-i-bloxk">
 							<assessmentItem data-response-type="word" data-ui="w:200 h:66 LH:66 Fw:900 P:r">
 								<itembody class="d-i-bloxk">순수비</itembody>
 								<quizBtn data-id="q-4" data-connect="1" data-skill="answer" class="center">정답</quizBtn>
 
 							</assessmentItem>
 						</quizItem>
-						<span>을/를 세워 신라의
+						<span>을/를 세워 신라의 
 							발전을 대외에 과시하였다.</span><br />
 					</p>
 				</div>
@@ -121,20 +122,20 @@
 
 			<assessmentItem data-response-type="" class="quiz-table" data-color="오렌지" data-ui="P:a r:0 t:0 w:660 h:660">
 				<!-- 배경 위치 -->
-				<assessFeedback data-ui="P:a x:189 y:188" data-id="q-1" style="display:none;">
+				<assessFeedback data-ui="P:a x:189 y:190" data-id="q-1" style="display:none;">
 					<span data-ui="D:ib w:188 h:94 BGc:#cce6fd"></span>
 				</assessFeedback>
-				<assessFeedback data-ui="P:a x:284 y:470" data-id="q-2" style="display:none;">
+				<assessFeedback data-ui="P:a x:284 y:473" data-id="q-2" style="display:none;">
 					<span data-ui="D:ib w:94 h:188 BGc:#cce6fd"></span>
 				</assessFeedback>
-				<assessFeedback data-ui="P:a x:377 y:375" data-id="q-3" style="display:none;">
+				<assessFeedback data-ui="P:a x:377 y:379" data-id="q-3" style="display:none;">
 					<span data-ui="D:ib w:188 h:94 BGc:#cce6fd"></span>
 				</assessFeedback>
-				<assessFeedback data-ui="P:a x:565 y:375" data-id="q-4" style="display:none;">
-					<span data-ui="D:ib w:94 h:287 BGc:#cce6fd" style="border-radius: 0 0 20px 0;"></span>
+				<assessFeedback data-ui="P:a x:565 y:377" data-id="q-4" style="display:none;">
+					<span data-ui="D:ib w:94 h:284 BGc:#cce6fd" style="border-radius: 0 0 20px 0;"></span>
 				</assessFeedback>
 
-				<assessFeedback data-ui="P:a x:93 y:93" data-id="q-5" style="display:none;">
+				<assessFeedback data-ui="P:a x:93 y:95" data-id="q-5" style="display:none;">
 					<span data-ui="D:ib w:284 h:94 BGc:#cce6fd"></span>
 				</assessFeedback>
 				<itemBody>
@@ -215,27 +216,24 @@
 
 			<script>
 				// 문자표 이벤트 
-				document.addEventListener('click', function (e) {
-					// 퀴즈 버튼 클릭
-					if (e.target.matches('quizBtn')) {
-						const id = e.target.getAttribute('data-id');
-						const feedback = document.querySelector(`assessFeedback[data-id="${id}"]`);
-						if (feedback) {
-							feedback.style.display = 'block';
+				$(document).on('click', 'quizBtn[data-skill="answer"]', function () {
+						var id = $(this).data('id');
+						var feedback = $('assessFeedback[data-id="' + id + '"]');
+						if (feedback.length) {
+								feedback.show();
 						}
-					}
-
-					// 리셋 버튼 클릭
-					if (e.target.matches('quizBtn[data-skill="reset"]')) {
-						const ids = e.target.getAttribute('data-id').split(' ');
-						ids.forEach(id => {
-							const feedback = document.querySelector(`assessFeedback[data-id="${id}"]`);
-							if (feedback) {
-								feedback.style.display = 'none';
-							}
-						});
-					}
 				});
+
+				$(document).on('click', 'quizBtn[data-skill="reset"]', function () {
+						var ids = $(this).data('id').toString().split(' ');
+						ids.forEach(function (id) {
+								var feedback = $('assessFeedback[data-id="' + id + '"]');
+								if (feedback.length) {
+										feedback.hide();
+								}
+						});
+				});
+
 			</script>
 		</section>
 

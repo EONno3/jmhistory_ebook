@@ -244,6 +244,7 @@ background-size: 10px 3px;*/
 	
 	text-align:justify;
 	padding:55px 90px 0px 90px;
+  	word-break: break-all;
 	/*border: 1px solid black;*/
 }
 .scroll{position:relative;overflow-x:hidden;overflow-y:auto;padding-right:20px;
@@ -266,6 +267,7 @@ background: rgba(217, 217, 217, 0.15);
 small{font-size:0.8em;}
 p>b{font-family:'Tmoney';font-size:58px;font-weight:normal;text-indent:0;
 	color:#4764af;}
+p>b.nanum {font-family: 'Nanum'; font-weight: 900 !important;}
 h1 b{color:#fff579;}
 
 
@@ -320,13 +322,32 @@ h1 b{color:#fff579;}
 	color:#231815;
 }
 .c-text-3{
-	color:#595757;
+	color:#595757 !important;
 }
 .primary{
 	color:#0081F4;
 }
 .d-i-bloxk{
 	display: inline-block;
+}
+.caption{
+	line-height: normal;
+	position: relative;
+	padding-left: 35px;
+}
+.caption  span{
+	font-size: 32px;
+	line-height: 1.3;
+
+}
+.caption span:nth-of-type(1){
+	color:#000;
+	font-weight: 800;
+}
+
+.caption .icon-arrow-t{
+	width: 24px;
+	height: 36px;
 }
 
 .text-circle{
@@ -338,6 +359,10 @@ h1 b{color:#fff579;}
  font-size: 0;
  width: 10px ;
  display: inline-block;
+}
+
+.verticalMid {
+	vertical-align: middle;
 }
 
 /* 타이틀 */
@@ -418,6 +443,16 @@ h1 b{color:#fff579;}
 	left:40px;
 	padding-inline: 5px;
 }
+
+ .ff-1{
+	font-family:'Nanum'  !important;
+}
+ .ff-2{
+	font-family:'Paper' !important;
+}
+ .ff-3 {
+	font-family: 'Tmoney' !important;
+ }
 
 /**=============
  * 	subject
@@ -1084,6 +1119,18 @@ header>[data-question]{
 	font-size:0;
 }
 
+/**=============
+ * 	img
+ =============*/
+[data-img="그림-17"] {
+	background-image: url('../../1-1-2/17-1/res/117-2.png');
+	background-size: 1028px 513.51px;
+	background-position: calc(50% + 199px) calc(50% + 13px);
+}
+[data-img="그림-17"][data-state=true] {
+	background-image: none;
+}
+
 
 /**=============
  * 	table
@@ -1108,12 +1155,7 @@ table th{
 	vertical-align:middle;
 }
 
-table .ff-2{
-	font-family:'Paper';
-}
-table .ff-1{
-	font-family:'Nanum'; 
-}
+
 table td{
 	background-color:#f0f0f0;
 	line-height: 1.25;
@@ -1180,6 +1222,12 @@ table td[data-ui="left"]{
 [data-table="파랑"] table td  [data-note="·"]{
 	line-height: 1.5;
 	padding-bottom: 0;
+}
+
+[data-table="파랑"] table [data-response-type="word"]{
+    line-height: 55px;
+    font-weight: 800;
+		height: 56px;
 }
 /**=============
  * 	quizItem
