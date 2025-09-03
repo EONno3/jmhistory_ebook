@@ -1,648 +1,201 @@
-/*-----------------------------------------------------------
-	버튼
- -----------------------------------------------------------*/
-[data-btn-plugin]{
-	cursor:pointer;
-	font-size:0px;
-	display:inline-block;
-	background-size:200% 100%;
-}
-	[data-btn-plugin]:hover{ 
-		background-position-x:100%; 
-	}
-	[data-btn-plugin].switch{
-		background-position-x:100%;
-	}
-	[data-btn-plugin].on{
-		cursor:default; background-position-x:100%;
-	}
-	[data-btn-plugin].disabled{
-		cursor:default !important; 
-	}
+/*=========
+ LISTENER
+===========*/
+UTIL.message.listener(function(e){
+	var ms=e.data;
+	if(ms&&ms.messageType=='plugin'){
+		switch(ms.messageMode){
+			case 'load':
+				SEARCH.start(ms);
+			break;
+			case 'unload':
+				SEARCH.destroy();
+			break;
+		};
+	};
+});
 
-.rel{ position: relative;}
-.abs{ position: absolute;}
-
-/* -------
- * 아이콘 영역 
-----------*/
-.TURN [data-tip],
-.TURN .turn-icon{
-	cursor: pointer;
-	position:absolute;
-	display:table;
-	background-size:200% 100%;
-	/*background-color: rgba(0,0,0,0.1);*/
-}
-	.TURN [data-tip]>.icon,
-	.TURN .turn-icon>.icon{
-		font-size:0;
-		position:absolute;left:0;top:0;z-index:2;
-		display:inline-block;
-		background-size:64px 31px;
-		width:31px;height:31px;
-	}
-		.TURN [data-tip]:hover>.icon,
-		.TURN .turn-icon>:hover>.icon{
-			background-position-x:-33px;
-		}
-		
-	.TURN [data-tip]>.tooltip,
-	.TURN .turn-icon>.tooltip{
-		position:absolute;
-		left:25px;
-		top:50%;
-		transform:translateY(-50%);
-		z-index:1;
-		/*font-family: "Open Sans"; */
-		width:70px;
-		height:22px;
-		line-height:20px;
-		/*padding-inline: 5px;*/
-		border:1.5px solid #FF6253;
-		background-color:#fff;
-		border-radius: 0px 4px 4px 0;
-		text-align:center;
-		font-size: 12px;
-		letter-spacing: -1px;
-		font-weight:800;
-		color:#FF6253;
-	}
-		.TURN [data-tip]:hover>.tooltip,
-		.TURN .turn-icon:hover>.tooltip{
-			border-color:#004AAB ;
-			color:#004AAB;
-		}
+/*=========
+ SEARCH
+===========*/
+SEARCH=(function(){
+	/*이미지 위치*/
+	var mPath='../../../html/ebook/turn/thumbs/';
+	var mFormat='.jpg';	
+	/*기본 정보*/
+	var mDatas,mRegist;
+	/*객체 정보*/
+	var $mPlugin;
+	var $mInput,$mBtnSearch,$mView;
 	
-	.TURN [data-tip="확대"]>.tooltip,
-	.TURN [data-tip="활동"]>.tooltip,
-	.TURN [data-tip="큐알"]>.tooltip,
-	.TURN [data-tip="형성"]>.tooltip{
-		width:45px;
-	}	
-	
-	.TURN [data-tip="보충 자료"]>.tooltip,
-	.TURN [data-tip="용어 정리"]>.tooltip,
-	.TURN [data-tip="단어 체크"]>.tooltip,
-	.TURN [data-tip="내용 정리"]>.tooltip{
-		width:64px;
-	}
+return{
+	/**
+	 * 시작하기 
+	 */
+	start:function(datas){
+		/*효과음 초기 위치 설정*/
+		EFFECT.path('../../../files/effects/');
+		/*셋팅 데이터*/
+		mDatas=datas;
+		mRegist=mDatas.regist+'.plugin.search';
+		/*메모 객체*/
+		$mPlugin=document.querySelector('#plugin');
+		/*객체 변수*/
+		$mInput=$mPlugin.querySelector('#controls>input');
+		$mView=$mPlugin.querySelector('#view');
+		$mBtnSearch=$mPlugin.querySelector('[data-btn="search"]');
+		/*초기 검색어 입력*/
+		if(mDatas.search!=null) $mInput.value=mDatas.search;
+		/*초기 검색하기*/
+		startSearch();
+		/*이벤트 추가*/
+		addEvents();
+		/*플러그인 사이즈 전달*/
+		updateSize();
+	},
+	/**
+	 * 제거하기 
+	 */
+	destroy:function(){
+		EFFECT.destroy();
 		
-	.TURN [data-tip="동영상"]>.tooltip{
-		width:53px;
-	}	
-	
-/* -------
- * 오디오 영역 
-----------*/
-/* -------
- * 아이콘 영역 
-----------*/
-.TURN .turn-audio{
-	position:absolute;
-	width:300px; height:50px;
-}
-.TURN .turn-audio audio{
-	display:none;
-}
-/**
- * 	컨트롤러 영역
- */
-.TURN .turn-audio .a-controls{
-	position:relative; 
-	width:300px; height:50px;
-	background-color:#aaa;
-	border-radius:10px;
-}
-
-	.TURN .turn-audio .a-controls>.a-btn-play{
-		cursor:pointer;
-		display:inline-block;
-		width:30px; height:30px;
-		background-image:url("video/btn-play.png");
+		if($mInput){
+			$mInput.off();
+			$mInput=null;
+		};
+		if($mBtnSearch){
+			$mBtnSearch.off();
+			$mBtnSearch=null;
+		};
+		if($mPlugin){
+			$mPlugin.querySelectorAll('[data-page]').off();
+			$mPlugin=null;
+		};
+		$mView=null;
+		mPath=null;
+		mFormat=null;	
+		mDatas=mRegist=null;
+	}/*end*/
+};
+	/*=========
+	 업데이트 
+	===========*/
+	/*업데이트 플러그인 사이즈*/
+	function updateSize(){
+		mDatas.messageMode='resize';
+		mDatas.w=parseInt($mPlugin.css('width'));
+		mDatas.h=parseInt($mPlugin.css('height'));
+		UTIL.message.parent(mDatas);
+	};
+	/*=========
+	 플러그인 함수 
+	===========*/
+	/**
+	 * 이벤트 등록하기
+	 */
+	function addEvents(){
+		/*검색 버튼*/
+		$mBtnSearch.on('click',function(){
+			EFFECT.play('click');
+			startSearch();
+		});
+		/*검색 키보든 기능*/
+		$mInput.on('keydown', function(e){
+			if(e.keyCode==13){
+				EFFECT.play('click');
+				startSearch();
+			};
+		});
+	};
+	/**
+	 * 페이지 이동 전달
+	 */
+	function gotoPage(){
+		mDatas.messageMode='gotoPage';
+		mDatas.page=parseInt(this.attr('data-page'));
+		UTIL.message.parent(mDatas);
+	};
+	/**
+	 * 검색 리스트 만들기
+	 */
+	function startSearch(){
+		if (typeof DATAS === 'undefined') return;
+		if(!DATAS.search) return;
 		
-		position:absolute; left:15px; top:10px;
-	}
-	.TURN .turn-audio .a-controls>.a-btn-pause{
-		cursor:pointer;
-		display:inline-block;
-		width:30px; height:30px;
-		background-image:url("video/btn-pause.png");
+		/*검색리스트 비우기*/
+		$mView.empty();
+		/*검색 데이터*/
+		var listDatas=DATAS.search;
 		
-		position:absolute; left:15px; top:10px;
-	}
-	.TURN .turn-audio .a-controls>.a-btn-stop{
-		cursor:pointer;
-		display:inline-block;
-		width:30px; height:30px;
-		background-image:url("video/btn-stop.png");
-		
-		position:absolute; left:45px; top:10px;
-	}
-	
-	.TURN .turn-audio .a-controls>.a-btn-volume{
-		cursor:pointer; z-index:3;
-		display:inline-block;
-		width:30px; height:30px;
-		background-image:url("video/btn-volume-1.png");
-		
-		position:absolute; left:75px; top:10px;
-	}
-		.TURN .turn-audio .a-controls>.a-btn-volume[data-state="mute"]{
-			background-image:url("video/btn-volume-mute.png");
-		}
-		.TURN .turn-audio .a-controls>.a-btn-volume[data-state="3"]{
-			background-image:url("video/btn-volume-3.png");
-		}
-		.TURN .turn-audio .a-controls>.a-btn-volume[data-state="2"]{
-			background-image:url("video/btn-volume-2.png");
-		}
-		.TURN .turn-audio .a-controls>.a-btn-volume[data-state="1"]{
-			background-image:url("video/btn-volume-1.png");
-		}
-		
-	.TURN .turn-audio .a-controls>.a-volumebox{
-		position:absolute; z-index:2;
-		left:72px; top:-110px;
-		
-		display:none;
-		width:35px; height:155px;
-		border-radius:20px;
-		background-color:rgba(0,0,0,0.4);
-	}
-		.TURN .turn-audio .a-controls>.a-volumebox>.a-volume{
-			cursor:pointer;
-			position:absolute;
-			left:15px; top:20px;
+		var search=$mInput.value;
+		if(search!=''&&search!=' '){
+			makeList(search);
+		};
+		/**
+		 * 리스트 만들기
+		 */
+		function makeList(search){
 			
-			width:5px; height:100px;
-			background-color:#f60;
-			box-shadow:1px 1px 1px rgba(0,0,0,0.2);
-		}
-			.TURN .turn-audio .a-controls>.a-volumebox>.a-volume>.gauge{
-				position:absolute; left:0px; top:0px;
-				width:100%; height:0px;
-				background-color:#fff;
-			}
-			.TURN .turn-audio .a-controls>.a-volumebox>.a-volume>.ball{
-				position:absolute; left:-3px; top:0px;
-				width:11px; height:11px;
-				border-radius:100px;
-				background-color:#f60;
-			}
-			.TURN .turn-audio .a-controls>.a-volumebox>.a-volume>.mask{
-				position:absolute;
-			}
+			var lens=listDatas.length;
+			var obj, src;
+			var $li, $img, $p, $thumb, $note;
+			var $wordList;
 			
-	.TURN .turn-audio .a-controls>.a-progress{
-		cursor:pointer;
-		display:inline-block;
-		width:100px; height:5px;
-		
-		position:absolute;
-		left:120px; top:23px;
-		background-color:#fff;
-		cursor:pointer;
-		
-	}
-		.TURN .turn-audio .a-controls>.a-progress>.gauge{
-			position:absolute; left:0px; top:0px;
-			width:0px; height:100%;
-			background-color:#f60;
-		}
-		.TURN .turn-audio .a-controls>.a-progress>.ball{
-			position:absolute; left:0px; top:-3px;
-			width:11px; height:11px;
-			border-radius:100px;
-			background-color:#f60;
-		}
-		.TURN .turn-audio .a-controls>.a-progress>.mask{
-			position:absolute;
-		}
-	.TURN .turn-audio .a-controls>.a-time{
-		display:inline-block;
-		position:absolute;
-		right:10px; top:15px;
-		
-		width:60px; height:20px;
-		line-height:20px;
-		font-size:15px; 
-		font-weight:normal;
-		text-align:center;
-		color:#fff;
-		
-		-webkit-font-smoothing: antialiased;
-		
-		text-shadow:2px 2px 2px rgba(0,0,0,0.2);
-	}
-/* -------
- * 비디오 영역 
-----------*/
-.TURN .turn-video{
-	position:absolute;
-	background-color:rgba(0,0,0,0.5);
-	width:960px; height:504px;
-}
-.TURN .turn-video .v-screen{
-	width:100%; height:100%;
-}
-.TURN .turn-video video{
-	width:100%; height:100%;
-	background-color:#000;
-}
-	/*
-	.TURN .turn-video video::cue{
-		font-size:20px;
-		background-color:rgba(0,0,0,0.5);
-	}
-	.TURN .turn-video video::-webkit-media-text-track-display{}
-	.TURN .turn-video video::-webkit-media-text-track-container{
-		-ms-transform: translateY(-20px) !important;
-		-o-transform: translateY(-20px) !important;
-		-webkit-transform: translateY(-20px) !important;
-	    transform: translateY(-20px) !important;
-	}
-	*/
-	.TURN .turn-video .v-screen>p,
-	.TURN .turn-video.track[data-state="pause"] .v-screen>p{
-		display:none;
-	}
-	.TURN .turn-video.track .v-screen>p{
-		display:block;
-		position:absolute;
-		left:0px; bottom:45px;
-		
-		width:100%; line-height:60px;
-		font-size:30px; font-weight:bold;
-		text-align:center;
-		
-		background-color:rgba(0,0,0,0.4);
-		color:#fff;
-	}
-	
-.TURN .turn-video .v-poster{
-	width:100%; height:100%;
-	position:absolute;
-	left:0px; top:0px;
-	background-size: contain;
-	background-position:center center;
-}
-
-/**
- * 	컨트롤러 영역
- */
-.TURN .turn-video .v-controls{
-	position:absolute; 
-	left:0px; 
-	width:960px; height:100px;
-}
-.TURN .turn-video[data-controls="in"] .v-controls{
-	bottom:0px;
-}
-.TURN .turn-video[data-controls="out"] .v-controls{
-	bottom:-100px;
-}
-	.TURN .turn-video .v-controls>.v-btn-play{
-		cursor:pointer;
-		display:inline-block;
-		width:60px; height:60px;
-		background-image:url("video/btn-play.png");
-		
-		position:absolute; left:30px; top:30px;
-	}
-	.TURN .turn-video .v-controls>.v-btn-pause{
-		cursor:pointer;
-		display:inline-block;
-		width:60px; height:60px;
-		background-image:url("video/btn-pause.png");
-		
-		position:absolute; left:30px; top:30px;
-	}
-	.TURN .turn-video .v-controls>.v-btn-stop{
-		cursor:pointer;
-		display:inline-block;
-		width:60px; height:60px;
-		background-image:url("video/btn-stop.png");
-		
-		position:absolute; left:90px; top:30px;
-	}
-	
-	.TURN .turn-video .v-controls>.v-btn-volume{
-		cursor:pointer; z-index:3;
-		display:inline-block;
-		width:60px; height:60px;
-		background-image:url("video/btn-volume-1.png");
-		
-		position:absolute; left:150px; top:30px;
-	}
-		.TURN .turn-video .v-controls>.v-btn-volume[data-state="mute"]{
-			background-image:url("video/btn-volume-mute.png");
-		}
-		.TURN .turn-video .v-controls>.v-btn-volume[data-state="3"]{
-			background-image:url("video/btn-volume-3.png");
-		}
-		.TURN .turn-video .v-controls>.v-btn-volume[data-state="2"]{
-			background-image:url("video/btn-volume-2.png");
-		}
-		.TURN .turn-video .v-controls>.v-btn-volume[data-state="1"]{
-			background-image:url("video/btn-volume-1.png");
-		}
-		
-	.TURN .turn-video .v-controls>.v-volumebox{
-		position:absolute; z-index:2;
-		left:144px; top:-220px;
-		
-		display:none;
-		width:70px; height:320px;
-		border-radius:20px;
-		background-color:rgba(0,0,0,0.4);
-	}
-		.TURN .turn-video .v-controls>.v-volumebox>.v-volume{
-			cursor:pointer;
-			position:absolute;
-			left:30px; top:40px;
+			for(var i=0; i<lens; i++){
+				obj=listDatas[i];
+				page=obj.page;
+				
+				$wordList=addWords(search, obj.words);
+				
+				if($wordList.length>0){
+					
+					$li=document.createElement('li');
+					$li.attr('data-page', page);	
+					$mView.append($li);
+					
+					$thumb=document.createElement('div');
+					$thumb.addClass('thumb');
+					$li.append($thumb);
+					
+					$img=document.createElement('img');
+					$img.src=mPath+page+mFormat;
+					$thumb.append($img);
+					
+					$p=document.createElement('p');
+					$p.addClass('page');
+					$p.text(page);
+					$thumb.append($p);
+					
+					$note=document.createElement('div');
+					$note.addClass('note');
+					$li.append($note);
+					
+					UTIL.forIn($wordList,function($w,idx){
+						$note.append($w);
+					});
+					
+					$li.on('click', gotoPage);
+				};
+			};
+		};
+		/**
+		 * 검색어 찾기
+		 */
+		function addWords(search,words){
 			
-			width:10px; height:200px;
-			background-color:#f60;
-			box-shadow:1px 1px 1px rgba(0,0,0,0.2);
-		}
-			.TURN .turn-video .v-controls>.v-volumebox>.v-volume>.gauge{
-				position:absolute; left:0px; top:0px;
-				width:100%; height:0px;
-				background-color:#fff;
-			}
-			.TURN .turn-video .v-controls>.v-volumebox>.v-volume>.ball{
-				position:absolute; left:-6px; top:0px;
-				width:22px; height:22px;
-				border-radius:100px;
-				background-color:#f60;
-			}
-			.TURN .turn-video .v-controls>.v-volumebox>.v-volume>.mask{
-				position:absolute;
-			}
+			var lens=words.length;
+			var wordList=[];
+			var w,$p;
+			for(var i=0; i<lens; i++){
+				w=words[i];
+				if(w&&w.indexOf(search)>-1){
+					$p=document.createElement('p');
+					$p.text(w);
+					wordList.push($p);
+				};
+			};
+			return wordList;
+		};
+	};
 	
-	.TURN .turn-video .v-controls>.v-subject{
-		display:inline-block;
-		width:400px; height:60px;
-		
-		color:#fff;
-		font-size:30px; font-weight:bold;
-		line-height:60px;
-		
-		position:absolute; left:230px; top:30px;
-	}
-	
-	.TURN .turn-video .v-controls>.v-progress{
-		cursor:pointer;
-		display:inline-block;
-		width:800px; height:10px;
-		
-		position:absolute;
-		left:30px; top:0px;
-		background-color:#fff;
-		cursor:pointer;
-		
-		box-shadow:2px 2px 2px rgba(0,0,0,0.2);
-	}
-		.TURN .turn-video .v-controls>.v-progress>.gauge{
-			position:absolute; left:0px; top:0px;
-			width:0px; height:100%;
-			background-color:#f60;
-		}
-		.TURN .turn-video .v-controls>.v-progress>.ball{
-			position:absolute; left:0px; top:-6px;
-			width:22px; height:22px;
-			border-radius:100px;
-			background-color:#f60;
-		}
-		.TURN .turn-video .v-controls>.v-progress>.mask{
-			position:absolute;
-		}
-	
-	.TURN .turn-video .v-controls>.v-time{
-		display:inline-block;
-		position:absolute;
-		right:10px; top:-16px;
-		
-		width:120px; height:40px;
-		line-height:40px;
-		font-size:28px; 
-		font-weight:normal;
-		text-align:center;
-		color:#fff;
-		
-		-webkit-font-smoothing: antialiased;
-		
-		text-shadow:2px 2px 2px rgba(0,0,0,0.2);
-	}
-	.TURN .turn-video .v-controls>.v-btn-track{
-		cursor:pointer;
-		display:inline-block;
-		width:60px; height:60px;
-		background-image:url("video/btn-track.png");
-		
-		position:absolute; right:90px; top:30px;
-	}
-		.TURN .turn-video.track .v-controls>.v-btn-track{
-			background-image:url("video/btn-track-s.png");
-		}
-	.TURN .turn-video .v-controls>.v-btn-full{
-		cursor:pointer;
-		display:inline-block;
-		width:60px; height:60px;
-		background-image:url("video/btn-full.png");
-		
-		position:absolute; right:30px; top:30px;
-	}
-		.TURN .turn-video.fullscreen .v-controls>.v-btn-full{
-			background-image:url("video/btn-normal.png");
-		}
-
-/* -------
- * 아이콘 영역 
-----------*/
-.TURN .turn-photo{
-	position:absolute;
-}
-
-
-/* -------
- * 아이콘 영역 
-----------
-.TURN .turn-switch{
-	cursor: pointer;
-	position:absolute;
-	background-size:200% 100%;
-}
-	.TURN .turn-switch>*{
-		display:none;
-	}
-	.TURN .turn-switch>.icon{
-		display:inline-block;
-		background-size:200% 100%;
-		font-size:0;
-	}
-	.TURN .turn-switch:hover>.icon{
-		background-position-x:100%;
-	}
-.TURN .turn-switch.on{
-	background-position-x:100%;
-}
-.TURN .turn-target{
-	position:absolute;
-	background-size:100% 100%;
-}
-*/
-/* -----
- * 북 영역 
---------*/
-.TURN{
-	position:absolute;
-	left:0px; top:0px; 
-	z-index:0;
-}
-.TURN .page{
-	background-color:#fff;
-}
-.TURN .page{
-	padding:0px !important;
-	margin:0px !important;
-	background-color: #fff;
-}
-.TURN .page .trun-bg{
-	width:100%; height:100%;
-}
-/*------------------*/
-.TURN .page img{
-	-webkit-touch-callout: none;
-	-webkit-user-select: none;
-	-khtml-user-select: none;
-	-moz-user-select: none;
-	-ms-user-select: none;
-	user-select: none;
-}
-/*------------------*/
-.TURN .page iframe{
-}
-.TURN .page.even .block-top{
-	width:50px; height:50px;
-	position:absolute; left:0px; top:0px;
-	cursor:pointer;
-	z-index:10;
-}
-.TURN .page.odd .block-top{
-	width:50px; height:50px;
-	position:absolute; right:0px; top:0px;
-	cursor:pointer;
-	z-index:10;
-}
-.TURN .page.even .block-bottom{
-	width:50px; height:50px;
-	position:absolute; left:0px; bottom:0px;
-	cursor:pointer;
-	z-index:10;
-}
-.TURN .page.odd .block-bottom{
-	width:50px; height:50px;
-	position:absolute; right:0px; bottom:0px;
-	cursor:pointer;
-	z-index:10;
-}
-/*------------------*/
-.TURN .page.even.gradient:after{
-	content:'';
-	position:absolute;
-	top:0;
-	left:0;
-	width:100%;
-	height:100%;
-	
-	background:-webkit-gradient(linear, left top, right top, color-stop(0.95, rgba(0,0,0,0)), color-stop(1, rgba(0,0,0,0.2)));
-	background-image:-webkit-linear-gradient(left, rgba(0,0,0,0) 95%, rgba(0,0,0,0.2) 100%);
-	background-image:-moz-linear-gradient(left, rgba(0,0,0,0) 95%, rgba(0,0,0,0.2) 100%);
-	background-image:-ms-linear-gradient(left, rgba(0,0,0,0) 95%, rgba(0,0,0,0.2) 100%);
-	background-image:-o-linear-gradient(left, rgba(0,0,0,0) 95%, rgba(0,0,0,0.2) 100%);
-	background-image:linear-gradient(left, rgba(0,0,0,0) 95%, rgba(0,0,0,0.2) 100%);
-}
-.TURN .page.odd.gradient:after{
-	content:'';
-	position:absolute;
-	top:0;
-	left:0;
-	width:100%;
-	height:100%;
-
-	background:-webkit-gradient(linear, right top, left top, color-stop(0.95, rgba(0,0,0,0)), color-stop(1, rgba(0,0,0,0.15)));
-	background-image:-webkit-linear-gradient(right, rgba(0,0,0,0) 95%, rgba(0,0,0,0.15) 100%);
-	background-image:-moz-linear-gradient(right, rgba(0,0,0,0) 95%, rgba(0,0,0,0.15) 100%);
-	background-image:-ms-linear-gradient(right, rgba(0,0,0,0) 95%, rgba(0,0,0,0.15) 100%);
-	background-image:-o-linear-gradient(right, rgba(0,0,0,0) 95%, rgba(0,0,0,0.15) 100%);
-	background-image:linear-gradient(right, rgba(0,0,0,0) 95%, rgba(0,0,0,0.15) 100%);
-}
-.TURN .loader{
-	background-image:url(../ui/loader.gif);
-	width:22px;
-	height:22px;
-	position:absolute;
-	top:340px;
-	left:350px;
-}
-.TURN .shadow{/*
-	-webkit-transition: -webkit-box-shadow 0.5s;
-	-moz-transition: -moz-box-shadow 0.5s;
-	-o-transition: -webkit-box-shadow 0.5s;
-	-ms-transition: -ms-box-shadow 0.5s;
-
-	-webkit-box-shadow:0 0 20px #ccc;
-	-moz-box-shadow:0 0 20px #ccc;
-	-o-box-shadow:0 0 20px #ccc;
-	-ms-box-shadow:0 0 20px #ccc;
-	box-shadow:0 0 20px #ccc;*/
-}
-
-/* 이미지 확대 팝업 -khr */
-.turn-target{
-	background: #fff;
-	display: flex;
-	align-items: center;
-	justify-content: center;
-}
-.turn-target-img{
-	width: auto !important;
-	height: auto !important;
-	max-width: 100%;
-	max-height: 100%;
-	position: static !important;
-}
-
-/* 특정 팝업 이미지 확대 - page 23 popup_1 (1.5x) */
-.turn-target-img[src*="23_popup_1"]{
-	transform: scale(1.4);
-	transform-origin: center center;
-}
-
-/* 지정 페이지 팝업 이미지 전체 1.4배 확대 */
-.turn-target-img[src*="23_popup_1"],
-.turn-target-img[src*="23_popup_2"],
-.turn-target-img[src*="25_popup"],
-.turn-target-img[src*="33_popup"],
-.turn-target-img[src*="45_popup"],
-.turn-target-img[src*="46_popup"],
-.turn-target-img[src*="86_popup"],
-.turn-target-img[src*="91_popup"],
-.turn-target-img[src*="93_popup"],
-.turn-target-img[src*="101_popup_1"],
-.turn-target-img[src*="101_popup_2"],
-.turn-target-img[src*="146_popup"],
-.turn-target-img[src*="147_popup"],
-.turn-target-img[src*="159_popup"],
-.turn-target-img[src*="171_popup"]{
-	transform: scale(1.4);
-	transform-origin: center center;
-}
-
-/* page 86 전용: 확대 비율을 소폭 축소하여 잘림 방지 */
-.turn-target-img[src*="86_popup"]{
-	transform: scale(1.25) !important;
-	transform-origin: center center;
-}
+}());
